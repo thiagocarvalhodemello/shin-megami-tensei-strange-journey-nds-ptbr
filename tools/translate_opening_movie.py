@@ -10,6 +10,7 @@ into crisp, high-legibility PT-BR:
 """
 
 import os
+import struct
 import subprocess
 from PIL import Image, ImageDraw, ImageFont
 
@@ -490,34 +491,155 @@ def make_preview_sheets():
     print("Saved visual preview sheet:", out_p)
 
 
+def calc_vfield(vid: bytes) -> bytes:
+    """Compute exact 16-bit aligned MobiClip video field boundary (from RBSP stop bit,
+    matching mobipeg/libavformat/modsenc.c and retail DS MobiClip decoder stop offset).
+    """
+    e = len(vid)
+    while e > 0 and vid[e - 1] == 0:
+        e -= 1
+    if e == 0:
+        vfield = 0
+    else:
+        lb = vid[e - 1]
+        kk = 0
+        while not ((lb >> kk) & 1):
+            kk += 1
+        mb_bits = (e - 1) * 8 + (7 - kk)
+        vfield = ((mb_bits + 1 + 15) // 16) * 2
+    if vfield <= len(vid):
+        return vid[:vfield]
+    return vid + b"\x00" * (vfield - len(vid))
+
+
+def _probe_stream_packet_sizes(ffprobe_exe: str, mods_path: str) -> tuple[list[int], list[int]]:
+    r = subprocess.run(
+        [ffprobe_exe, "-v", "error", "-show_entries", "packet=stream_index,size", "-of", "csv=p=0", mods_path],
+        capture_output=True, text=True, check=True,
+    )
+    v_sizes, a_sizes = [], []
+    for line in r.stdout.splitlines():
+        if not line.strip():
+            continue
+        si, sz = line.split(",")
+        if si == "0":
+            v_sizes.append(int(sz))
+        else:
+            a_sizes.append(int(sz))
+    return v_sizes, a_sizes
+
+
 def encode_mods(
     orig_mods: str = "build/001_orig.mods",
     out_mods: str = "build/001_ptbr.mods",
     mobipeg_ffmpeg: str = "build/mobipeg/ffmpeg.exe",
+    mobipeg_ffprobe: str = "build/mobipeg/ffprobe.exe",
     qp: int = 18,
+    preset: str | None = None,
+    x264_params: str | None = None,
 ):
-    """Encode build/op_frames_ptbr/ into DS MobiClip MODSN3 (YCgCo) with bit-exact original vx_audio."""
+    """Encode build/op_frames_ptbr/ into DS MobiClip MODSN3 (YCgCo) using mobipeg's own
+    real MobiClip decoder (`mods_enc_video_split` via 4-byte suffix) for exact video-end
+    boundaries, then splice 100% bit-exact original vx_audio packets + 6,248-byte SX codebook.
+    """
+    vtmp_mods = out_mods + ".vtmp.mods"
     cmd = [
         mobipeg_ffmpeg, "-y", "-v", "warning",
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "pipe:0",
-        "-i", orig_mods,
+        "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
         "-map", "0:v:0", "-map", "1:a:0",
         "-vf", "format=gbrp,ycgco,mergeplanes=0x000102:yuv444p,format=yuv420p",
         "-c:v", "mobiclip", "-mobiclip", "2", "-moflex", "0", "-qp", str(qp),
-        "-g", "100000", "-sc_threshold", "0",
-        "-c:a", "copy",
-        "-f", "mods", "-mo_audio", "codebook",
-        out_mods,
     ]
-    print(f"Encoding {out_mods} via mobipeg (QP={qp}, YCgCo, bit-exact vx_audio copy)...")
+    if preset:
+        cmd += ["-preset", preset]
+    if x264_params:
+        cmd += ["-x264-params", x264_params]
+    cmd += [
+        "-g", "100000", "-sc_threshold", "0",
+        "-c:a", "pcm_s16le", "-shortest",
+        "-f", "mods", "-mo_audio", "fastaudio",
+        vtmp_mods,
+    ]
+    print(f"Encoding {vtmp_mods} via mobipeg (QP={qp}, YCgCo, 1 keyframe, exact mods_enc_video_split)...")
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(1, TOTAL_FRAMES + 1):
         im = Image.open(os.path.join(OUT_DIR, f"frame_{f:04d}.png")).convert("RGB")
         proc.stdin.write(im.tobytes())
     proc.stdin.close()
     proc.wait()
-    assert proc.returncode == 0, f"mobipeg encode failed with rc={proc.returncode}"
-    print(f"Encoded {out_mods} ({os.path.getsize(out_mods)} bytes)")
+    assert proc.returncode == 0, f"mobipeg video encode failed with rc={proc.returncode}"
+
+    # 1. Extract bit-exact audio chunks + SX codebook from orig_mods
+    orig_data = open(orig_mods, "rb").read()
+    orig_hdr = list(struct.unpack_from("<13I", orig_data, 0))
+    orig_nb = orig_hdr[2]
+    orig_cb_off, orig_kf_off = orig_hdr[9], orig_hdr[10]
+    assert orig_nb == TOTAL_FRAMES, f"Unexpected orig frame count: {orig_nb}"
+    orig_codebook = orig_data[orig_cb_off:orig_kf_off]
+    orig_vsz, orig_asz = _probe_stream_packet_sizes(mobipeg_ffprobe, orig_mods)
+    assert len(orig_vsz) == TOTAL_FRAMES and len(orig_asz) == TOTAL_FRAMES
+
+    orig_audio_chunks = []
+    pos = 52
+    for i in range(TOTAL_FRAMES):
+        tag = struct.unpack_from("<I", orig_data, pos)[0]
+        sz = tag >> 14
+        ac = tag & 0x3FFF
+        chunk = orig_data[pos + 4 : pos + 4 + sz]
+        # Exact tail after original video bitstream (on frame 0 includes 4-byte keyframe audio sync word)
+        aud_bytes = chunk[orig_vsz[i] :]
+        orig_audio_chunks.append((ac, aud_bytes))
+        pos += 4 + sz
+    assert pos == orig_cb_off, f"orig walk mismatch: {pos} != {orig_cb_off}"
+
+    # 2. Extract exact decoder-verified PT-BR video payloads from vtmp_mods using its 4-byte suffix:
+    #    chunk = [exact_vid][dummy_audio][pad][u8 pad][u8 0][u16 asize]
+    vtmp_data = open(vtmp_mods, "rb").read()
+    ptbr_exact_vids = []
+    pos = 52
+    for i in range(TOTAL_FRAMES):
+        tag = struct.unpack_from("<I", vtmp_data, pos)[0]
+        sz = tag >> 14
+        chunk = vtmp_data[pos + 4 : pos + 4 + sz]
+        pad = chunk[-4]
+        asize = struct.unpack_from("<H", chunk, len(chunk) - 2)[0]
+        vfield_len = len(chunk) - 4 - pad - asize
+        assert 0 < vfield_len <= len(chunk) - 4, f"Bad vfield_len={vfield_len} at frame {i}"
+        ptbr_exact_vids.append(chunk[:vfield_len])
+        pos += 4 + sz
+
+    # 3. Splice [exact_vid][orig_audio] with 4-byte chunk alignment, exact codebook & keyframe table
+    out = bytearray(52)
+    max_chunk = 0
+    for i in range(TOTAL_FRAMES):
+        vid = ptbr_exact_vids[i]
+        ac, aud = orig_audio_chunks[i]
+        payload = vid + aud
+        pad = (-len(payload)) & 3
+        if pad:
+            payload += b"\x00" * pad
+        if len(payload) > max_chunk:
+            max_chunk = len(payload)
+        out += struct.pack("<I", (len(payload) << 14) | ac)
+        out += payload
+
+    cb_off = len(out)
+    out += orig_codebook
+    kf_off = len(out)
+    out += struct.pack("<2I", 0, 52)  # 1 keyframe at frame 0, offset 0x34
+
+    new_hdr = list(orig_hdr)
+    new_hdr[8] = max_chunk + 4
+    new_hdr[9] = cb_off
+    new_hdr[10] = kf_off
+    new_hdr[11] = 1
+    struct.pack_into("<13I", out, 0, *new_hdr)
+
+    with open(out_mods, "wb") as f:
+        f.write(out)
+    os.remove(vtmp_mods)
+    print(f"Spliced {out_mods} ({len(out)} bytes, max_pkt={max_chunk+4}, codebook={len(orig_codebook)} bytes)")
 
 
 def main():

@@ -1,6 +1,6 @@
 ==============================================================================
   RELATÓRIO DE TRADUÇÃO — SHIN MEGAMI TENSEI: STRANGE JOURNEY (USA) -> PT-BR
-  Versão: v2 | Créditos: Traduções: TheNobre
+  Versão: v3 | Créditos: Traduções: TheNobre
 ==============================================================================
 
 1. RESUMO GERAL
@@ -9,11 +9,11 @@
 - Arquivos de texto reconstruídos       : 82 arquivos (FBIN / TBB1 / MTBL)
 - Texturas/assets de UI traduzidos      : 42 arquivos (41 texturas GFNT/CMP +
                                           titlemenu.gtsh com créditos)
-- Vídeo FMV de abertura traduzido (v2)  : Snd/001.mods (todas as 10 legendas +
+- Vídeo FMV de abertura traduzido (v3)  : Snd/001.mods (todas as 10 legendas +
                                           encerramento "jornada", 3.060 quadros,
                                           fonte serifada Georgia Bold nítida,
-                                          áudio vx_audio original preservado bit
-                                          a bit)
+                                          3.060 pacotes vx_audio + codebook SX
+                                          de 6.248 bytes emendados bit a bit!)
 - Ajustes de fonte/VWF no ARM9          : 3 entradas de kerning corrigidas
                                           (Ç, Í, ç em Font11x13_00)
 - Quebras de linha reajustadas por VWF  : 386 mensagens (sem cortes de palavra
@@ -116,9 +116,12 @@ D) Vídeo de abertura MobiClip (novidade da v2 — Snd/001.mods):
        9. "Rumo à enigmática Terra da Ruína."
       10. "Mal sabendo que esta dura jornada / decidirá o destino humano..."
           (com "jornada" permanecendo em vermelho no fundo preto final).
-   - Reencodado para MobiClip MODSN3 (YCgCo, 1 keyframe, frame máximo 6.316
-     bytes <= 7.024 bytes originais) via mobipeg, copiando o fluxo de áudio
-     vx_audio (codebook 44,1 kHz estéreo) 100% bit a bit do original.
+   - Reencodado para MobiClip MODSN3 (YCgCo, 1 keyframe, frame máximo 6.748
+     bytes <= 7.024 bytes originais, 4.523.104 bytes) via mobipeg usando
+     mods_enc_video_split para fronteira exata de cada quadro de vídeo, com
+     emenda (splice) 100% bit a bit dos 3.060 pacotes vx_audio (44,1 kHz
+     estéreo) e do codebook SX original de 6.248 bytes (correção v3 do som
+     ausente na v2).
 
 4. O QUE PERMANECEU NO ORIGINAL (INGLÊS / JAPONÊS) E POR QUÊ
 ------------------------------------------------------------------------------
@@ -151,8 +154,8 @@ D) Vídeo de abertura MobiClip (novidade da v2 — Snd/001.mods):
 5. VERIFICAÇÃO DE INTEGRIDADE
 ------------------------------------------------------------------------------
 - ROM Original (USA) : CRC32 B7481FF7 | MD5 47CFC1EF624EA3A43F1AA0A49D551D1A
-- ROM Traduzida (v2) : CRC32 0C411DBA | MD5 F442A7E72A0D99ADDA1A509F94FFACE0
-- Patch .xdelta (v2) : CRC32 AE897B34 | MD5 C42E946855F228F7B488BBB597BD2DA6
-  (3.791.696 bytes; aplicado sobre a ROM original e comparado SHA-256 com a
+- ROM Traduzida (v3) : CRC32 E014E048 | MD5 53CC351A6205BB305CC336A0BB792836
+- Patch .xdelta (v3) : CRC32 7FA4D7FA | MD5 14B195CC2051BAA32EE6943D597CC6F1
+  (3.800.955 bytes; aplicado sobre a ROM original e comparado SHA-256 com a
   ROM compilada com resultado 100% idêntico).
 ==============================================================================

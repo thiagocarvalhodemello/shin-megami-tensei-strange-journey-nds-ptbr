@@ -1,5 +1,5 @@
 ==============================================================================
-  SHIN MEGAMI TENSEI: STRANGE JOURNEY (USA) — TRADUÇÃO PT-BR (v2)
+  SHIN MEGAMI TENSEI: STRANGE JOURNEY (USA) — TRADUÇÃO PT-BR (v3)
   Traduções: TheNobre
 ==============================================================================
 
@@ -9,7 +9,8 @@
 - Plataforma : Nintendo DS (NDS)
 - Região     : USA
 - Idioma     : Português do Brasil (PT-BR)
-- Versão     : v2 (inclui tradução completa do vídeo de abertura Snd/001.mods)
+- Versão     : v3 (vídeo de abertura Snd/001.mods com áudio vx_audio original
+               restaurado 100% bit a bit + codebook SX intacto)
 - Créditos   : Traduções: TheNobre (exibido na tela de título)
 - Emulador   : Testado/preparado para MelonDS (também compatível com flashcarts
                e outros emuladores de Nintendo DS)
@@ -27,11 +28,11 @@ ROM americana:
 
 3. RESULTADO ESPERADO APÓS APLICAR O PATCH
 ------------------------------------------------------------------------------
-- Patch   : SMT_Strange_Journey_USA_PTBR_v2.xdelta (3.791.696 bytes)
-- CRC32   : 0C411DBA (ROM traduzida)
-- MD5     : F442A7E72A0D99ADDA1A509F94FFACE0 (ROM traduzida)
-- SHA-256 : CCAA0DCD1752E828A7A876D8717632A2868638602A4E52B0F4B8BDBB4E26850E
-- Tamanho : 129.069.128 bytes
+- Patch   : SMT_Strange_Journey_USA_PTBR_v3.xdelta (3.800.955 bytes)
+- CRC32   : E014E048 (ROM traduzida)
+- MD5     : 53CC351A6205BB305CC336A0BB792836 (ROM traduzida)
+- SHA-256 : 79C12EF2C8828796137BD22FF9BA63A9292CDE7925DA9091B768E62DCA24D9BC
+- Tamanho : 130.143.304 bytes
 
 4. COMO APLICAR O PATCH (.xdelta)
 ------------------------------------------------------------------------------
@@ -40,7 +41,7 @@ OPÇÃO A — Usando o DeltaPatcher (Recomendado / Windows, Linux e macOS)
   2. Em "Original file", clique no ícone de pasta e selecione a sua ROM original:
      "Shin Megami Tensei - Strange Journey (USA).nds".
   3. Em "XDelta patch", selecione o arquivo:
-     "SMT_Strange_Journey_USA_PTBR_v2.xdelta".
+     "SMT_Strange_Journey_USA_PTBR_v3.xdelta".
   4. (Opcional) Clique no ícone de engrenagem e marque "Backup original file"
      se quiser salvar uma cópia da ROM original.
   5. Clique em "Apply patch" e aguarde a mensagem de sucesso.
@@ -49,7 +50,7 @@ OPÇÃO A — Usando o DeltaPatcher (Recomendado / Windows, Linux e macOS)
 OPÇÃO B — Usando o xdelta UI (Windows)
   1. Baixe e abra o xdelta UI (acompanha o xdelta3.exe).
   2. Em "Patch", clique em "Open..." e escolha:
-     "SMT_Strange_Journey_USA_PTBR_v2.xdelta".
+     "SMT_Strange_Journey_USA_PTBR_v3.xdelta".
   3. Em "Source File", clique em "Open..." e escolha a ROM original:
      "Shin Megami Tensei - Strange Journey (USA).nds".
   4. Em "Output File", clique em "..." e escolha o local e nome da ROM
@@ -58,11 +59,11 @@ OPÇÃO B — Usando o xdelta UI (Windows)
 
 OPÇÃO C — Linha de comando (xdelta3)
   xdelta3 -d -s "Shin Megami Tensei - Strange Journey (USA).nds" \
-    "SMT_Strange_Journey_USA_PTBR_v2.xdelta" "SMT_Strange_Journey_PTBR.nds"
+    "SMT_Strange_Journey_USA_PTBR_v3.xdelta" "SMT_Strange_Journey_PTBR.nds"
 
 5. CONTEÚDO DESTE PACOTE (.zip)
 ------------------------------------------------------------------------------
-- SMT_Strange_Journey_USA_PTBR_v2.xdelta : Patch binário pronto para aplicar.
+- SMT_Strange_Journey_USA_PTBR_v3.xdelta : Patch binário pronto para aplicar.
 - LEIA-ME.txt                            : Estas instruções de aplicação.
 - RELATORIO.txt                          : Relatório completo da tradução e QA.
 - docs/GLOSSARIO_PTBR.md                 : Glossário de termos e convenções.
