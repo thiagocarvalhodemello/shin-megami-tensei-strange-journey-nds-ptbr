@@ -1,6 +1,6 @@
 ==============================================================================
   RELATÓRIO DE TRADUÇÃO — SHIN MEGAMI TENSEI: STRANGE JOURNEY (USA) -> PT-BR
-  Versão: v1 | Créditos: Traduções: TheNobre
+  Versão: v2 | Créditos: Traduções: TheNobre
 ==============================================================================
 
 1. RESUMO GERAL
@@ -9,14 +9,19 @@
 - Arquivos de texto reconstruídos       : 82 arquivos (FBIN / TBB1 / MTBL)
 - Texturas/assets de UI traduzidos      : 42 arquivos (41 texturas GFNT/CMP +
                                           titlemenu.gtsh com créditos)
+- Vídeo FMV de abertura traduzido (v2)  : Snd/001.mods (todas as 10 legendas +
+                                          encerramento "jornada", 3.060 quadros,
+                                          fonte serifada Georgia Bold nítida,
+                                          áudio vx_audio original preservado bit
+                                          a bit)
 - Ajustes de fonte/VWF no ARM9          : 3 entradas de kerning corrigidas
                                           (Ç, Í, ç em Font11x13_00)
 - Quebras de linha reajustadas por VWF  : 386 mensagens (sem cortes de palavra
                                           e respeitando a largura real em px)
 - Erros de tags de controle             : 0
 - Erros de codificação de caracteres    : 0
-- Verificação pós-compilação da ROM     : 100% APROVADA (ARM9, 16.726 mensagens
-                                          e 42 assets de UI validados)
+- Verificação pós-compilação da ROM     : 100% APROVADA (ARM9, 16.726 mensagens,
+                                          42 assets de UI e Snd/001.mods OK)
 - Verificação do patch .xdelta          : 100% IDÊNTICO byte a byte (SHA-256)
 
 2. DETALHAMENTO DOS TEXTOS POR TABELA (tsv/*.tsv)
@@ -93,6 +98,28 @@ C) Texturas de interface e créditos na tela de título (42 arquivos):
        record_parts01.gfnt, save_nodata.gfnt, save01.gfnt, system02.gfnt,
        system03_a5i3.gfnt, name01.gfnt, endparts_01.cmp
 
+D) Vídeo de abertura MobiClip (novidade da v2 — Snd/001.mods):
+   - Todas as 10 legendas embutidas no vídeo FMV de abertura (256x192, 30 fps,
+     3.060 quadros) foram limpas do inglês original e re-renderizadas em PT-BR
+     com fonte serifada Georgia Bold de alta nitidez, contorno preto sólido e
+     degradê vermelho nas palavras de destaque ("Terra da Ruína" e "jornada"),
+     preservando as animações originais de revelação e fade-out:
+       1. "No alvorecer do século XXI..."
+       2. "A Terra é um planeta / repleto de vida."
+       3. "A humanidade, com 7 bilhões, / continuou a prosperar."
+       4. "Porém..."
+       5. "Essa prosperidade teve um preço. / Para uma espécie incapaz de deter /
+           a destruição do meio ambiente..."
+       6. "A Terra da Ruína / inevitavelmente surgiria."
+       7. "Ainda assim... a humanidade, / desesperada, apegou-se à esperança."
+       8. "Alguns bravos iniciam sua missão..."
+       9. "Rumo à enigmática Terra da Ruína."
+      10. "Mal sabendo que esta dura jornada / decidirá o destino humano..."
+          (com "jornada" permanecendo em vermelho no fundo preto final).
+   - Reencodado para MobiClip MODSN3 (YCgCo, 1 keyframe, frame máximo 6.316
+     bytes <= 7.024 bytes originais) via mobipeg, copiando o fluxo de áudio
+     vx_audio (codebook 44,1 kHz estéreo) 100% bit a bit do original.
+
 4. O QUE PERMANECEU NO ORIGINAL (INGLÊS / JAPONÊS) E POR QUÊ
 ------------------------------------------------------------------------------
 * Mantidos intencionalmente no original conforme Regra 4 (1.394 entradas):
@@ -124,8 +151,8 @@ C) Texturas de interface e créditos na tela de título (42 arquivos):
 5. VERIFICAÇÃO DE INTEGRIDADE
 ------------------------------------------------------------------------------
 - ROM Original (USA) : CRC32 B7481FF7 | MD5 47CFC1EF624EA3A43F1AA0A49D551D1A
-- ROM Traduzida (v1) : CRC32 765D99E4 | MD5 7B24077BDC252E1EDBBC645BD88F2CD3
-- Patch .xdelta (v1) : CRC32 8D066825 | MD5 A996612D945439BC5C4377D22EC5E23A
-  (564.822 bytes; aplicado sobre a ROM original e comparado SHA-256 com a
+- ROM Traduzida (v2) : CRC32 0C411DBA | MD5 F442A7E72A0D99ADDA1A509F94FFACE0
+- Patch .xdelta (v2) : CRC32 AE897B34 | MD5 C42E946855F228F7B488BBB597BD2DA6
+  (3.791.696 bytes; aplicado sobre a ROM original e comparado SHA-256 com a
   ROM compilada com resultado 100% idêntico).
 ==============================================================================

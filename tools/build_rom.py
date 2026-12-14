@@ -11,6 +11,7 @@ import glob
 import hashlib
 import json
 import os
+import struct
 import sys
 from collections import defaultdict
 
@@ -23,6 +24,7 @@ ROM_PATH = "Shin Megami Tensei - Strange Journey (USA).nds"
 OUT_ROM_PATH = "build/SMT_Strange_Journey_PTBR.nds"
 TSV_DIR = "tsv"
 TEX_MANIFEST_PATH = "assets/textures/encoded/manifest.json"
+OPENING_MODS_PATH = "build/001_ptbr.mods"
 
 
 def load_tsv_translations() -> dict[tuple[str, int, int, int], str]:
@@ -151,6 +153,19 @@ def main():
     print(f"Inserted {len(tex_manifest)} translated UI asset files (textures + titlemenu.gtsh)")
 
     # -----------------------------------------------------------------------
+    # 3b. Insert translated opening FMV (Snd/001.mods) if present
+    # -----------------------------------------------------------------------
+    inserted_mods = False
+    if os.path.exists(OPENING_MODS_PATH):
+        mfid = rom.filenames.idOf("Snd/001.mods")
+        assert mfid is not None, "ROM file not found: Snd/001.mods"
+        with open(OPENING_MODS_PATH, "rb") as mf:
+            mbytes = mf.read()
+        rom.files[mfid] = mbytes
+        inserted_mods = True
+        print(f"Inserted translated opening FMV Snd/001.mods ({len(mbytes)} bytes)")
+
+    # -----------------------------------------------------------------------
     # 4. Save translated ROM and run full integrity verification!
     # -----------------------------------------------------------------------
     os.makedirs(os.path.dirname(OUT_ROM_PATH), exist_ok=True)
@@ -201,7 +216,16 @@ def main():
             assert img.width == meta["width"] and img.height == meta["height"]
         verified_tex += 1
 
-    print(f"VERIFICATION PASSED 100%! ARM9 OK | {verified_msgs} messages OK | {verified_tex} UI textures OK!")
+    # 4d. Verify opening FMV Snd/001.mods if inserted
+    mods_status = ""
+    if inserted_mods:
+        mraw = bytes(vrom.files[vrom.filenames.idOf("Snd/001.mods")])
+        assert mraw[:4] == b"MODS", f"Invalid MODS magic: {mraw[:4]!r}"
+        mframes = struct.unpack_from("<I", mraw, 8)[0]
+        assert mframes == 3060, f"Unexpected MODS frame count: {mframes}"
+        mods_status = f" | Snd/001.mods OK ({mframes} frames)"
+
+    print(f"VERIFICATION PASSED 100%! ARM9 OK | {verified_msgs} messages OK | {verified_tex} UI textures OK{mods_status}!")
 
 
 if __name__ == "__main__":
