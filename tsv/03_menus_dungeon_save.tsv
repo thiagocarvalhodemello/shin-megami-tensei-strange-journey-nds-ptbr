@@ -1,0 +1,845 @@
+file	fbin_idx	mtbl_idx	msg_idx	max_px_orig	original	translation
+Data/Cave/CaveStrData.mbb	-1	1	0	75	Command Room	Sala de Comando
+Data/Cave/CaveStrData.mbb	-1	1	100	52	Mission Log	Registro de Missões
+Data/Cave/CaveStrData.mbb	-1	1	101	23	Save	Salvar
+Data/Cave/CaveStrData.mbb	-1	1	102	23	Load	Carregar
+Data/Cave/CaveStrData.mbb	-1	1	103	20	Talk	Falar
+Data/Cave/CaveStrData.mbb	-1	1	104	24	Move	Mover
+Data/Cave/CaveStrData.mbb	-1	1	200	111	Review the Mission Log.	Revisar o Registro de Missões.
+Data/Cave/CaveStrData.mbb	-1	1	201	82	Save your game.	Salvar seu jogo.
+Data/Cave/CaveStrData.mbb	-1	1	202	97	Load a saved game.	Carregar um jogo salvo.
+Data/Cave/CaveStrData.mbb	-1	1	203	141	Speak to people in the room.	Falar com as pessoas na sala.
+Data/Cave/CaveStrData.mbb	-1	1	204	125	Go elsewhere on the ship.	Ir para outro lugar da nave.
+Data/Cave/CaveStrData.mbb	-1	1	205	140	You cannot select that now.	Você não pode selecionar isso agora.
+Data/Cave/CaveStrData.mbb	-1	1	220	128	Go to the Command Room.	Ir à Sala de Comando.
+Data/Cave/CaveStrData.mbb	-1	1	221	69	Go to Sickbay.	Ir à Enfermaria.
+Data/Cave/CaveStrData.mbb	-1	1	222	70	Go to the Lab.	Ir ao Laboratório.
+Data/Cave/CaveStrData.mbb	-1	1	223	76	Go to the Deck.	Ir ao Convés.
+Data/Cave/CaveStrData.mbb	-1	2	0	36	Sickbay	Enfermaria
+Data/Cave/CaveStrData.mbb	-1	2	1	32	Status	Status
+Data/Cave/CaveStrData.mbb	-1	2	100	53	Treatment	Tratamento
+Data/Cave/CaveStrData.mbb	-1	2	101	20	Talk	Falar
+Data/Cave/CaveStrData.mbb	-1	2	102	24	Move	Mover
+Data/Cave/CaveStrData.mbb	-1	2	110	36	Heal All	Curar Todos
+Data/Cave/CaveStrData.mbb	-1	2	111	21	Heal	Curar
+Data/Cave/CaveStrData.mbb	-1	2	112	67	Cure Ailments	Curar Status
+Data/Cave/CaveStrData.mbb	-1	2	200	150	Pay Macca to heal your party.	Pague Macca para curar seu grupo.
+Data/Cave/CaveStrData.mbb	-1	2	201	141	Speak to people in the room.	Falar com as pessoas na sala.
+Data/Cave/CaveStrData.mbb	-1	2	202	125	Go elsewhere on the ship.	Ir para outro lugar da nave.
+Data/Cave/CaveStrData.mbb	-1	2	210	181	Heal your entire party. Cures status{NL}ailments and KO as well.	Cura todo o grupo. Também cura{NL}alterações de status e nocaute.
+Data/Cave/CaveStrData.mbb	-1	2	211	170	Recover the HP & MP of a selected{NL}party member.	Recupera o HP e MP de um membro{NL}selecionado do grupo.
+Data/Cave/CaveStrData.mbb	-1	2	212	207	Cure status ailments and KO of a selected{NL}party member.	Cura alterações de status e nocaute de{NL}um membro selecionado do grupo.
+Data/Cave/CaveStrData.mbb	-1	3	0	17	Lab	Lab.
+Data/Cave/CaveStrData.mbb	-1	3	1	28	Have:	Possui:
+Data/Cave/CaveStrData.mbb	-1	3	2	101	Select item to make.	Selecione o item a fabricar.
+Data/Cave/CaveStrData.mbb	-1	3	3	112	Select item to dispose.	Selecione o item a descartar.
+Data/Cave/CaveStrData.mbb	-1	3	5	15	???	???
+Data/Cave/CaveStrData.mbb	-1	3	6	162	{COLOR:000B}Requires forma you do not have.{COLOR:0006}	{COLOR:000B}Requer forma que você não possui.{COLOR:0006}
+Data/Cave/CaveStrData.mbb	-1	3	7	103	{COLOR:0002}Requires only Macca.	{COLOR:0002}Requer apenas Macca.
+Data/Cave/CaveStrData.mbb	-1	3	8	71	{COLOR:0002}Already made.	{COLOR:0002}Já fabricado.
+Data/Cave/CaveStrData.mbb	-1	3	9	23	Size:	Tam.:
+Data/Cave/CaveStrData.mbb	-1	3	10	211	Unknown data. You do not have the forma.	Dados desconhecidos. Você não possui a forma.
+Data/Cave/CaveStrData.mbb	-1	3	100	63	Manufacture	Fabricar
+Data/Cave/CaveStrData.mbb	-1	3	101	36	Dispose	Descartar
+Data/Cave/CaveStrData.mbb	-1	3	102	76	Install Sub Apps	Instalar Sub Apps
+Data/Cave/CaveStrData.mbb	-1	3	103	20	Talk	Falar
+Data/Cave/CaveStrData.mbb	-1	3	104	24	Move	Mover
+Data/Cave/CaveStrData.mbb	-1	3	110	33	Swords	Espadas
+Data/Cave/CaveStrData.mbb	-1	3	111	23	Guns	Armas
+Data/Cave/CaveStrData.mbb	-1	3	112	30	Armor	Armaduras
+Data/Cave/CaveStrData.mbb	-1	3	113	58	Accessories	Acessórios
+Data/Cave/CaveStrData.mbb	-1	3	114	43	Sub Apps	Sub-Apps
+Data/Cave/CaveStrData.mbb	-1	3	115	26	Items	Itens
+Data/Cave/CaveStrData.mbb	-1	3	120	26	Items	Itens
+Data/Cave/CaveStrData.mbb	-1	3	121	30	Forma	Forma
+Data/Cave/CaveStrData.mbb	-1	3	200	177	Spend Macca to manufacture items.	Gaste Macca para fabricar itens.
+Data/Cave/CaveStrData.mbb	-1	3	201	156	Dispose of items to earn Macca.	Descarte itens para ganhar Macca.
+Data/Cave/CaveStrData.mbb	-1	3	202	129	Equip or remove Sub Apps.	Equipar ou remover Sub Apps.
+Data/Cave/CaveStrData.mbb	-1	3	203	141	Speak to people in the room.	Falar com as pessoas na sala.
+Data/Cave/CaveStrData.mbb	-1	3	204	125	Go elsewhere on the ship.	Ir para outro lugar da nave.
+Data/Cave/CaveStrData.mbb	-1	3	210	79	Develop swords.	Desenvolver espadas.
+Data/Cave/CaveStrData.mbb	-1	3	211	69	Develop guns.	Desenvolver armas.
+Data/Cave/CaveStrData.mbb	-1	3	212	76	Develop armor.	Desenvolver armaduras.
+Data/Cave/CaveStrData.mbb	-1	3	213	104	Develop accessories.	Desenvolver acessórios.
+Data/Cave/CaveStrData.mbb	-1	3	214	89	Develop sub apps.	Desenvolver Sub Apps.
+Data/Cave/CaveStrData.mbb	-1	3	215	72	Develop items.	Desenvolver itens.
+Data/Cave/CaveStrData.mbb	-1	3	220	200	Dispose of weapons, armor, accessories,{NL}and items.	Descartar armas, armaduras, acessórios{NL}e itens.
+Data/Cave/CaveStrData.mbb	-1	3	221	87	Dispose of forma.	Descartar forma.
+Data/Cave/CaveStrData.mbb	-1	3	250	138	View the Sub Apps you have.	Ver os Sub Apps que você possui.
+Data/Cave/CaveStrData.mbb	-1	4	0	23	Deck	Convés
+Data/Cave/CaveStrData.mbb	-1	4	100	49	Disembark	Desembarcar
+Data/Cave/CaveStrData.mbb	-1	4	101	20	Talk	Falar
+Data/Cave/CaveStrData.mbb	-1	4	102	24	Move	Mover
+Data/Cave/CaveStrData.mbb	-1	4	110	23	{COLOR:0004}Next{COLOR:0001}	{COLOR:0004}Próx.{COLOR:0001}
+Data/Cave/CaveStrData.mbb	-1	4	111	23	{COLOR:0004}Back{COLOR:0001}	{COLOR:0004}Voltar{COLOR:0001}
+Data/Cave/CaveStrData.mbb	-1	4	200	152	Select a sector to investigate.	Selecione um setor para investigar.
+Data/Cave/CaveStrData.mbb	-1	4	201	141	Speak to people in the room.	Falar com as pessoas na sala.
+Data/Cave/CaveStrData.mbb	-1	4	202	125	Go elsewhere on the ship.	Ir para outro lugar da nave.
+Data/Cave/CaveStrData.mbb	-1	4	203	140	You cannot select that now.	Você não pode selecionar isso agora.
+Data/Cave/CaveStrData.mbb	-1	4	210	98	Enter sector Antlia.	Entrar no setor Antlia.
+Data/Cave/CaveStrData.mbb	-1	4	211	104	Enter sector Bootes.	Entrar no setor Bootes.
+Data/Cave/CaveStrData.mbb	-1	4	212	101	Enter sector Carina.	Entrar no setor Carina.
+Data/Cave/CaveStrData.mbb	-1	4	213	116	Enter sector Delphinus.	Entrar no setor Delphinus.
+Data/Cave/CaveStrData.mbb	-1	4	214	111	Enter sector Eridanus.	Entrar no setor Eridanus.
+Data/Cave/CaveStrData.mbb	-1	4	215	110	Enter Jack's Squad HQ.	Entrar no QG do Esquadrão Jack.
+Data/Cave/CaveStrData.mbb	-1	4	216	104	Enter sector Fornax.	Entrar no setor Fornax.
+Data/Cave/CaveStrData.mbb	-1	4	217	92	Enter sector Grus.	Entrar no setor Grus.
+Data/Cave/CaveStrData.mbb	-1	4	218	124	Enter sector Horologium.	Entrar no setor Horologium.
+Data/Cave/CaveStrData.mbb	-1	4	250	96	View other sectors.	Ver outros setores.
+Data/Cave/CaveStrData.mbb	-1	4	251	96	View other sectors.	Ver outros setores.
+Data/Cave/CaveStrData.mbb	-1	5	0	100	{W:8006}{W:0001}{COLOR:0002}{W:8098} Who will you talk to?{COLOR:0001}{NL}{PAGE}{W:806D}{W:0001}                      {NL}{PAGE}{W:806D}{W:0002}                      {NL}{PAGE}No one{NL}	{W:8006}{W:0001}{COLOR:0002}{W:8098} Com quem você vai falar?{COLOR:0001}{NL}{PAGE}{W:806D}{W:0001}                      {NL}{PAGE}{W:806D}{W:0002}                      {NL}{PAGE}Ninguém{NL}
+Data/Cave/CaveStrData.mbb	-1	5	1	100	{W:8006}{W:0001}{COLOR:0002}{W:8098} Who will you talk to?{COLOR:0001}{NL}{PAGE}{W:806D}{W:0001}                      {NL}{PAGE}{W:806D}{W:0002}                      {NL}{PAGE}{W:806D}{W:0003}                      {NL}{PAGE}No one{NL}	{W:8006}{W:0001}{COLOR:0002}{W:8098} Com quem você vai falar?{COLOR:0001}{NL}{PAGE}{W:806D}{W:0001}                      {NL}{PAGE}{W:806D}{W:0002}                      {NL}{PAGE}{W:806D}{W:0003}                      {NL}{PAGE}Ninguém{NL}
+Data/Cave/CaveStrData.mbb	-1	5	2	100	{W:8006}{W:0001}{COLOR:0002}{W:8098} Who will you talk to?{COLOR:0001}{NL}{PAGE}{W:806D}{W:0001}                      {NL}{PAGE}{W:806D}{W:0002}                      {NL}{PAGE}{W:806D}{W:0003}                      {NL}{PAGE}{W:806D}{W:0004}                      {NL}{PAGE}No one{NL}	{W:8006}{W:0001}{COLOR:0002}{W:8098} Com quem você vai falar?{COLOR:0001}{NL}{PAGE}{W:806D}{W:0001}                      {NL}{PAGE}{W:806D}{W:0002}                      {NL}{PAGE}{W:806D}{W:0003}                      {NL}{PAGE}{W:806D}{W:0004}                      {NL}{PAGE}Ninguém{NL}
+Data/Cave/CaveStrData.mbb	-1	5	90	131	{COLOR:0002}{W:8098} Manufacture the {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}{NL}for {COLOR:0003}{W:806C}{W:0001}      {SEP} Macca{COLOR:0002}?{NL}	{COLOR:0002}{W:8098} Fabricar {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}{NL}por {COLOR:0003}{W:806C}{W:0001}      {SEP} Macca{COLOR:0002}?{NL}
+Data/Cave/CaveStrData.mbb	-1	5	91	98	{COLOR:0002}{W:8098} Equip the {W:8067}{W:8006}              {SEP}?{NL}{COLOR:0004}	{COLOR:0002}{W:8098} Equipar {W:8067}{W:8006}              {SEP}?{NL}{COLOR:0004}
+Data/Cave/CaveStrData.mbb	-1	5	92	137	{COLOR:0002}{W:8098} You equipped the {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}.{NL}	{COLOR:0002}{W:8098} Você equipou {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}.{NL}
+Data/Cave/CaveStrData.mbb	-1	5	93	118	{COLOR:0002}{W:8098} Dispose of the {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}{NL}for {COLOR:0003}{W:806C}{W:0001}      {SEP} Macca{COLOR:0002}?{NL}	{COLOR:0002}{W:8098} Descartar {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}{NL}por {COLOR:0003}{W:806C}{W:0001}      {SEP} Macca{COLOR:0002}?{NL}
+Data/Cave/CaveStrData.mbb	-1	5	100	140	{COLOR:0002}{W:8098} Enter sector {W:806D}{W:0001}                      {SEP}?{NL}{COLOR:0004}	{COLOR:0002}{W:8098} Entrar no setor {W:806D}{W:0001}                      {SEP}?{NL}{COLOR:0004}
+Data/Cave/CaveStrData.mbb	-1	5	101	131	{COLOR:0002}{W:8098} You are now able to enter{NL}sector {COLOR:0003}{W:806D}{W:0001}                      {COLOR:0002}.	{COLOR:0002}{W:8098} Agora você pode entrar no{NL}setor {COLOR:0003}{W:806D}{W:0001}                      {COLOR:0002}.
+Data/ClearDataSave/CDS_StrData.mbb	-1	0	0	340	You can save your gameplay to this{NL}point on a Clear Data file.{WAIT}When you begin from a Clear Data{NL}file, you keep your Compendium,{NL}Macca, items, equipment, and forma.{WAIT}Your demon stock will also start{NL}at 12 and level restrictions{NL}on fusion are lifted.	Você pode salvar seu progresso até{NL}este ponto em um arquivo Clear Data.{WAIT}Ao começar de um arquivo Clear Data,{NL}você mantém seu Compêndio, Macca,{NL}itens, equipamentos e formas.{WAIT}Seu estoque de demônios também{NL}começará em 12 e as restrições de{NL}nível para fusão serão removidas.
+Data/Dungeon/ActWndMess.mbb	-1	0	0	54	Unassigned	Não atribuído
+Data/Dungeon/ActWndMess.mbb	-1	0	1	20	Talk	Falar
+Data/Dungeon/ActWndMess.mbb	-1	0	2	39	Examine	Examinar
+Data/Dungeon/ActWndMess.mbb	-1	0	3	23	Scan	Escanear
+Data/Dungeon/ActWndMess.mbb	-1	0	4	24	Open	Abrir
+Data/Dungeon/ActWndMess.mbb	-1	0	5	27	Enter	Entrar
+Data/Dungeon/ActWndMess.mbb	-1	0	6	25	Climb	Subir
+Data/Dungeon/ActWndMess.mbb	-1	0	7	41	Descend	Descer
+Data/Dungeon/ActWndMess.mbb	-1	0	8	27	Enter	Entrar
+Data/Dungeon/ActWndMess.mbb	-1	0	9	39	Examine	Examinar
+Data/Dungeon/ActWndMess.mbb	-1	0	10	34	Return	Recolher
+Data/Dungeon/ActWndMess.mbb	-1	0	11	27	Enter	Entrar
+Data/Dungeon/AreaNameData.mbb	-1	0	0	28	Antlia	Antlia
+Data/Dungeon/AreaNameData.mbb	-1	0	1	34	Bootes	Bootes
+Data/Dungeon/AreaNameData.mbb	-1	0	2	31	Carina	Carina
+Data/Dungeon/AreaNameData.mbb	-1	0	3	46	Delphinus	Delphinus
+Data/Dungeon/AreaNameData.mbb	-1	0	4	41	Eridanus	Eridanus
+Data/Dungeon/AreaNameData.mbb	-1	0	5	34	Fornax	Fornax
+Data/Dungeon/AreaNameData.mbb	-1	0	6	22	Grus	Grus
+Data/Dungeon/AreaNameData.mbb	-1	0	7	54	Horologium	Horologium
+Data/Dungeon/AreaNameData.mbb	-1	0	8	76	Jack's Squad HQ	QG do Esquadrão Jack
+Data/Dungeon/AreaNameData.mbb	-1	0	10	15	???	???
+Data/Dungeon/FloorNameData.mbb	-1	0	0	17	B2F	B2F
+Data/Dungeon/FloorNameData.mbb	-1	0	1	15	B1F	B1F
+Data/Dungeon/FloorNameData.mbb	-1	0	2	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	10	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	11	11	2F	2F
+Data/Dungeon/FloorNameData.mbb	-1	0	12	11	3F	3F
+Data/Dungeon/FloorNameData.mbb	-1	0	13	12	4F	4F
+Data/Dungeon/FloorNameData.mbb	-1	0	14	11	5F	5F
+Data/Dungeon/FloorNameData.mbb	-1	0	15	11	6F	6F
+Data/Dungeon/FloorNameData.mbb	-1	0	16	11	7F	7F
+Data/Dungeon/FloorNameData.mbb	-1	0	17	11	8F	8F
+Data/Dungeon/FloorNameData.mbb	-1	0	20	15	B1F	B1F
+Data/Dungeon/FloorNameData.mbb	-1	0	21	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	22	11	2F	2F
+Data/Dungeon/FloorNameData.mbb	-1	0	23	11	3F	3F
+Data/Dungeon/FloorNameData.mbb	-1	0	24	12	4F	4F
+Data/Dungeon/FloorNameData.mbb	-1	0	30	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	31	11	2F	2F
+Data/Dungeon/FloorNameData.mbb	-1	0	32	11	3F	3F
+Data/Dungeon/FloorNameData.mbb	-1	0	33	12	4F	4F
+Data/Dungeon/FloorNameData.mbb	-1	0	34	11	5F	5F
+Data/Dungeon/FloorNameData.mbb	-1	0	35	11	6F	6F
+Data/Dungeon/FloorNameData.mbb	-1	0	36	11	7F	7F
+Data/Dungeon/FloorNameData.mbb	-1	0	37	11	8F	8F
+Data/Dungeon/FloorNameData.mbb	-1	0	38	11	9F	9F
+Data/Dungeon/FloorNameData.mbb	-1	0	40	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	41	11	2F	2F
+Data/Dungeon/FloorNameData.mbb	-1	0	42	11	3F	3F
+Data/Dungeon/FloorNameData.mbb	-1	0	43	12	4F	4F
+Data/Dungeon/FloorNameData.mbb	-1	0	44	11	5F	5F
+Data/Dungeon/FloorNameData.mbb	-1	0	45	11	6F	6F
+Data/Dungeon/FloorNameData.mbb	-1	0	46	11	7F	7F
+Data/Dungeon/FloorNameData.mbb	-1	0	47	11	8F	8F
+Data/Dungeon/FloorNameData.mbb	-1	0	48	11	9F	9F
+Data/Dungeon/FloorNameData.mbb	-1	0	49	18	TOP	TOPO
+Data/Dungeon/FloorNameData.mbb	-1	0	50	17	B7F	B7F
+Data/Dungeon/FloorNameData.mbb	-1	0	51	17	B6F	B6F
+Data/Dungeon/FloorNameData.mbb	-1	0	52	17	B5F	B5F
+Data/Dungeon/FloorNameData.mbb	-1	0	53	18	B4F	B4F
+Data/Dungeon/FloorNameData.mbb	-1	0	54	17	B3F	B3F
+Data/Dungeon/FloorNameData.mbb	-1	0	55	17	B2F	B2F
+Data/Dungeon/FloorNameData.mbb	-1	0	56	15	B1F	B1F
+Data/Dungeon/FloorNameData.mbb	-1	0	57	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	60	18	B4F	B4F
+Data/Dungeon/FloorNameData.mbb	-1	0	61	17	B3F	B3F
+Data/Dungeon/FloorNameData.mbb	-1	0	62	17	B2F	B2F
+Data/Dungeon/FloorNameData.mbb	-1	0	63	15	B1F	B1F
+Data/Dungeon/FloorNameData.mbb	-1	0	64	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	70	17	B9F	B9F
+Data/Dungeon/FloorNameData.mbb	-1	0	71	17	B8F	B8F
+Data/Dungeon/FloorNameData.mbb	-1	0	72	17	B7F	B7F
+Data/Dungeon/FloorNameData.mbb	-1	0	73	17	B6F	B6F
+Data/Dungeon/FloorNameData.mbb	-1	0	74	17	B5F	B5F
+Data/Dungeon/FloorNameData.mbb	-1	0	75	18	B4F	B4F
+Data/Dungeon/FloorNameData.mbb	-1	0	76	17	B3F	B3F
+Data/Dungeon/FloorNameData.mbb	-1	0	77	17	B2F	B2F
+Data/Dungeon/FloorNameData.mbb	-1	0	78	15	B1F	B1F
+Data/Dungeon/FloorNameData.mbb	-1	0	79	9	1F	1F
+Data/Dungeon/FloorNameData.mbb	-1	0	80	15	B1F	B1F
+Data/Dungeon/FloorNameData.mbb	-1	0	81	9	1F	1F
+Data/Keyboard/Keyboard.mbb	-1	0	0	26	Error	Erro
+Data/Keyboard/Keyboard.mbb	-1	0	50	56	Name Entry	Inserir Nome
+Data/Keyboard/Keyboard.mbb	-1	0	51	45	Password	Senha
+Data/Keyboard/Keyboard.mbb	-1	0	100	43	Hiragana	Hiragana
+Data/Keyboard/Keyboard.mbb	-1	0	101	46	Katakana	Katakana
+Data/Keyboard/Keyboard.mbb	-1	0	102	44	Alphabet	Alfabeto
+Data/Keyboard/Keyboard.mbb	-1	0	103	39	Symbols	Símbolos
+Data/Keyboard/Keyboard.mbb	-1	0	110	108	Enter your last name.	Digite seu sobrenome.
+Data/Keyboard/Keyboard.mbb	-1	0	111	111	Enter your first name.	Digite seu nome.
+Data/Keyboard/Keyboard.mbb	-1	0	112	88	Enter a password.	Digite uma senha.
+Data/Keyboard/Keyboard.mbb	-1	0	120	205	Your name is {COLOR:0003}{W:806D}{W:0001}                      {SEP} {W:806D}{W:0002}                      {COLOR:0001}?{NL}	Seu nome é {COLOR:0003}{W:806D}{W:0001}                      {SEP} {W:806D}{W:0002}                      {COLOR:0001}?{NL}
+Data/Keyboard/Keyboard.mbb	-1	0	121	101	Enter this password?{NL}	Inserir esta senha?{NL}
+Data/Keyboard/Keyboard.mbb	-1	0	122	172	You have not entered a last name.	Você não digitou um sobrenome.
+Data/Keyboard/Keyboard.mbb	-1	0	123	154	This name cannot be used.{NL}Please enter a different name.	Este nome não pode ser usado.{NL}Por favor, digite outro nome.
+Data/Keyboard/Keyboard.mbb	-1	0	124	115	This password is invalid.	Esta senha é inválida.
+Data/Keyboard/Keyboard.mbb	-1	0	125	175	You have not entered a first name.	Você não digitou um nome.
+Data/Keyboard/Keyboard.mbb	-1	1	0	4	1	1
+Data/Keyboard/Keyboard.mbb	-1	1	1	6	2	2
+Data/Keyboard/Keyboard.mbb	-1	1	2	6	3	3
+Data/Keyboard/Keyboard.mbb	-1	1	3	7	4	4
+Data/Keyboard/Keyboard.mbb	-1	1	4	6	5	5
+Data/Keyboard/Keyboard.mbb	-1	1	5	6	6	6
+Data/Keyboard/Keyboard.mbb	-1	1	6	6	7	7
+Data/Keyboard/Keyboard.mbb	-1	1	7	6	8	8
+Data/Keyboard/Keyboard.mbb	-1	1	8	6	9	9
+Data/Keyboard/Keyboard.mbb	-1	1	9	6	0	0
+Data/Keyboard/Keyboard.mbb	-1	1	10	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	1	11	6	A	A
+Data/Keyboard/Keyboard.mbb	-1	1	12	6	B	B
+Data/Keyboard/Keyboard.mbb	-1	1	13	6	C	C
+Data/Keyboard/Keyboard.mbb	-1	1	14	6	D	D
+Data/Keyboard/Keyboard.mbb	-1	1	15	5	E	E
+Data/Keyboard/Keyboard.mbb	-1	1	16	5	F	F
+Data/Keyboard/Keyboard.mbb	-1	1	17	6	G	G
+Data/Keyboard/Keyboard.mbb	-1	1	18	6	H	H
+Data/Keyboard/Keyboard.mbb	-1	1	19	2	I	I
+Data/Keyboard/Keyboard.mbb	-1	1	20	5	J	J
+Data/Keyboard/Keyboard.mbb	-1	1	21	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	1	22	6	K	K
+Data/Keyboard/Keyboard.mbb	-1	1	23	5	L	L
+Data/Keyboard/Keyboard.mbb	-1	1	24	6	M	M
+Data/Keyboard/Keyboard.mbb	-1	1	25	6	N	N
+Data/Keyboard/Keyboard.mbb	-1	1	26	6	O	O
+Data/Keyboard/Keyboard.mbb	-1	1	27	6	P	P
+Data/Keyboard/Keyboard.mbb	-1	1	28	6	Q	Q
+Data/Keyboard/Keyboard.mbb	-1	1	29	6	R	R
+Data/Keyboard/Keyboard.mbb	-1	1	30	5	S	S
+Data/Keyboard/Keyboard.mbb	-1	1	31	6	T	T
+Data/Keyboard/Keyboard.mbb	-1	1	32	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	1	33	6	U	U
+Data/Keyboard/Keyboard.mbb	-1	1	34	6	V	V
+Data/Keyboard/Keyboard.mbb	-1	1	35	6	W	W
+Data/Keyboard/Keyboard.mbb	-1	1	36	6	X	X
+Data/Keyboard/Keyboard.mbb	-1	1	37	6	Y	Y
+Data/Keyboard/Keyboard.mbb	-1	1	38	5	Z	Z
+Data/Keyboard/Keyboard.mbb	-1	1	39	6	$	$
+Data/Keyboard/Keyboard.mbb	-1	1	40	8	%	%
+Data/Keyboard/Keyboard.mbb	-1	1	41	6	\\	\\
+Data/Keyboard/Keyboard.mbb	-1	1	42	8	#	#
+Data/Keyboard/Keyboard.mbb	-1	1	43	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	1	44	6	+	+
+Data/Keyboard/Keyboard.mbb	-1	1	45	6	-	-
+Data/Keyboard/Keyboard.mbb	-1	1	46	6	×	×
+Data/Keyboard/Keyboard.mbb	-1	1	47	6	÷	÷
+Data/Keyboard/Keyboard.mbb	-1	1	48	6	=	=
+Data/Keyboard/Keyboard.mbb	-1	1	49	4	.	.
+Data/Keyboard/Keyboard.mbb	-1	1	50	4	,	,
+Data/Keyboard/Keyboard.mbb	-1	1	51	5	(	(
+Data/Keyboard/Keyboard.mbb	-1	1	52	5	)	)
+Data/Keyboard/Keyboard.mbb	-1	1	53	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	1	54	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	2	0	4	1	1
+Data/Keyboard/Keyboard.mbb	-1	2	1	6	2	2
+Data/Keyboard/Keyboard.mbb	-1	2	2	6	3	3
+Data/Keyboard/Keyboard.mbb	-1	2	3	7	4	4
+Data/Keyboard/Keyboard.mbb	-1	2	4	6	5	5
+Data/Keyboard/Keyboard.mbb	-1	2	5	6	6	6
+Data/Keyboard/Keyboard.mbb	-1	2	6	6	7	7
+Data/Keyboard/Keyboard.mbb	-1	2	7	6	8	8
+Data/Keyboard/Keyboard.mbb	-1	2	8	6	9	9
+Data/Keyboard/Keyboard.mbb	-1	2	9	6	0	0
+Data/Keyboard/Keyboard.mbb	-1	2	10	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	2	11	6	a	a
+Data/Keyboard/Keyboard.mbb	-1	2	12	6	b	b
+Data/Keyboard/Keyboard.mbb	-1	2	13	6	c	c
+Data/Keyboard/Keyboard.mbb	-1	2	14	6	d	d
+Data/Keyboard/Keyboard.mbb	-1	2	15	6	e	e
+Data/Keyboard/Keyboard.mbb	-1	2	16	5	f	f
+Data/Keyboard/Keyboard.mbb	-1	2	17	6	g	g
+Data/Keyboard/Keyboard.mbb	-1	2	18	6	h	h
+Data/Keyboard/Keyboard.mbb	-1	2	19	2	i	i
+Data/Keyboard/Keyboard.mbb	-1	2	20	4	j	j
+Data/Keyboard/Keyboard.mbb	-1	2	21	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	2	22	5	k	k
+Data/Keyboard/Keyboard.mbb	-1	2	23	3	l	l
+Data/Keyboard/Keyboard.mbb	-1	2	24	8	m	m
+Data/Keyboard/Keyboard.mbb	-1	2	25	6	n	n
+Data/Keyboard/Keyboard.mbb	-1	2	26	6	o	o
+Data/Keyboard/Keyboard.mbb	-1	2	27	6	p	p
+Data/Keyboard/Keyboard.mbb	-1	2	28	6	q	q
+Data/Keyboard/Keyboard.mbb	-1	2	29	5	r	r
+Data/Keyboard/Keyboard.mbb	-1	2	30	5	s	s
+Data/Keyboard/Keyboard.mbb	-1	2	31	5	t	t
+Data/Keyboard/Keyboard.mbb	-1	2	32	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	2	33	6	u	u
+Data/Keyboard/Keyboard.mbb	-1	2	34	6	v	v
+Data/Keyboard/Keyboard.mbb	-1	2	35	6	w	w
+Data/Keyboard/Keyboard.mbb	-1	2	36	6	x	x
+Data/Keyboard/Keyboard.mbb	-1	2	37	6	y	y
+Data/Keyboard/Keyboard.mbb	-1	2	38	6	z	z
+Data/Keyboard/Keyboard.mbb	-1	2	39	6	$	$
+Data/Keyboard/Keyboard.mbb	-1	2	40	8	%	%
+Data/Keyboard/Keyboard.mbb	-1	2	41	6	\\	\\
+Data/Keyboard/Keyboard.mbb	-1	2	42	8	#	#
+Data/Keyboard/Keyboard.mbb	-1	2	43	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	2	44	6	+	+
+Data/Keyboard/Keyboard.mbb	-1	2	45	6	-	-
+Data/Keyboard/Keyboard.mbb	-1	2	46	6	×	×
+Data/Keyboard/Keyboard.mbb	-1	2	47	6	÷	÷
+Data/Keyboard/Keyboard.mbb	-1	2	48	6	=	=
+Data/Keyboard/Keyboard.mbb	-1	2	49	4	.	.
+Data/Keyboard/Keyboard.mbb	-1	2	50	4	,	,
+Data/Keyboard/Keyboard.mbb	-1	2	51	5	(	(
+Data/Keyboard/Keyboard.mbb	-1	2	52	5	)	)
+Data/Keyboard/Keyboard.mbb	-1	2	53	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	2	54	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	0	6	<	<
+Data/Keyboard/Keyboard.mbb	-1	3	1	6	>	>
+Data/Keyboard/Keyboard.mbb	-1	3	2	5	(	(
+Data/Keyboard/Keyboard.mbb	-1	3	3	5	)	)
+Data/Keyboard/Keyboard.mbb	-1	3	4	5	[	[
+Data/Keyboard/Keyboard.mbb	-1	3	5	5	]	]
+Data/Keyboard/Keyboard.mbb	-1	3	6	6	/	/
+Data/Keyboard/Keyboard.mbb	-1	3	7	6	\\	\\
+Data/Keyboard/Keyboard.mbb	-1	3	8	4	|	|
+Data/Keyboard/Keyboard.mbb	-1	3	9	4	´	´
+Data/Keyboard/Keyboard.mbb	-1	3	10	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	3	11	8	*	*
+Data/Keyboard/Keyboard.mbb	-1	3	12	6	$	$
+Data/Keyboard/Keyboard.mbb	-1	3	13	8	%	%
+Data/Keyboard/Keyboard.mbb	-1	3	14	7	&	&
+Data/Keyboard/Keyboard.mbb	-1	3	15	4	!	!
+Data/Keyboard/Keyboard.mbb	-1	3	16	5	?	?
+Data/Keyboard/Keyboard.mbb	-1	3	17	8	#	#
+Data/Keyboard/Keyboard.mbb	-1	3	18	8	~	~
+Data/Keyboard/Keyboard.mbb	-1	3	19	4	^	^
+Data/Keyboard/Keyboard.mbb	-1	3	20	3	`	`
+Data/Keyboard/Keyboard.mbb	-1	3	21	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	3	22	6	+	+
+Data/Keyboard/Keyboard.mbb	-1	3	23	6	-	-
+Data/Keyboard/Keyboard.mbb	-1	3	24	6	×	×
+Data/Keyboard/Keyboard.mbb	-1	3	25	6	÷	÷
+Data/Keyboard/Keyboard.mbb	-1	3	26	6	=	=
+Data/Keyboard/Keyboard.mbb	-1	3	27	4	,	,
+Data/Keyboard/Keyboard.mbb	-1	3	28	4	.	.
+Data/Keyboard/Keyboard.mbb	-1	3	29	4	;	;
+Data/Keyboard/Keyboard.mbb	-1	3	30	4	:	:
+Data/Keyboard/Keyboard.mbb	-1	3	31	4	·	·
+Data/Keyboard/Keyboard.mbb	-1	3	32	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	3	33	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	34	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	35	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	36	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	37	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	38	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	39	2	'	'
+Data/Keyboard/Keyboard.mbb	-1	3	40	6	\{	\{
+Data/Keyboard/Keyboard.mbb	-1	3	41	6	\}	\}
+Data/Keyboard/Keyboard.mbb	-1	3	42	6	_	_
+Data/Keyboard/Keyboard.mbb	-1	3	43	0	{RAW:0180}	{RAW:0180}
+Data/Keyboard/Keyboard.mbb	-1	3	44	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	45	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	46	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	47	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	48	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	49	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	50	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	51	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	52	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	53	3	 	 
+Data/Keyboard/Keyboard.mbb	-1	3	54	3	 	 
+Data/Record/RecordMess.mbb	-1	0	0	86	The Battle Begins	A Batalha Começa
+Data/Record/RecordMess.mbb	-1	0	1	72	The War Begins	A Guerra Começa
+Data/Record/RecordMess.mbb	-1	0	2	101	The Ultimate Weapon	A Arma Suprema
+Data/Record/RecordMess.mbb	-1	0	3	126	Mutual Admiration Society	Sociedade de Admiração Mútua
+Data/Record/RecordMess.mbb	-1	0	4	67	Give and Take	Dar e Receber
+Data/Record/RecordMess.mbb	-1	0	5	88	Say it with Flowers	Diga com Flores
+Data/Record/RecordMess.mbb	-1	0	6	55	Nice Assist!	Bela Assistência!
+Data/Record/RecordMess.mbb	-1	0	7	48	Teamwork	Trabalho em Equipe
+Data/Record/RecordMess.mbb	-1	0	8	82	Brothers in Arms	Irmãos de Armas
+Data/Record/RecordMess.mbb	-1	0	9	71	Sunset Capote	Capote do Pôr do Sol
+Data/Record/RecordMess.mbb	-1	0	10	45	Dirge in G	Canto Fúnebre em Sol
+Data/Record/RecordMess.mbb	-1	0	11	89	Nighty Night, Alice	Boa Noite, Alice
+Data/Record/RecordMess.mbb	-1	0	12	140	Slayer of the Crimson Knight	Algoz do Cavaleiro Carmesim
+Data/Record/RecordMess.mbb	-1	0	13	127	Slayer of the White Knight	Algoz do Cavaleiro Branco
+Data/Record/RecordMess.mbb	-1	0	14	128	Slayer of the Black Knight	Algoz do Cavaleiro Negro
+Data/Record/RecordMess.mbb	-1	0	15	123	Slayer of the Cold Knight	Algoz do Cavaleiro Frio
+Data/Record/RecordMess.mbb	-1	0	16	105	Triumph Over the End	Triunfo Sobre o Fim
+Data/Record/RecordMess.mbb	-1	0	17	121	The Fallen Golden Goblet	O Cálice Dourado Caído
+Data/Record/RecordMess.mbb	-1	0	18	30	Squire	Escudeiro
+Data/Record/RecordMess.mbb	-1	0	19	35	Warrior	Guerreiro
+Data/Record/RecordMess.mbb	-1	0	20	50	Destroyer	Destruidor
+Data/Record/RecordMess.mbb	-1	0	21	59	Runaway Kid	Garoto Fujão
+Data/Record/RecordMess.mbb	-1	0	22	65	Chicken-Wuss	Amarelão
+Data/Record/RecordMess.mbb	-1	0	23	62	Road Runner	Papa-Léguas
+Data/Record/RecordMess.mbb	-1	0	24	104	Pandemonium Tourist	Turista do Pandemônio
+Data/Record/RecordMess.mbb	-1	0	25	107	Pandemonium Regular	Frequentador do Pandemônio
+Data/Record/RecordMess.mbb	-1	0	26	102	Pandemonium Master	Mestre do Pandemônio
+Data/Record/RecordMess.mbb	-1	0	27	83	Forma Dilettante	Diletante de Forma
+Data/Record/RecordMess.mbb	-1	0	28	41	Hawkeye	Olho de Águia
+Data/Record/RecordMess.mbb	-1	0	29	67	Forma Hunter	Caçador de Forma
+Data/Record/RecordMess.mbb	-1	0	30	53	Challenger	Desafiante
+Data/Record/RecordMess.mbb	-1	0	31	69	Demon Hunter	Caçador de Demônios
+Data/Record/RecordMess.mbb	-1	0	32	85	Seek and Destroy	Buscar e Destruir
+Data/Record/RecordMess.mbb	-1	0	33	82	Treasure Hunter	Caçador de Tesouros
+Data/Record/RecordMess.mbb	-1	0	34	75	Expert Tracker	Rastreador Experiente
+Data/Record/RecordMess.mbb	-1	0	35	128	Through the Looking Glass	Através do Espelho
+Data/Record/RecordMess.mbb	-1	0	36	63	Open Sesame	Abre-te Sésamo
+Data/Record/RecordMess.mbb	-1	0	37	56	Clear Vision	Visão Clara
+Data/Record/RecordMess.mbb	-1	0	38	58	Planewalker	Andarilho Planar
+Data/Record/RecordMess.mbb	-1	0	39	97	Demonica QA Tester	Testador QA da Demonica
+Data/Record/RecordMess.mbb	-1	0	40	59	Crab Master	Mestre dos Caranguejos
+Data/Record/RecordMess.mbb	-1	0	41	68	Shrimp Master	Mestre dos Camarões
+Data/Record/RecordMess.mbb	-1	0	42	59	The First Pit	O Primeiro Fosso
+Data/Record/RecordMess.mbb	-1	0	43	92	Such Tempting Pits	Fossos Tão Tentadores
+Data/Record/RecordMess.mbb	-1	0	44	79	O Brave New Pit!	Ó Admirável Fosso Novo!
+Data/Record/RecordMess.mbb	-1	0	45	65	Demon Friend	Amigo dos Demônios
+Data/Record/RecordMess.mbb	-1	0	46	63	Demon Scout	Recrutador de Demônios
+Data/Record/RecordMess.mbb	-1	0	47	95	Demon Connections	Contatos Demoníacos
+Data/Record/RecordMess.mbb	-1	0	48	118	Blessings of the Demons	Bênçãos dos Demônios
+Data/Record/RecordMess.mbb	-1	0	49	66	Silver Tongue	Língua de Prata
+Data/Record/RecordMess.mbb	-1	0	50	57	Charismatic	Carismático
+Data/Record/RecordMess.mbb	-1	0	51	83	Demon Allowance	Mesada Demoníaca
+Data/Record/RecordMess.mbb	-1	0	52	69	Demon Income	Renda Demoníaca
+Data/Record/RecordMess.mbb	-1	0	53	100	Demon Business Plan	Plano de Negócios Demoníaco
+Data/Record/RecordMess.mbb	-1	0	54	55	Day Trader	Investidor Diário
+Data/Record/RecordMess.mbb	-1	0	55	70	Wall Street Kid	Garoto de Wall Street
+Data/Record/RecordMess.mbb	-1	0	56	69	Philanthropist	Filantropo
+Data/Record/RecordMess.mbb	-1	0	57	84	Apprentice Fuser	Aprendiz da Fusão
+Data/Record/RecordMess.mbb	-1	0	58	65	Fuser Artisan	Artesão da Fusão
+Data/Record/RecordMess.mbb	-1	0	59	93	Creator of Demons	Criador de Demônios
+Data/Record/RecordMess.mbb	-1	0	60	104	Accidents Will Happen	Acidentes Acontecem
+Data/Record/RecordMess.mbb	-1	0	61	119	Accidentally on Purpose	Acidente Proposital
+Data/Record/RecordMess.mbb	-1	0	62	77	Accident Addict	Viciado em Acidentes
+Data/Record/RecordMess.mbb	-1	0	63	87	Delver of Secrets	Explorador de Segredos
+Data/Record/RecordMess.mbb	-1	0	64	97	Supernatural Squad	Esquadrão Sobrenatural
+Data/Record/RecordMess.mbb	-1	0	65	113	Supernatural Regiment	Regimento Sobrenatural
+Data/Record/RecordMess.mbb	-1	0	66	93	Supernatural Army	Exército Sobrenatural
+Data/Record/RecordMess.mbb	-1	0	67	73	Hymn of Praise	Hino de Louvor
+Data/Record/RecordMess.mbb	-1	0	68	75	True Intentions	Verdadeiras Intenções
+Data/Record/RecordMess.mbb	-1	0	69	119	The Radiant World of Old	O Radiante Mundo de Outrora
+Data/Record/RecordMess.mbb	-1	0	70	91	Schwarzwelt Gofer	Faz-Tudo de Schwarzwelt
+Data/Record/RecordMess.mbb	-1	0	71	87	Schwarzwelt Fixer	Solucionador de Schwarzwelt
+Data/Record/RecordMess.mbb	-1	0	72	81	Schwarzwelt Don	Don de Schwarzwelt
+Data/Record/RecordMess.mbb	-1	0	73	51	Item Store	Loja de Itens
+Data/Record/RecordMess.mbb	-1	0	74	59	Item Library	Biblioteca de Itens
+Data/Record/RecordMess.mbb	-1	0	75	61	Item Museum	Museu de Itens
+Data/Record/RecordMess.mbb	-1	0	76	58	Sword Store	Loja de Espadas
+Data/Record/RecordMess.mbb	-1	0	77	66	Sword Library	Biblioteca de Espadas
+Data/Record/RecordMess.mbb	-1	0	78	68	Sword Museum	Museu de Espadas
+Data/Record/RecordMess.mbb	-1	0	79	60	Armor Store	Loja de Armaduras
+Data/Record/RecordMess.mbb	-1	0	80	68	Armor Library	Biblioteca de Armaduras
+Data/Record/RecordMess.mbb	-1	0	81	70	Armor Museum	Museu de Armaduras
+Data/Record/RecordMess.mbb	-1	0	82	81	Accessory Store	Loja de Acessórios
+Data/Record/RecordMess.mbb	-1	0	83	89	Accessory Library	Biblioteca de Acessórios
+Data/Record/RecordMess.mbb	-1	0	84	91	Accessory Museum	Museu de Acessórios
+Data/Record/RecordMess.mbb	-1	0	85	48	App Store	Loja de Apps
+Data/Record/RecordMess.mbb	-1	0	86	56	App Library	Biblioteca de Apps
+Data/Record/RecordMess.mbb	-1	0	87	58	App Museum	Museu de Apps
+Data/Record/RecordMess.mbb	-1	0	88	88	Regular Customer	Cliente Fiel
+Data/Record/RecordMess.mbb	-1	0	89	61	Gold Member	Membro Ouro
+Data/Record/RecordMess.mbb	-1	0	90	82	Platinum Member	Membro Platina
+Data/Record/RecordMess.mbb	-1	0	91	106	Demon Carnage Medal	Medalha Carnificina Demoníaca
+Data/Record/RecordMess.mbb	-1	0	92	109	Humanity's Hope Medal	Medalha Esperança Humana
+Data/Record/RecordMess.mbb	-1	0	93	123	Master Researcher Medal	Medalha Mestre Pesquisador
+Data/Record/RecordMess.mbb	-1	0	94	108	Lateral Thinking Medal	Medalha Pensamento Lateral
+Data/Record/RecordMess.mbb	-1	0	95	135	Schwarzwelt Explorer Medal	Medalha Explorador de Schwarzwelt
+Data/Record/RecordMess.mbb	-1	0	96	120	Demon Negotiatior Medal	Medalha Negociador de Demônios
+Data/Record/RecordMess.mbb	-1	0	97	95	Demon Fusion Medal	Medalha Fusão de Demônios
+Data/Record/RecordMess.mbb	-1	0	98	122	Service Excellence Medal	Medalha Excelência em Serviço
+Data/Record/RecordMess.mbb	-1	0	99	86	Irving Walsh Medal	Medalha Irving Walsh
+Data/Record/RecordMess.mbb	-1	0	100	80	Beginner's Medal	Medalha do Iniciante
+Data/Record/RecordMess.mbb	-1	0	101	70	Expert's Medal	Medalha do Veterano
+Data/Record/RecordMess.mbb	-1	0	102	112	Strange Journey Medal	Medalha Strange Journey
+Data/Record/RecordMess.mbb	-1	0	103	48	Gun Store	Loja de Armas
+Data/Record/RecordMess.mbb	-1	0	104	56	Gun Library	Biblioteca de Armas
+Data/Record/RecordMess.mbb	-1	0	105	58	Gun Museum	Museu de Armas
+Data/Record/RecordMess.mbb	-1	0	128	54	Traversed 	Percorreu 
+Data/Record/RecordMess.mbb	-1	1	0	15	???	???
+Data/Record/RecordMess.mbb	-1	1	1	15	???	???
+Data/Record/RecordMess.mbb	-1	1	2	15	???	???
+Data/Record/RecordMess.mbb	-1	1	3	15	???	???
+Data/Record/RecordMess.mbb	-1	1	4	15	???	???
+Data/Record/RecordMess.mbb	-1	1	5	15	???	???
+Data/Record/RecordMess.mbb	-1	1	6	15	???	???
+Data/Record/RecordMess.mbb	-1	1	7	15	???	???
+Data/Record/RecordMess.mbb	-1	1	8	15	???	???
+Data/Record/RecordMess.mbb	-1	1	9	15	???	???
+Data/Record/RecordMess.mbb	-1	1	10	15	???	???
+Data/Record/RecordMess.mbb	-1	1	11	15	???	???
+Data/Record/RecordMess.mbb	-1	1	12	15	???	???
+Data/Record/RecordMess.mbb	-1	1	13	15	???	???
+Data/Record/RecordMess.mbb	-1	1	14	15	???	???
+Data/Record/RecordMess.mbb	-1	1	15	15	???	???
+Data/Record/RecordMess.mbb	-1	1	16	15	???	???
+Data/Record/RecordMess.mbb	-1	1	17	15	???	???
+Data/Record/RecordMess.mbb	-1	1	18	15	???	???
+Data/Record/RecordMess.mbb	-1	1	19	15	???	???
+Data/Record/RecordMess.mbb	-1	1	20	15	???	???
+Data/Record/RecordMess.mbb	-1	1	21	15	???	???
+Data/Record/RecordMess.mbb	-1	1	22	15	???	???
+Data/Record/RecordMess.mbb	-1	1	23	15	???	???
+Data/Record/RecordMess.mbb	-1	1	24	15	???	???
+Data/Record/RecordMess.mbb	-1	1	25	15	???	???
+Data/Record/RecordMess.mbb	-1	1	26	15	???	???
+Data/Record/RecordMess.mbb	-1	1	27	15	???	???
+Data/Record/RecordMess.mbb	-1	1	28	15	???	???
+Data/Record/RecordMess.mbb	-1	1	29	15	???	???
+Data/Record/RecordMess.mbb	-1	1	30	15	???	???
+Data/Record/RecordMess.mbb	-1	1	31	15	???	???
+Data/Record/RecordMess.mbb	-1	1	32	15	???	???
+Data/Record/RecordMess.mbb	-1	1	33	15	???	???
+Data/Record/RecordMess.mbb	-1	1	34	15	???	???
+Data/Record/RecordMess.mbb	-1	1	35	15	???	???
+Data/Record/RecordMess.mbb	-1	1	36	15	???	???
+Data/Record/RecordMess.mbb	-1	1	37	15	???	???
+Data/Record/RecordMess.mbb	-1	1	38	15	???	???
+Data/Record/RecordMess.mbb	-1	1	39	15	???	???
+Data/Record/RecordMess.mbb	-1	1	40	15	???	???
+Data/Record/RecordMess.mbb	-1	1	41	15	???	???
+Data/Record/RecordMess.mbb	-1	1	42	15	???	???
+Data/Record/RecordMess.mbb	-1	1	43	15	???	???
+Data/Record/RecordMess.mbb	-1	1	44	15	???	???
+Data/Record/RecordMess.mbb	-1	1	45	15	???	???
+Data/Record/RecordMess.mbb	-1	1	46	15	???	???
+Data/Record/RecordMess.mbb	-1	1	47	15	???	???
+Data/Record/RecordMess.mbb	-1	1	48	15	???	???
+Data/Record/RecordMess.mbb	-1	1	49	15	???	???
+Data/Record/RecordMess.mbb	-1	1	50	15	???	???
+Data/Record/RecordMess.mbb	-1	1	51	15	???	???
+Data/Record/RecordMess.mbb	-1	1	52	15	???	???
+Data/Record/RecordMess.mbb	-1	1	53	15	???	???
+Data/Record/RecordMess.mbb	-1	1	54	15	???	???
+Data/Record/RecordMess.mbb	-1	1	55	15	???	???
+Data/Record/RecordMess.mbb	-1	1	56	15	???	???
+Data/Record/RecordMess.mbb	-1	1	57	15	???	???
+Data/Record/RecordMess.mbb	-1	1	58	15	???	???
+Data/Record/RecordMess.mbb	-1	1	59	15	???	???
+Data/Record/RecordMess.mbb	-1	1	60	15	???	???
+Data/Record/RecordMess.mbb	-1	1	61	15	???	???
+Data/Record/RecordMess.mbb	-1	1	62	15	???	???
+Data/Record/RecordMess.mbb	-1	1	63	15	???	???
+Data/Record/RecordMess.mbb	-1	1	64	15	???	???
+Data/Record/RecordMess.mbb	-1	1	65	15	???	???
+Data/Record/RecordMess.mbb	-1	1	66	15	???	???
+Data/Record/RecordMess.mbb	-1	1	67	15	???	???
+Data/Record/RecordMess.mbb	-1	1	68	15	???	???
+Data/Record/RecordMess.mbb	-1	1	69	15	???	???
+Data/Record/RecordMess.mbb	-1	1	70	15	???	???
+Data/Record/RecordMess.mbb	-1	1	71	15	???	???
+Data/Record/RecordMess.mbb	-1	1	72	15	???	???
+Data/Record/RecordMess.mbb	-1	1	73	15	???	???
+Data/Record/RecordMess.mbb	-1	1	74	15	???	???
+Data/Record/RecordMess.mbb	-1	1	75	15	???	???
+Data/Record/RecordMess.mbb	-1	1	76	15	???	???
+Data/Record/RecordMess.mbb	-1	1	77	15	???	???
+Data/Record/RecordMess.mbb	-1	1	78	15	???	???
+Data/Record/RecordMess.mbb	-1	1	79	15	???	???
+Data/Record/RecordMess.mbb	-1	1	80	15	???	???
+Data/Record/RecordMess.mbb	-1	1	81	15	???	???
+Data/Record/RecordMess.mbb	-1	1	82	15	???	???
+Data/Record/RecordMess.mbb	-1	1	83	15	???	???
+Data/Record/RecordMess.mbb	-1	1	84	15	???	???
+Data/Record/RecordMess.mbb	-1	1	85	15	???	???
+Data/Record/RecordMess.mbb	-1	1	86	15	???	???
+Data/Record/RecordMess.mbb	-1	1	87	15	???	???
+Data/Record/RecordMess.mbb	-1	1	88	15	???	???
+Data/Record/RecordMess.mbb	-1	1	89	15	???	???
+Data/Record/RecordMess.mbb	-1	1	90	15	???	???
+Data/Record/RecordMess.mbb	-1	1	91	15	???	???
+Data/Record/RecordMess.mbb	-1	1	92	15	???	???
+Data/Record/RecordMess.mbb	-1	1	93	15	???	???
+Data/Record/RecordMess.mbb	-1	1	94	15	???	???
+Data/Record/RecordMess.mbb	-1	1	95	15	???	???
+Data/Record/RecordMess.mbb	-1	1	96	15	???	???
+Data/Record/RecordMess.mbb	-1	1	97	15	???	???
+Data/Record/RecordMess.mbb	-1	1	98	15	???	???
+Data/Record/RecordMess.mbb	-1	1	99	15	???	???
+Data/Record/RecordMess.mbb	-1	1	100	15	???	???
+Data/Record/RecordMess.mbb	-1	1	101	15	???	???
+Data/Record/RecordMess.mbb	-1	1	102	15	???	???
+Data/Record/RecordMess.mbb	-1	1	103	15	???	???
+Data/Record/RecordMess.mbb	-1	1	104	15	???	???
+Data/Record/RecordMess.mbb	-1	1	105	15	???	???
+Data/Record/RecordMess.mbb	-1	1	128	15	???	???
+Data/Record/RecordMess.mbb	-1	2	0	158	50 victories in battle!{NL}{NL}But the mission has just begun.{NL}We look forward to your further{NL}success.{NL}	50 vitórias em batalha!{NL}{NL}Mas a missão apenas começou.{NL}Aguardamos ansiosamente por{NL}mais sucessos seus.{NL}
+Data/Record/RecordMess.mbb	-1	2	1	148	400 victories in battle!{NL}{NL}This has escalated into a full-{NL}scale war. Keep fighting the{NL}good fight.{NL}	400 vitórias em batalha!{NL}{NL}Isto se tornou uma guerra em{NL}larga escala. Continue lutando{NL}o bom combate.{NL}
+Data/Record/RecordMess.mbb	-1	2	2	180	2000 victories in battle!{NL}{NL}What an astounding service record!{NL}You are humanity's ultimate weapon.{NL}How much longer can you keep{NL}fighting?{NL}	2000 vitórias em batalha!{NL}{NL}Que histórico de serviço incrível!{NL}Você é a arma suprema da{NL}humanidade. Por quanto tempo{NL}mais conseguirá lutar?{NL}
+Data/Record/RecordMess.mbb	-1	2	3	157	10 gifts received from{NL}your demons!{NL}{NL}Do you like your presents? Keep{NL}strengthening your bond with{NL}your demons.{NL}	10 presentes recebidos dos{NL}seus demônios!{NL}{NL}Gostou dos presentes? Continue{NL}fortalecendo seu vínculo com{NL}seus demônios.{NL}
+Data/Record/RecordMess.mbb	-1	2	4	168	50 gifts received from{NL}your demons!{NL}{NL}It seems you and your demons are{NL}now inseparable.{NL}	50 presentes recebidos dos{NL}seus demônios!{NL}{NL}Parece que você e seus demônios{NL}agora são inseparáveis.{NL}
+Data/Record/RecordMess.mbb	-1	2	5	156	200 gifts received from{NL}your demons!{NL}{NL}That's a lot of thank-you cards{NL}to write.{NL}	200 presentes recebidos dos{NL}seus demônios!{NL}{NL}São muitos cartões de{NL}agradecimento para escrever.{NL}
+Data/Record/RecordMess.mbb	-1	2	6	175	Performed 5 Demon Co-Op attacks!{NL}{NL}You have some able assistants on{NL}your team. It's important to make{NL}good relations.{NL}	Realizou 5 ataques Demon Co-Op!{NL}{NL}Você tem assistentes capazes em{NL}sua equipe. É importante manter{NL}boas relações.{NL}
+Data/Record/RecordMess.mbb	-1	2	7	181	Performed 20 Demon Co-Op attacks!{NL}{NL}Great plays out there! Now step{NL}up your game and show us an even{NL}higher level of teamwork.{NL}	Realizou 20 ataques Demon Co-Op!{NL}{NL}Ótimas jogadas! Agora eleve o{NL}nível e mostre um trabalho em{NL}equipe ainda maior.{NL}
+Data/Record/RecordMess.mbb	-1	2	8	185	Performed 100 Demon Co-Op attacks!{NL}{NL}That was some amazing teamwork!{NL}Perhaps demons make better{NL}comrades for you than humans.{NL}	Realizou 100 ataques Demon{NL}Co-Op!{NL}{NL}Que trabalho em equipe incrível!{NL}Talvez demônios sejam melhores{NL}camaradas que humanos para{NL}você.{NL}
+Data/Record/RecordMess.mbb	-1	2	9	161	Defeated the Matador!{NL}{NL}It was a truly remarkable battle.{NL}A standing ovation for the true{NL}conquistador of the arena!{NL}	Derrotou o Matador!{NL}{NL}Foi uma batalha realmente{NL}notável. Uma ovação de pé ao{NL}verdadeiro conquistador da{NL}arena!{NL}
+Data/Record/RecordMess.mbb	-1	2	10	161	Defeated David!{NL}{NL}It was a truly remarkable battle.{NL}The sweet strains of the master{NL}Stradivarius violin are back in{NL}humanity's hands.{NL}	Derrotou David!{NL}{NL}Foi uma batalha realmente{NL}notável. As doces notas do{NL}magistral violino Stradivarius{NL}voltaram às mãos da humanidade.{NL}
+Data/Record/RecordMess.mbb	-1	2	11	161	Defeated Alice!{NL}{NL}It was a truly remarkable battle.{NL}I feel a bit sorry for her, but{NL}maybe it's better that she sleep{NL}a while longer.{NL}	Derrotou Alice!{NL}{NL}Foi uma batalha realmente{NL}notável. Sinto um pouco de pena{NL}dela, mas talvez seja melhor que{NL}ela durma mais um pouco.{NL}
+Data/Record/RecordMess.mbb	-1	2	12	172	Defeated the Red Rider!{NL}{NL}It was a truly remarkable battle.{NL}Because you defeated the crimson{NL}maelstrom of war, we humans can{NL}now be in harmony.{NL}	Derrotou o Red Rider!{NL}{NL}Foi uma batalha realmente{NL}notável. Por você ter derrotado o{NL}vórtice carmesim da guerra, nós{NL}humanos podemos viver em{NL}harmonia.{NL}
+Data/Record/RecordMess.mbb	-1	2	13	161	Defeated the White Rider!{NL}{NL}It was a truly remarkable battle.{NL}Because you defeated the white{NL}knight of domination, victory is{NL}now in sight for we humans.{NL}	Derrotou o White Rider!{NL}{NL}Foi uma batalha realmente{NL}notável. Por você ter derrotado o{NL}cavaleiro branco da dominação, a{NL}vitória já está à vista para nós{NL}humanos.{NL}
+Data/Record/RecordMess.mbb	-1	2	14	161	Defeated the Black Rider!{NL}{NL}It was a truly remarkable battle.{NL}Because you defeated the dark{NL}knight of famine, we humans can{NL}have bountiful harvests again.{NL}	Derrotou o Black Rider!{NL}{NL}Foi uma batalha realmente{NL}notável. Por você ter derrotado o{NL}cavaleiro negro da fome, nós{NL}humanos teremos colheitas fartas{NL}novamente.{NL}
+Data/Record/RecordMess.mbb	-1	2	15	163	Defeated the Pale Rider!{NL}{NL}It was a truly remarkable battle.{NL}Because you defeated the cold{NL}knight of disease, we humans can{NL}now live healthy lives.{NL}	Derrotou o Pale Rider!{NL}{NL}Foi uma batalha realmente{NL}notável. Por você ter derrotado o{NL}cavaleiro frio da doença, nós{NL}humanos agora teremos vidas{NL}saudáveis.{NL}
+Data/Record/RecordMess.mbb	-1	2	16	185	Defeated the Trumpeter!{NL}{NL}It was a truly remarkable battle.{NL}You have defeated even the trumpet{NL}that sounds the end--surely you{NL}can forge a future for humanity.{NL}	Derrotou o Trumpeter!{NL}{NL}Foi uma batalha realmente{NL}notável. Você derrotou até a{NL}trombeta que anuncia o fim -{NL}certamente poderá forjar um{NL}futuro à humanidade.{NL}
+Data/Record/RecordMess.mbb	-1	2	17	167	Defeated the Mother Harlot!{NL}{NL}It was a truly remarkable battle.{NL}Defeating such a symbol of decay{NL}and filth proves your nobility{NL}and pure heart.{NL}	Derrotou a Mother Harlot!{NL}{NL}Foi uma batalha realmente{NL}notável. Derrotar tal símbolo de{NL}decadência e imundície prova sua{NL}nobreza e coração puro.{NL}
+Data/Record/RecordMess.mbb	-1	2	18	166	Dealt 1000 total points of{NL}damage in battle!{NL}{NL}Now, you are a warrior. But you{NL}have much damage left to deal...{NL}Go forth and destroy!{NL}	Causou 1000 pontos de dano{NL}totais em batalha!{NL}{NL}Agora você é um guerreiro. Mas{NL}ainda há muito dano a causar...{NL}Vá em frente e destrua!{NL}
+Data/Record/RecordMess.mbb	-1	2	19	169	Dealt 10,000 total points of{NL}damage in battle!{NL}{NL}An impressive accomplishment, to{NL}be sure. After spending your days{NL}and nights just wrecking demons,{NL}you have become a force to be{NL}reckoned with.{NL}	Causou 10.000 pontos de dano{NL}totais em batalha!{NL}{NL}Sem dúvida, um feito notável.{NL}Após passar dias e noites apenas{NL}destroçando demônios, você se{NL}tornou uma força a ser temida.{NL}
+Data/Record/RecordMess.mbb	-1	2	20	168	Dealt 100,000 total points of{NL}damage in battle!{NL}{NL}You have fought until drenched in{NL}the blood of your enemies. Your{NL}battles are legendary, and your{NL}name instills fear and respect{NL}in all.{NL}	Causou 100.000 pontos de dano{NL}totais em batalha!{NL}{NL}Você lutou até ficar encharcado{NL}no sangue dos inimigos. Suas{NL}batalhas são lendárias, e seu{NL}nome infunde medo e respeito{NL}em todos.{NL}
+Data/Record/RecordMess.mbb	-1	2	21	160	Ran from battle 10 times!{NL}{NL}You are fast, like a child running{NL}away. It still seems better to{NL}stand and fight, but training{NL}your legs is good too.{NL}	Fugiu da batalha 10 vezes!{NL}{NL}Você é rápido, como uma criança{NL}em fuga. Ainda parece melhor{NL}ficar e lutar, mas treinar as{NL}pernas também é bom.{NL}
+Data/Record/RecordMess.mbb	-1	2	22	163	Ran from battle 50 times!{NL}{NL}You generally run as soon as you{NL}see the enemy, but that doesn't{NL}mean you're a coward. It's an{NL}effective means of survival.{NL}	Fugiu de batalhas 50 vezes!{NL}{NL}Você costuma fugir assim que vê{NL}o inimigo, mas isso não significa{NL}que seja covarde. É um meio{NL}eficaz de sobrevivência.{NL}
+Data/Record/RecordMess.mbb	-1	2	23	145	Ran from battle 200 times!{NL}{NL}You're the king of fleeing! We{NL}bestow upon you the title of{NL}Road Runner. No one has legs{NL}faster than yours, or a belly{NL}so yellow.{NL}	Fugiu de batalhas 200 vezes!{NL}{NL}Você é o rei das fugas! Nós{NL}lhe concedemos o título de{NL}Papa-Léguas. Ninguém tem{NL}pernas mais rápidas que as{NL}suas, nem é tão amarelão.{NL}
+Data/Record/RecordMess.mbb	-1	2	24	180	10% of all demons analyzed!{NL}{NL}You are a temporary guest of the{NL}pandemonium. Yet this pandemonium{NL}stretches much deeper than you{NL}know. Keep plumbing its depths...{NL}	10% dos demônios analisados!{NL}{NL}Você é um hóspede temporário do{NL}pandemônio. Porém, este{NL}pandemônio vai muito mais fundo{NL}do que você sabe. Continue{NL}explorando-o...{NL}
+Data/Record/RecordMess.mbb	-1	2	25	168	50% of all demons analyzed!{NL}{NL}You're well-known within the{NL}pandemonium by now. We urge you{NL}to continue unraveling its{NL}mysteries.{NL}	50% dos demônios analisados!{NL}{NL}Você já é bem conhecido dentro{NL}do pandemônio. Incentivamos que{NL}continue desvendando os seus{NL}mistérios.{NL}
+Data/Record/RecordMess.mbb	-1	2	26	171	100% of all demons analyzed!{NL}{NL}You are the master of the{NL}pandemonium. No one on Earth has{NL}your skill at analyzing demons.{NL}	100% dos demônios analisados!{NL}{NL}Você é o mestre do pandemônio.{NL}Ninguém na Terra tem a sua{NL}habilidade para analisar demônios.{NL}
+Data/Record/RecordMess.mbb	-1	2	27	174	Found 20 forma with Forma Search!{NL}{NL}You clearly know the basics of{NL}finding forma, but you're still{NL}only picking up what's directly{NL}in front of you. We have high hopes{NL}for your forma-finding future.{NL}	Encontrou 20 formas com a Busca{NL}de Forma!{NL}{NL}Você claramente domina o básico{NL}para achar formas, mas ainda só{NL}pega o que está bem na sua{NL}frente. Temos grandes{NL}expectativas para o seu futuro{NL}como caçador de formas.{NL}
+Data/Record/RecordMess.mbb	-1	2	28	177	Found 100 forma with Forma Search!{NL}{NL}You've found many forma. We're{NL}sure someone with eyes as sharp{NL}as yours can find many more.{NL}	Encontrou 100 formas com a Busca{NL}de Forma!{NL}{NL}Você já encontrou muitas formas.{NL}Temos certeza de que alguém com{NL}olhos tão afiados quanto os seus{NL}pode achar muito mais.{NL}
+Data/Record/RecordMess.mbb	-1	2	29	179	Found 500 forma with Forma Search!{NL}{NL}What an accomplishment! You are{NL}the greatest of all forma hunters.{NL}As long as forma exist in the{NL}Schwarzwelt, you will be there to{NL}search for them.{NL}	Encontrou 500 formas com a{NL}Busca de Forma!{NL}{NL}Que grande feito! Você é o maior{NL}de todos os caçadores de formas.{NL}Enquanto houver formas no{NL}Schwarzwelt, você estará lá{NL}para procurá-las.{NL}
+Data/Record/RecordMess.mbb	-1	2	30	179	Found 10 demons with Enemy Search!{NL}{NL}You are bold to seek out demons{NL}on your own. We anticipate great{NL}things in your future.{NL}	Encontrou 10 demônios com a{NL}Busca de Inimigos!{NL}{NL}É ousado da sua parte caçar{NL}demônios por conta própria.{NL}Esperamos grandes feitos no seu{NL}futuro.{NL}
+Data/Record/RecordMess.mbb	-1	2	31	181	Found 50 demons with Enemy Search!{NL}{NL}It seems now as if you hunt demons{NL}for the pure pleasure of it. Carry{NL}on, soldier.{NL}	Encontrou 50 demônios com a{NL}Busca de Inimigos!{NL}{NL}Agora parece até que você caça{NL}demônios por puro prazer.{NL}Continue assim, soldado.{NL}
+Data/Record/RecordMess.mbb	-1	2	32	187	Found 200 demons with Enemy Search!{NL}{NL}Even the most well-hidden demons{NL}can't escape your insatiable need{NL}to hunt! No one can stop you now.{NL}Destroy them all!{NL}	Encontrou 200 demônios com a{NL}Busca de Inimigos!{NL}{NL}Nem os demônios mais bem{NL}escondidos escapam da sua sede{NL}insaciável de caça! Ninguém pode{NL}detê-lo agora. Destrua todos{NL}eles!{NL}
+Data/Record/RecordMess.mbb	-1	2	33	173	The Forma Search function of your{NL}Main App is fully upgraded!{NL}{NL}Now, there is no forma you cannot{NL}find. From this point forward, the{NL}Schwarzwelt is your oyster.{NL}	A função Busca de Forma do seu{NL}App Principal foi totalmente{NL}aprimorada!{NL}{NL}Agora, não há forma que você não{NL}possa achar. Daqui em diante, o{NL}Schwarzwelt está aos seus pés.{NL}
+Data/Record/RecordMess.mbb	-1	2	34	174	The Enemy Search function of your{NL}Main App is fully upgraded!{NL}{NL}Now, no demons can hide from your{NL}prying eyes. Wherever you go, all{NL}will be revealed to you.{NL}	A função Busca de Inimigos do seu{NL}App Principal foi totalmente{NL}aprimorada!{NL}{NL}Agora, nenhum demônio se{NL}esconde dos seus olhos atentos.{NL}Onde quer que vá, tudo lhe será{NL}revelado.{NL}
+Data/Record/RecordMess.mbb	-1	2	35	167	The Gate Search function of your{NL}Main App is fully upgraded!{NL}{NL}Now the fake walls stand revealed{NL}as pathways; the history of{NL}mankind in microcosm.{NL}	A função Busca de Portais do seu{NL}App Principal foi totalmente{NL}aprimorada!{NL}{NL}Agora paredes falsas se revelam{NL}como passagens; a história da{NL}humanidade em microcosmo.{NL}
+Data/Record/RecordMess.mbb	-1	2	36	148	The Unlock function of your{NL}Main App is fully upgraded!{NL}{NL}Like the bandit in the old tale,{NL}no door is barred to you.{NL}	A função Desbloqueio do seu{NL}App Principal foi totalmente{NL}aprimorada!{NL}{NL}Como o ladrão do velho conto,{NL}nenhuma porta se fecha a você.{NL}
+Data/Record/RecordMess.mbb	-1	2	37	178	The Visualizer function of your{NL}Main App is fully upgraded!{NL}{NL}Dark Zones pose no threat to you{NL}anymore. Whatever obstacle stands{NL}in your way, your vision for{NL}humanity is perfectly clear.{NL}	A função Visualizador do seu{NL}App Principal foi totalmente{NL}aprimorada!{NL}{NL}Zonas Escuras não oferecem mais{NL}ameaça a você. Seja qual for o{NL}obstáculo no caminho, sua visão{NL}pela humanidade é bem clara.{NL}
+Data/Record/RecordMess.mbb	-1	2	38	172	The Phase Shifter function of your{NL}Main App is fully upgraded!{NL}{NL}There is no Sanctum you cannot{NL}enter anymore. Humanity has{NL}broken down all obstacles and{NL}all realms are open to them.{NL}	A função Deslocador de Fase do{NL}seu App Principal foi totalmente{NL}aprimorada!{NL}{NL}Não há mais Santuário onde você{NL}não possa entrar. A humanidade{NL}derrubou todos os obstáculos e{NL}todos os reinos se abriram a ela.{NL}
+Data/Record/RecordMess.mbb	-1	2	39	166	Ran into walls 255 times!{NL}{NL}Fear not; the Demonica's superior{NL}build quality won't get so much{NL}as a scratch. The most advanced{NL}materials were used to create it,{NL}and it can take any punishment.{NL}{NL}...Even so, 255 times is a bit{NL}much. Calm down, spaz.{NL}	Bateu em paredes 255 vezes!{NL}{NL}Não tema; a construção superior{NL}da Demonica não sofrerá sequer{NL}um arranhão. Os materiais mais{NL}avançados foram usados nela,{NL}e ela aguenta qualquer castigo.{NL}{NL}...Mesmo assim, 255 vezes é meio{NL}demais. Calma aí, desastrado.{NL}
+Data/Record/RecordMess.mbb	-1	2	40	173	The technical term is "fixed-{NL}perspective movement," but we{NL}like to call it "crab walking."{NL}That's right, you have crab-walked{NL}for 3,000 steps. You have earned{NL}the title of Crab Master.{NL}{NL}Try it in daily life to gain an{NL}advantage over slow walkers!{NL}	O termo técnico é "movimento de{NL}perspectiva fixa", mas gostamos{NL}de chamar de "andar de{NL}caranguejo". Isso mesmo, você{NL}andou de lado por 3.000 passos e{NL}conquistou o título de Mestre{NL}Caranguejo.{NL}{NL}Tente no dia a dia para levar{NL}vantagem sobre quem anda{NL}devagar!{NL}
+Data/Record/RecordMess.mbb	-1	2	41	168	The technical term is "fixed-{NL}perspective movement," but we{NL}like to call it "shrimp walking."{NL}{NL}Yes, you have shrimp-walked for{NL}3,000 steps. You earned the title{NL}of Shrimp Mas--What? No one calls{NL}it that? Well, they should.{NL}{NL}NO ARGUMENTS.{NL}	O termo técnico é "movimento de{NL}perspectiva fixa", mas gostamos{NL}de chamar de "andar de camarão".{NL}Sim, você andou de camarão por{NL}3.000 passos e ganhou o título de{NL}Mestre Cama--Quê? Ninguém{NL}chama assim? Pois deveriam.{NL}{NL}SEM DISCUSSÃO.{NL}
+Data/Record/RecordMess.mbb	-1	2	42	173	You fell into a pitfall!{NL}{NL}This was your first pitfall in the{NL}Schwarzwelt, wasn't it? How did{NL}it feel as you fell?{NL}{NL}Anyway, you've been introduced to{NL}the typical cheap trap. Be very{NL}careful from this point on.{NL}	Você caiu em um alçapão!{NL}{NL}Foi sua primeira queda no{NL}Schwarzwelt, não foi? Qual foi{NL}a sensação ao cair?{NL}{NL}Enfim, você foi apresentado à{NL}típica armadilha suja. Tenha{NL}muito cuidado daqui em diante.{NL}
+Data/Record/RecordMess.mbb	-1	2	43	171	You fell into a pitfall 20 times!{NL}{NL}You seem to be falling quite a bit,{NL}but it's not your fault. There's a{NL}lot of pit traps out there.{NL}{NL}...You're not starting to ENJOY{NL}falling through pit traps, we hope?{NL}	Você caiu em alçapões 20 vezes!{NL}{NL}Parece que você anda caindo{NL}bastante, mas não é culpa sua.{NL}Há muitos alçapões por aí.{NL}{NL}...Você não está começando a{NL}GOSTAR de cair neles, né?{NL}
+Data/Record/RecordMess.mbb	-1	2	44	172	You fell into a pitfall 100 times!{NL}{NL}That's just uncalled-for. You have{NL}to be doing this on purpose.{NL}{NL}Probably discovered some fetish{NL}for falling through pit traps...{NL}Well, whatever makes you happy.{NL}	Você caiu em alçapões 100 vezes!{NL}{NL}Aí já é exagero. Você só pode{NL}estar fazendo isso de propósito.{NL}{NL}Deve ter descoberto algum{NL}fetiche por cair em alçapões...{NL}Bem, o que quer que o faça feliz.{NL}
+Data/Record/RecordMess.mbb	-1	2	45	174	Recruited 10 demons in battle!{NL}{NL}So... you've gained valuable{NL}comrades. But you don't have very{NL}many of them, do you? Get more{NL}demons to shore up your ranks.{NL}	Recrutou 10 demônios em batalha!{NL}{NL}Então... você ganhou aliados{NL}valiosos. Mas ainda não tem muitos{NL}deles, não é? Consiga mais{NL}demônios para reforçar as fileiras.{NL}
+Data/Record/RecordMess.mbb	-1	2	46	152	Recruited 50 demons in battle!{NL}{NL}You've really got the hang of{NL}scouting demons. We look{NL}forward to seeing what kind of{NL}team you put together.{NL}	Recrutou 50 demônios em{NL}batalha!{NL}{NL}Você pegou mesmo o jeito de{NL}recrutar demônios. Estamos{NL}ansiosos para ver que tipo de{NL}equipe você vai montar.{NL}
+Data/Record/RecordMess.mbb	-1	2	47	181	Recruited 200 demons in battle!{NL}{NL}Well, well, this is a surprise.{NL}You're not exploiting any insider{NL}connection with demonkind, are you?{NL}	Recrutou 200 demônios em{NL}batalha!{NL}{NL}Ora, ora, que surpresa. Você não{NL}está usando nenhum contato{NL}interno com os demônios, está?{NL}
+Data/Record/RecordMess.mbb	-1	2	48	163	Received 10 items from demons{NL}through conversation!{NL}{NL}Did you find a use for the gifts{NL}you received? By all means, keep{NL}it up as a way to obtain useful{NL}materials.{NL}	Recebeu 10 itens de demônios{NL}por meio de conversas!{NL}{NL}Encontrou uso para os presentes{NL}que recebeu? Sem dúvida,{NL}continue assim para obter{NL}materiais úteis.{NL}
+Data/Record/RecordMess.mbb	-1	2	49	163	Received 50 items from demons{NL}through conversation!{NL}{NL}You seem to have collected your{NL}fair share of items. You've quite{NL}the silver tongue to have gotten{NL}so many.{NL}	Recebeu 50 itens de demônios{NL}por meio de conversas!{NL}{NL}Parece que você juntou uma boa{NL}quantia de itens. Tem uma bela{NL}lábia para ter conseguido tantos.{NL}
+Data/Record/RecordMess.mbb	-1	2	50	181	Received 200 items from demons{NL}through conversation!{NL}{NL}We can't believe you have so many...{NL}You must have that certain je ne{NL}sais quois among demons. Go on{NL}employing your unique charms;{NL}we won't stop you.{NL}	Recebeu 200 itens de demônios{NL}por meio de conversas!{NL}{NL}Nem acreditamos que tenha{NL}tantos... Deve ter aquele certo{NL}"je ne sais quoi" entre os{NL}demônios. Continue usando seu{NL}charme único; não vamos{NL}impedi-lo.{NL}
+Data/Record/RecordMess.mbb	-1	2	51	164	Gained 1,000 total Macca{NL}through negotiation!{NL}{NL}It probably isn't much more than{NL}a child's allowance to you. But{NL}you're not children--you're elite{NL}soldiers handpicked from all over{NL}the world. You can do better.{NL}	Ganhou 1.000 Macca no total{NL}em negociações!{NL}{NL}Isso provavelmente não passa de{NL}uma mesada para você. Mas vocês{NL}não são crianças - são soldados de{NL}elite escolhidos a dedo do mundo{NL}todo. Você pode fazer melhor.{NL}
+Data/Record/RecordMess.mbb	-1	2	52	145	Gained 10,000 total Macca{NL}through negotiation!{NL}{NL}You've piled up quite a lot of{NL}dough. It's not a bad revenue{NL}stream. Keep aiming higher!{NL}	Ganhou 10.000 Macca no total{NL}em negociações!{NL}{NL}Você acumulou uma boa grana.{NL}Não é uma fonte de renda ruim.{NL}Continue mirando mais alto!{NL}
+Data/Record/RecordMess.mbb	-1	2	53	164	Gained 100,000 total Macca{NL}through negotiation!{NL}{NL}You play hardball when it comes{NL}to negotiation. Are you hoping to{NL}amass a small fortune through{NL}demon conversations alone?{NL}	Ganhou 100.000 Macca no total{NL}em negociações!{NL}{NL}Você joga duro na hora de{NL}negociar. Está esperando juntar{NL}uma pequena fortuna só{NL}conversando com demônios?{NL}
+Data/Record/RecordMess.mbb	-1	2	54	139	Given 1,000 total Macca to{NL}demons during negotiation!{NL}{NL}You've spent a little bit of{NL}Macca, but it's still at the{NL}"I just invested a little bit{NL}for kicks" stage. Big returns{NL}require big investments.{NL}	Deu 1.000 Macca no total a{NL}demônios em negociações!{NL}{NL}Você gastou um pouco de{NL}Macca, mas ainda está na fase{NL}do "só investi um trocado por{NL}diversão". Grandes retornos{NL}exigem grandes investimentos.{NL}
+Data/Record/RecordMess.mbb	-1	2	55	163	Given 10,000 total Macca to{NL}demons during negotiation!{NL}{NL}You've given away quite a bit of{NL}coin. When the total reaches this{NL}point, it becomes a serious{NL}investment.{NL}	Deu 10.000 Macca no total a{NL}demônios em negociações!{NL}{NL}Você já distribuiu uma boa{NL}quantia. Quando o total chega a{NL}esse ponto, vira um investimento{NL}sério.{NL}
+Data/Record/RecordMess.mbb	-1	2	56	170	Given 100,000 total Macca to{NL}demons during negotiation!{NL}{NL}We're most impressed with your{NL}philanthropic ways. We will not{NL}stop you; give away Macca to your{NL}heart's content.{NL}	Deu 100.000 Macca no total a{NL}demônios em negociações!{NL}{NL}Estamos muito impressionados com{NL}seu lado filantrópico. Não vamos{NL}impedi-lo; dê Macca à vontade.{NL}
+Data/Record/RecordMess.mbb	-1	2	57	149	Fused 10 demons!{NL}{NL}Just keep fusing demons as if{NL}you're an apprentice until you{NL}realize how much fun it is.{NL}	Fundiu 10 demônios!{NL}{NL}Continue fundindo demônios como{NL}um aprendiz até perceber o{NL}quanto isso é divertido.{NL}
+Data/Record/RecordMess.mbb	-1	2	58	161	Fused 50 demons!{NL}{NL}We expect by now that you've{NL}mastered the art of customizing{NL}demons to suit your needs. You{NL}are a regular demon artisan!{NL}	Fundiu 50 demônios!{NL}{NL}Esperamos que agora já domine a{NL}arte de personalizar demônios às{NL}suas necessidades. Você é um{NL}verdadeiro artesão demoníaco!{NL}
+Data/Record/RecordMess.mbb	-1	2	59	173	Fused 200 demons!{NL}{NL}You have fused and created many,{NL}many types of demons. You could{NL}be called a creator yourself...{NL}It's quite remarkable.{NL}	Fundiu 200 demônios!{NL}{NL}Você fundiu e criou muitos e{NL}muitos tipos de demônios. Poderia{NL}até ser chamado de criador...{NL}É realmente notável.{NL}
+Data/Record/RecordMess.mbb	-1	2	60	166	Had a fusion accident!{NL}{NL}You've experienced an uncommon{NL}thing. What was it like to look{NL}into the face of an unexpected{NL}demon?{NL}	Sofreu um acidente de fusão!{NL}{NL}Você passou por algo incomum.{NL}Como foi encarar o rosto de um{NL}demônio inesperado?{NL}
+Data/Record/RecordMess.mbb	-1	2	61	163	Had 10 fusion accidents!{NL}{NL}That's an awful lot for something{NL}that's supposedly coincidental.{NL}Are you developing a taste for{NL}fusion accidents, perhaps?{NL}	Sofreu 10 acidentes de fusão!{NL}{NL}É coisa demais para algo que{NL}deveria ser coincidência.{NL}Será que está pegando gosto por{NL}acidentes de fusão?{NL}
+Data/Record/RecordMess.mbb	-1	2	62	162	Had 50 fusion accidents!{NL}{NL}Your fusion record is appalling.{NL}It's clear that you're engineering{NL}these fusion accidents for your{NL}own pleasure.{NL}{NL}It's not as if you can go back to{NL}normal fusion now, we suppose.{NL}Shine on, you crazy diamond.{NL}	Sofreu 50 acidentes de fusão!{NL}{NL}Seu histórico de fusão é chocante.{NL}Fica claro que você está armando{NL}esses acidentes para o próprio{NL}prazer.{NL}{NL}Achamos que nem dá mais para{NL}voltar às fusões normais agora.{NL}Brilhe, seu diamante louco.{NL}
+Data/Record/RecordMess.mbb	-1	2	63	165	The Special Fusion roster has{NL}been completed!{NL}{NL}It's very impressive of you to{NL}decipher all the secret Special{NL}Fusions. Use the powerful demons{NL}you've created to lay waste!{NL}	A lista de Fusão Especial foi{NL}completada!{NL}{NL}É muito impressionante você ter{NL}decifrado todas as Fusões{NL}Especiais secretas. Use os{NL}demônios poderosos que criou{NL}para arrasar!{NL}
+Data/Record/RecordMess.mbb	-1	2	64	154	Registered 10% of all demons in{NL}the Compendium!{NL}{NL}You have a small force to call{NL}your own, but you still feel a{NL}bit lonely. Keep strengthening{NL}your army.{NL}	Registrou 10% de todos os{NL}demônios no Compêndio!{NL}{NL}Você tem uma pequena força para{NL}chamar de sua, mas ainda se sente{NL}um pouco só. Continue{NL}fortalecendo o seu exército.{NL}
+Data/Record/RecordMess.mbb	-1	2	65	176	Registered 50% of all demons in{NL}the Compendium!{NL}{NL}You've raised a medium-sized team.{NL}We respect the hard work you've{NL}put into it so far.{NL}	Registrou 50% de todos os{NL}demônios no Compêndio!{NL}{NL}Você montou uma equipe de porte{NL}médio. Respeitamos o trabalho{NL}duro que dedicou a isso até agora.{NL}
+Data/Record/RecordMess.mbb	-1	2	66	170	Registered 100% of all demons in{NL}the Compendium!{NL}{NL}Every god and demon in the{NL}Schwarzwelt is yours to command.{NL}You have no more enemies. Go and{NL}finish your mission.{NL}	Registrou 100% de todos os{NL}demônios no Compêndio!{NL}{NL}Todo deus e demônio do{NL}Schwarzwelt está sob o seu{NL}comando. Você não tem mais{NL}inimigos. Vá e conclua a sua{NL}missão.{NL}
+Data/Record/RecordMess.mbb	-1	2	67	177	Completed the game on the{NL}Law path!{NL}{NL}Were you able to achieve the{NL}world you wanted? The finale in{NL}the Schwarzwelt changes depending{NL}on who sees it.{NL}{NL}See you next mission!{NL}	Concluiu o jogo na rota da Lei!{NL}{NL}Conseguiu alcançar o mundo que{NL}desejava? O desfecho no{NL}Schwarzwelt muda dependendo de{NL}quem o testemunha.{NL}{NL}Até a próxima missão!{NL}
+Data/Record/RecordMess.mbb	-1	2	68	177	Completed the game on the{NL}Neutral path!{NL}{NL}Were you able to achieve the{NL}world you wanted? The finale in{NL}the Schwarzwelt changes depending{NL}on who sees it.{NL}{NL}See you next mission!{NL}	Concluiu o jogo na rota Neutra!{NL}{NL}Conseguiu alcançar o mundo que{NL}desejava? O desfecho no{NL}Schwarzwelt muda dependendo de{NL}quem o testemunha.{NL}{NL}Até a próxima missão!{NL}
+Data/Record/RecordMess.mbb	-1	2	69	177	Completed the game on the{NL}Chaos path!{NL}{NL}Were you able to achieve the{NL}world you wanted? The finale in{NL}the Schwarzwelt changes depending{NL}on who sees it.{NL}{NL}See you next mission!{NL}	Concluiu o jogo na rota do Caos!{NL}{NL}Conseguiu alcançar o mundo que{NL}desejava? O desfecho no{NL}Schwarzwelt muda dependendo de{NL}quem o testemunha.{NL}{NL}Até a próxima missão!{NL}
+Data/Record/RecordMess.mbb	-1	2	70	165	Completed 10% of the EX Missions!{NL}{NL}It's a good start, but you're still{NL}just an errand boy. Find more EX{NL}Missions and complete them.{NL}	Concluiu 10% das Missões EX!{NL}{NL}É um bom começo, mas você ainda{NL}é só um faz-tudo. Encontre mais{NL}Missões EX e conclua-as.{NL}
+Data/Record/RecordMess.mbb	-1	2	71	169	Completed 50% of the EX Missions!{NL}{NL}You've been running around to{NL}and fro. The denizens of the{NL}Schwarzwelt have come to depend{NL}on you.{NL}	Concluiu 50% das Missões EX!{NL}{NL}Você andou correndo para lá e{NL}para cá. Os habitantes do{NL}Schwarzwelt passaram a depender{NL}de você.{NL}
+Data/Record/RecordMess.mbb	-1	2	72	171	Completed 100% of the EX Missions!{NL}{NL}Humans and demons alike owe you{NL}such a debt, you're practically{NL}the Don of the Schwarzwelt. Walk{NL}with your head held high.{NL}	Concluiu 100% das Missões EX!{NL}{NL}Tanto humanos quanto demônios{NL}lhe devem tanto que você é quase{NL}o Chefão do Schwarzwelt. Ande de{NL}cabeça erguida.{NL}
+Data/Record/RecordMess.mbb	-1	2	73	162	Item development 10% complete!{NL}{NL}It seems you were able to obtain{NL}quite a lot of materials. Keep{NL}upgrading and expanding!{NL}{NL}"We're finally lookin' like a{NL}real item store!"{NL}                      -Irving{NL}	Desenvolvimento de itens em 10%!{NL}{NL}Parece que você conseguiu obter{NL}muitos materiais. Continue{NL}aprimorando e expandindo!{NL}{NL}"Finalmente tamo parecendo uma{NL}loja de itens de verdade!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	74	170	Item development 50% complete!{NL}{NL}You've amassed quite a collection.{NL}We expect even more from you in{NL}the future.{NL}{NL}"We're practically an item{NL}library now!"{NL}                      -Irving{NL}	Desenvolvimento de itens em 50%!{NL}{NL}Você reuniu uma bela coleção.{NL}Esperamos ainda mais de você no{NL}futuro.{NL}{NL}"Já somos praticamente uma{NL}biblioteca de itens!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	75	168	Item development 100% complete!{NL}{NL}It seems all possible items have{NL}been developed. This is a most{NL}impressive accomplishment!{NL}{NL}"We're like an item museum!{NL}Wait 'til the kids back home see!"{NL}                      -Irving{NL}	Desenvolvimento de itens em{NL}100%!{NL}{NL}Todos os itens possíveis parecem{NL}ter sido desenvolvidos. Esse é um{NL}feito muito impressionante!{NL}{NL}"Viramos um museu de itens! Só{NL}espera até a garotada lá ver!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	76	169	Sword development 10% complete!{NL}{NL}It seems you were able to obtain{NL}quite a lot of materials. Keep{NL}upgrading and expanding!{NL}{NL}"We're finally lookin' like a{NL}real sword store!"{NL}                      -Irving{NL}	Desenvolvimento de espadas em{NL}10%!{NL}{NL}Parece que você conseguiu obter{NL}muitos materiais. Continue{NL}aprimorando e expandindo!{NL}{NL}"Finalmente tamo parecendo uma{NL}loja de espadas de verdade!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	77	171	Sword development 50% complete!{NL}{NL}You've amassed quite a collection.{NL}We expect even more from you in{NL}the future.{NL}{NL}"We're practically a sword{NL}library now!"{NL}                      -Irving{NL}	Desenvolvimento de espadas em{NL}50%!{NL}{NL}Você reuniu uma bela coleção.{NL}Esperamos ainda mais de você no{NL}futuro.{NL}{NL}"Já somos praticamente uma{NL}biblioteca de espadas!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	78	175	Sword development 100% complete!{NL}{NL}It seems all possible swords have{NL}been developed. This is a most{NL}impressive accomplishment!{NL}{NL}"We're like a sword museum!{NL}Look out demons, here we come!"{NL}                      -Irving{NL}	Desenvolvimento de espadas em{NL}100%!{NL}{NL}Parece que todas as espadas{NL}possíveis foram desenvolvidas.{NL}É um feito impressionante!{NL}{NL}"Viramos um museu de espadas!{NL}Cuidado, demônios, lá vamos nós!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	79	171	Armor development 10% complete!{NL}{NL}It seems you were able to obtain{NL}quite a lot of materials. Keep{NL}upgrading and expanding!{NL}{NL}"We're finally lookin' like a{NL}real armor store!"{NL}                      -Irving{NL}	Desenvolvimento de armaduras{NL}em 10%!{NL}{NL}Parece que você conseguiu obter{NL}muitos materiais. Continue{NL}aprimorando e expandindo!{NL}{NL}"Finalmente tamo parecendo uma{NL}loja de armaduras de verdade!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	80	173	Armor development 50% complete!{NL}{NL}You've amassed quite a collection.{NL}We expect even more from you in{NL}the future.{NL}{NL}"We're practically an armor{NL}library now!"{NL}                      -Irving{NL}	Desenvolvimento de armaduras{NL}em 50%!{NL}{NL}Você reuniu uma bela coleção.{NL}Esperamos ainda mais de você no{NL}futuro.{NL}{NL}"Já somos praticamente uma{NL}biblioteca de armaduras!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	81	177	Armor development 100% complete!{NL}{NL}It seems all possible armor has{NL}been developed. This is a most{NL}impressive accomplishment!{NL}{NL}"We're like an armor museum!{NL}Maybe when I'm back home, I can do{NL}a sideline in self-defense gear!"{NL}                      -Irving{NL}	Desenvolvimento de armaduras{NL}em 100%!{NL}{NL}Parece que todas as armaduras{NL}possíveis foram desenvolvidas.{NL}É um feito impressionante!{NL}{NL}"Viramos um museu de armaduras!{NL}Quando voltar pra casa, talvez eu{NL}venda itens de autodefesa!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	82	159	Accessory development 10%{NL}complete!{NL}{NL}It seems you were able to obtain{NL}quite a lot of materials. Keep{NL}upgrading and expanding!{NL}{NL}"We're finally lookin' like a{NL}real accesory store!"{NL}                      -Irving{NL}	Desenvolvimento de acessórios{NL}em 10%!{NL}{NL}Parece que você conseguiu obter{NL}muitos materiais. Continue{NL}aprimorando e expandindo!{NL}{NL}"Finalmente tamo parecendo uma{NL}loja de acessórios de verdade!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	83	170	Accessory development 50%{NL}complete!{NL}{NL}You've amassed quite a collection.{NL}We expect even more from you in{NL}the future.{NL}{NL}"We're practically an accessory{NL}library now!"{NL}                      -Irving{NL}	Desenvolvimento de acessórios{NL}em 50%!{NL}{NL}Você reuniu uma bela coleção.{NL}Esperamos ainda mais de você no{NL}futuro.{NL}{NL}"Já somos praticamente uma{NL}biblioteca de acessórios!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	84	164	Accessory development 100%{NL}complete!{NL}{NL}It seems all possible accessories{NL}have been developed. This is a{NL}most impressive accomplishment!{NL}{NL}"We're like an accessory museum!{NL}Pretty swanky, huh?"{NL}                      -Irving{NL}	Desenvolvimento de acessórios{NL}em 100%!{NL}{NL}Parece que todos os acessórios{NL}possíveis foram desenvolvidos.{NL}É um feito impressionante!{NL}{NL}"Viramos um museu de acessórios!{NL}Bem chique, não é?"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	85	159	Application development 10%{NL}complete!{NL}{NL}It seems you were able to obtain{NL}quite a lot of materials. Keep{NL}upgrading and expanding!{NL}{NL}"We're finally lookin' like a{NL}real app store!"{NL}                      -Irving{NL}	Desenvolvimento de aplicativos{NL}em 10%!{NL}{NL}Parece que você conseguiu obter{NL}muitos materiais. Continue{NL}aprimorando e expandindo!{NL}{NL}"Finalmente tamo parecendo uma{NL}loja de apps de verdade!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	86	170	Application development 50%{NL}complete!{NL}{NL}You've amassed quite a collection.{NL}We expect even more from you in{NL}the future.{NL}{NL}"We're practically an app{NL}library now!"{NL}                      -Irving{NL}	Desenvolvimento de aplicativos{NL}em 50%!{NL}{NL}Você reuniu uma bela coleção.{NL}Esperamos ainda mais de você no{NL}futuro.{NL}{NL}"Já somos praticamente uma{NL}biblioteca de apps!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	87	167	Application development 100%{NL}complete!{NL}{NL}It seems all possible applications{NL}have been developed. This is a{NL}most impressive accomplishment!{NL}{NL}"We're like an app museum! I ought{NL}to open a shop in Silicon Valley!"{NL}                      -Irving{NL}	Desenvolvimento de aplicativos{NL}em 100%!{NL}{NL}Parece que todos os aplicativos{NL}possíveis foram desenvolvidos.{NL}É um feito impressionante!{NL}{NL}"Viramos um museu de apps! Eu{NL}devia abrir uma loja no Vale do{NL}Silício!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	88	161	1,000 total Macca spent at{NL}the lab!{NL}{NL}It seems you're springing for a{NL}few nice things. You'll need more{NL}for the battles to come.{NL}{NL}"Yer still a normal customer...{NL}I need ya to spend more Macca!"{NL}                      -Irving{NL}	1.000 Macca gastos no total{NL}no laboratório!{NL}{NL}Parece que você anda comprando{NL}umas coisas boas. Vai precisar de{NL}mais para as batalhas que virão.{NL}{NL}"Cê ainda é um cliente comum...{NL}Preciso que gaste mais Macca!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	89	174	50,000 total Macca spent at{NL}the lab!{NL}{NL}You're on a shopping spree! Keep{NL}it up to stay well-prepared.{NL}{NL}"Yer gettin' to be a regular{NL}'round here... Far as I'm{NL}concerned, you're a gold member!"{NL}                      -Irving{NL}	50.000 Macca gastos no total{NL}no laboratório!{NL}{NL}Você entrou em ritmo de compras!{NL}Continue assim para se manter{NL}bem preparado.{NL}{NL}"Cê tá virando freguês por aqui...{NL}Por mim, já é membro ouro!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	90	173	200,000 total Macca spent at{NL}the lab!{NL}{NL}You've spend an impressive amount{NL}here. Too much, perhaps? It's just{NL}your imagination...{NL}{NL}"If this was dollars, ya'd qualify{NL}for a platinum membership!"{NL}                      -Irving{NL}	200.000 Macca gastos no total{NL}no laboratório!{NL}{NL}Você gastou uma quantia incrível{NL}aqui. Até demais? É só impressão{NL}sua...{NL}{NL}"Se fosse em dólares, cê já tinha{NL}vaga no clube platina!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	91	167	For massive damage to the enemy	Por dano massivo ao inimigo
+Data/Record/RecordMess.mbb	-1	2	92	140	For destroying all the Fiends	Por destruir todos os Fiends
+Data/Record/RecordMess.mbb	-1	2	93	157	For expertise with the Demonica	Por maestria com a Demonica
+Data/Record/RecordMess.mbb	-1	2	94	127	For unique actions in duty	Por ações únicas em serviço
+Data/Record/RecordMess.mbb	-1	2	95	169	For traversing all the Schwarzwelt	Por percorrer todo o Schwarzwelt
+Data/Record/RecordMess.mbb	-1	2	96	152	For excellence in conversation	Por excelência em conversas
+Data/Record/RecordMess.mbb	-1	2	97	117	For excellence in fusion	Por excelência em fusão
+Data/Record/RecordMess.mbb	-1	2	98	144	For completion of all missions	Por concluir todas as missões
+Data/Record/RecordMess.mbb	-1	2	99	144	For exhaustive R&D in the lab	Por P&D exaustiva no laboratório
+Data/Record/RecordMess.mbb	-1	2	100	174	For earning 5% of accomplishments	Por obter 5% das conquistas
+Data/Record/RecordMess.mbb	-1	2	101	180	For earning 50% of accomplishments	Por obter 50% das conquistas
+Data/Record/RecordMess.mbb	-1	2	102	170	For earning every accomplishment	Por obter todas as conquistas
+Data/Record/RecordMess.mbb	-1	2	103	159	Gun development 10% complete!{NL}{NL}It seems you were able to obtain{NL}quite a lot of materials. Keep{NL}upgrading and expanding!{NL}{NL}"We're finally lookin' like a{NL}real gun shop!"{NL}                      -Irving{NL}	Desenvolvimento de armas em{NL}10%!{NL}{NL}Parece que você conseguiu obter{NL}muitos materiais. Continue{NL}aprimorando e expandindo!{NL}{NL}"Finalmente tamo parecendo uma{NL}loja de armas de verdade!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	104	170	Gun development 50% complete!{NL}{NL}You've amassed quite a collection.{NL}We expect even more from you in{NL}the future.{NL}{NL}"We're practically a gun{NL}library now!"{NL}                      -Irving{NL}	Desenvolvimento de armas em{NL}50%!{NL}{NL}Você reuniu uma bela coleção.{NL}Esperamos ainda mais de você no{NL}futuro.{NL}{NL}"Já somos praticamente uma{NL}biblioteca de armas!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	105	165	Gun development 100% complete!{NL}{NL}It seems all possible guns have{NL}been developed. This is a most{NL}impressive accomplishment!{NL}{NL}"We're like an gun museum!{NL}This'll go down in the history{NL}of firearms!"{NL}                      -Irving{NL}	Desenvolvimento de armas em{NL}100%!{NL}{NL}Parece que todas as armas{NL}possíveis foram desenvolvidas.{NL}É um feito impressionante!{NL}{NL}"Viramos um museu de armas!{NL}Isso vai entrar para a história{NL}das armas de fogo!"{NL}                      -Irving{NL}
+Data/Record/RecordMess.mbb	-1	2	128	185	{W:806D}{W:0002}                      {SEP} of sector {W:806D}{W:0001}                      {NL}has been fully explored!	{W:806D}{W:0002}                      {SEP} do setor {W:806D}{W:0001}                      {NL}foi totalmente explorado!
+Data/Record/RecordMess.mbb	-1	3	0	15	???	???
+Data/Record/RecordMess.mbb	-1	3	1	15	???	???
+Data/Record/RecordMess.mbb	-1	3	2	15	???	???
+Data/Record/RecordMess.mbb	-1	3	3	15	???	???
+Data/Record/RecordMess.mbb	-1	3	4	15	???	???
+Data/Record/RecordMess.mbb	-1	3	5	15	???	???
+Data/Record/RecordMess.mbb	-1	3	6	15	???	???
+Data/Record/RecordMess.mbb	-1	3	7	15	???	???
+Data/Record/RecordMess.mbb	-1	3	8	15	???	???
+Data/Record/RecordMess.mbb	-1	3	9	15	???	???
+Data/Record/RecordMess.mbb	-1	3	10	15	???	???
+Data/Record/RecordMess.mbb	-1	3	11	15	???	???
+Data/Record/RecordMess.mbb	-1	3	12	15	???	???
+Data/Record/RecordMess.mbb	-1	3	13	15	???	???
+Data/Record/RecordMess.mbb	-1	3	14	15	???	???
+Data/Record/RecordMess.mbb	-1	3	15	15	???	???
+Data/Record/RecordMess.mbb	-1	3	16	15	???	???
+Data/Record/RecordMess.mbb	-1	3	17	15	???	???
+Data/Record/RecordMess.mbb	-1	3	18	15	???	???
+Data/Record/RecordMess.mbb	-1	3	19	15	???	???
+Data/Record/RecordMess.mbb	-1	3	20	15	???	???
+Data/Record/RecordMess.mbb	-1	3	21	15	???	???
+Data/Record/RecordMess.mbb	-1	3	22	15	???	???
+Data/Record/RecordMess.mbb	-1	3	23	15	???	???
+Data/Record/RecordMess.mbb	-1	3	24	15	???	???
+Data/Record/RecordMess.mbb	-1	3	25	15	???	???
+Data/Record/RecordMess.mbb	-1	3	26	15	???	???
+Data/Record/RecordMess.mbb	-1	3	27	15	???	???
+Data/Record/RecordMess.mbb	-1	3	28	15	???	???
+Data/Record/RecordMess.mbb	-1	3	29	15	???	???
+Data/Record/RecordMess.mbb	-1	3	30	15	???	???
+Data/Record/RecordMess.mbb	-1	3	31	15	???	???
+Data/Record/RecordMess.mbb	-1	3	32	15	???	???
+Data/Record/RecordMess.mbb	-1	3	33	15	???	???
+Data/Record/RecordMess.mbb	-1	3	34	15	???	???
+Data/Record/RecordMess.mbb	-1	3	35	15	???	???
+Data/Record/RecordMess.mbb	-1	3	36	15	???	???
+Data/Record/RecordMess.mbb	-1	3	37	15	???	???
+Data/Record/RecordMess.mbb	-1	3	38	15	???	???
+Data/Record/RecordMess.mbb	-1	3	39	15	???	???
+Data/Record/RecordMess.mbb	-1	3	40	15	???	???
+Data/Record/RecordMess.mbb	-1	3	41	15	???	???
+Data/Record/RecordMess.mbb	-1	3	42	15	???	???
+Data/Record/RecordMess.mbb	-1	3	43	15	???	???
+Data/Record/RecordMess.mbb	-1	3	44	15	???	???
+Data/Record/RecordMess.mbb	-1	3	45	15	???	???
+Data/Record/RecordMess.mbb	-1	3	46	15	???	???
+Data/Record/RecordMess.mbb	-1	3	47	15	???	???
+Data/Record/RecordMess.mbb	-1	3	48	15	???	???
+Data/Record/RecordMess.mbb	-1	3	49	15	???	???
+Data/Record/RecordMess.mbb	-1	3	50	15	???	???
+Data/Record/RecordMess.mbb	-1	3	51	15	???	???
+Data/Record/RecordMess.mbb	-1	3	52	15	???	???
+Data/Record/RecordMess.mbb	-1	3	53	15	???	???
+Data/Record/RecordMess.mbb	-1	3	54	15	???	???
+Data/Record/RecordMess.mbb	-1	3	55	15	???	???
+Data/Record/RecordMess.mbb	-1	3	56	15	???	???
+Data/Record/RecordMess.mbb	-1	3	57	15	???	???
+Data/Record/RecordMess.mbb	-1	3	58	15	???	???
+Data/Record/RecordMess.mbb	-1	3	59	15	???	???
+Data/Record/RecordMess.mbb	-1	3	60	15	???	???
+Data/Record/RecordMess.mbb	-1	3	61	15	???	???
+Data/Record/RecordMess.mbb	-1	3	62	15	???	???
+Data/Record/RecordMess.mbb	-1	3	63	15	???	???
+Data/Record/RecordMess.mbb	-1	3	64	15	???	???
+Data/Record/RecordMess.mbb	-1	3	65	15	???	???
+Data/Record/RecordMess.mbb	-1	3	66	15	???	???
+Data/Record/RecordMess.mbb	-1	3	67	15	???	???
+Data/Record/RecordMess.mbb	-1	3	68	15	???	???
+Data/Record/RecordMess.mbb	-1	3	69	15	???	???
+Data/Record/RecordMess.mbb	-1	3	70	15	???	???
+Data/Record/RecordMess.mbb	-1	3	71	15	???	???
+Data/Record/RecordMess.mbb	-1	3	72	15	???	???
+Data/Record/RecordMess.mbb	-1	3	73	15	???	???
+Data/Record/RecordMess.mbb	-1	3	74	15	???	???
+Data/Record/RecordMess.mbb	-1	3	75	15	???	???
+Data/Record/RecordMess.mbb	-1	3	76	15	???	???
+Data/Record/RecordMess.mbb	-1	3	77	15	???	???
+Data/Record/RecordMess.mbb	-1	3	78	15	???	???
+Data/Record/RecordMess.mbb	-1	3	79	15	???	???
+Data/Record/RecordMess.mbb	-1	3	80	15	???	???
+Data/Record/RecordMess.mbb	-1	3	81	15	???	???
+Data/Record/RecordMess.mbb	-1	3	82	15	???	???
+Data/Record/RecordMess.mbb	-1	3	83	15	???	???
+Data/Record/RecordMess.mbb	-1	3	84	15	???	???
+Data/Record/RecordMess.mbb	-1	3	85	15	???	???
+Data/Record/RecordMess.mbb	-1	3	86	15	???	???
+Data/Record/RecordMess.mbb	-1	3	87	15	???	???
+Data/Record/RecordMess.mbb	-1	3	88	15	???	???
+Data/Record/RecordMess.mbb	-1	3	89	15	???	???
+Data/Record/RecordMess.mbb	-1	3	90	15	???	???
+Data/Record/RecordMess.mbb	-1	3	91	15	???	???
+Data/Record/RecordMess.mbb	-1	3	92	15	???	???
+Data/Record/RecordMess.mbb	-1	3	93	15	???	???
+Data/Record/RecordMess.mbb	-1	3	94	15	???	???
+Data/Record/RecordMess.mbb	-1	3	95	15	???	???
+Data/Record/RecordMess.mbb	-1	3	96	15	???	???
+Data/Record/RecordMess.mbb	-1	3	97	15	???	???
+Data/Record/RecordMess.mbb	-1	3	98	15	???	???
+Data/Record/RecordMess.mbb	-1	3	99	15	???	???
+Data/Record/RecordMess.mbb	-1	3	100	15	???	???
+Data/Record/RecordMess.mbb	-1	3	101	15	???	???
+Data/Record/RecordMess.mbb	-1	3	102	15	???	???
+Data/Record/RecordMess.mbb	-1	3	103	15	???	???
+Data/Record/RecordMess.mbb	-1	3	104	15	???	???
+Data/Record/RecordMess.mbb	-1	3	105	15	???	???
+Data/Record/RecordMess.mbb	-1	3	128	15	???	???
+Data/Record/RecordMess.mbb	-1	4	0	28	Antlia	Antlia
+Data/Record/RecordMess.mbb	-1	4	1	34	Bootes	Bootes
+Data/Record/RecordMess.mbb	-1	4	2	31	Carina	Carina
+Data/Record/RecordMess.mbb	-1	4	3	46	Delphinus	Delphinus
+Data/Record/RecordMess.mbb	-1	4	4	41	Eridanus	Eridanus
+Data/Record/RecordMess.mbb	-1	4	5	34	Fornax	Fornax
+Data/Record/RecordMess.mbb	-1	4	6	22	Grus	Grus
+Data/Record/RecordMess.mbb	-1	4	7	54	Horologium	Horologium
+Data/Record/RecordMess.mbb	-1	4	8	76	Jack's Squad HQ	QG do Esquadrão Jack
+Data/Record/RecordMess.mbb	-1	5	0	32	Medals	Medalhas
+Data/Record/RecordMess.mbb	-1	5	1	31	Battle	Batalha
+Data/Record/RecordMess.mbb	-1	5	2	18	Map	Mapa
+Data/Record/RecordMess.mbb	-1	5	3	40	Contact	Contato
+Data/Record/RecordMess.mbb	-1	5	4	30	Fusion	Fusão
+Data/Record/RecordMess.mbb	-1	5	5	33	Events	Eventos
+Data/Record/RecordMess.mbb	-1	5	6	64	Development	Desenvolvimento
+Data/Record/RecordMess.mbb	-1	5	10	40	Records{NL}{COLOR:0003}Details:	Recordes{NL}{COLOR:0003}Detalhes:
+Data/SaveLoad/ConfigMess.mbb	-1	0	0	146	Any unsaved data will be lost.{NL}End your game now?{NL}	Dados não salvos serão perdidos.{NL}Encerrar o jogo agora?{NL}
+Data/SaveLoad/ConfigMess.mbb	-1	0	1	55	Unused line{NL}	Linha não usada{NL}
+Data/SaveLoad/ConfigMess.mbb	-1	1	0	154	Change message display speed.	Altera a velocidade das mensagens.
+Data/SaveLoad/ConfigMess.mbb	-1	1	1	99	Change BGM volume.	Altera o volume da música.
+Data/SaveLoad/ConfigMess.mbb	-1	1	2	146	Change sound effect volume.	Altera o volume dos efeitos sonoros.
+Data/SaveLoad/ConfigMess.mbb	-1	1	3	162	Retain cursor positions in battle.	Mantém posição do cursor em batalha.
+Data/SaveLoad/ConfigMess.mbb	-1	1	4	182	End game and return to title screen.	Encerra o jogo e volta à tela inicial.
+Data/SaveLoad/ConfigMess.mbb	-1	1	5	150	Apply settings and end config.	Aplica ajustes e fecha as opções.
+Data/SaveLoad/ConfigMess.mbb	-1	1	10	31	CONFIG	Opções
+Data/SaveLoad/Logo.mbb	-1	0	0	103	Licensed by Nintendo	Licenciado pela Nintendo
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	0	158	Could not access the data.{NL}Turn the power OFF and reinsert{NL}the DS Card.{NL}	Não foi possível acessar os dados.{NL}Desligue o console e reinsira o{NL}Cartão DS.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	1	162	The data could not be accessed.{NL}Turn the power OFF and reinsert{NL}the DS Card.{NL}	Os dados não puderam ser acessados.{NL}Desligue o console e reinsira o{NL}Cartão DS.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	2	96	Loading game data.{NL}	Carregando dados do jogo.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	3	83	Load successful.{NL}	Carregado com sucesso.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	4	58	Load failed.{NL}	Falha ao carregar.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	5	71	No game data.{NL}	Sem dados do jogo.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	6	90	Saving game data.{NL}	Salvando dados do jogo.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	7	83	Save successful.{NL}	Salvo com sucesso.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	8	58	Save failed.{NL}	Falha ao salvar.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	9	99	Deleting game data.{NL}	Apagando dados do jogo.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	10	92	Delete successful.{NL}	Apagado com sucesso.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	11	67	Delete failed.{NL}	Falha ao apagar.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	12	140	Options data was corrupted.{NL}Data deleted.{NL}	Dados de opções corrompidos.{NL}Os dados foram apagados.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	13	151	Game data {W:806C}{W:0001}      {SEP} was corrupted.{NL}Data will be deleted.{NL}	Dados do jogo {W:806C}{W:0001}      {SEP} corrompidos.{NL}Os dados serão apagados.{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	14	169	Data will be overwritten. Proceed?{NL}	Os dados serão sobrescritos.{NL}Continuar?{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	15	183	This will end the game without saving.{NL}Proceed?{NL}	O jogo será encerrado sem salvar.{NL}Continuar?{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	16	137	End the game and return to{NL}title screen?{NL}	Encerrar o jogo e voltar{NL}à tela de título?{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	17	104	Load this game data?{NL}	Carregar estes dados de jogo?{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	18	113	Delete this game data?{NL}	Apagar estes dados de jogo?{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	19	176	Deleted data cannot be recovered.{NL}Proceed to delete this game data?{NL}	Dados apagados são irrecuperáveis.{NL}Apagar estes dados de jogo?{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	0	20	149	Load this Clear Data and start{NL}a new game?{NL}	Carregar estes Dados Finais e{NL}iniciar um novo jogo?{NL}
+Data/SaveLoad/SaveLoadMess.mbb	-1	1	0	22	SAVE	Salvar
+Data/SaveLoad/SaveLoadMess.mbb	-1	1	1	23	LOAD	Carregar
+Data/SaveLoad/SaveLoadMess.mbb	-1	1	2	75	Command Room	Sala de Comando
+Data/SaveLoad/SaveLoadMess.mbb	-1	1	3	52	Clear Data	Dados Finais
+Data/SaveLoad/SaveLoadMess.mbb	-1	2	0	161	Select a slot to save game data.{NL}{COLOR:0002}A Button: Save B Button: Back	Selecione onde salvar os dados.{NL}{COLOR:0002}Botão A: Salvar Botão B: Voltar
+Data/SaveLoad/SaveLoadMess.mbb	-1	2	1	149	Select data to load.{NL}{COLOR:0002}A Button: Load B Button: Back	Selecione os dados para carregar.{NL}{COLOR:0002}Botão A: Carregar Botão B: Voltar
+Data/SaveLoad/SaveLoadMess.mbb	-1	2	2	175	Select data to load. {COLOR:0002}A Button: Load{NL}{COLOR:0002}B Button: Back  X Button: Delete	Dados para carregar: {COLOR:0002}Botão A: Carregar{NL}{COLOR:0002}Botão B: Voltar  Botão X: Apagar

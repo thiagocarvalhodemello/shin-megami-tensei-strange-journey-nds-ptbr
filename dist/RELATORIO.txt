@@ -1,0 +1,131 @@
+==============================================================================
+  RELATÓRIO DE TRADUÇÃO — SHIN MEGAMI TENSEI: STRANGE JOURNEY (USA) -> PT-BR
+  Versão: v1 | Créditos: Traduções: TheNobre
+==============================================================================
+
+1. RESUMO GERAL
+------------------------------------------------------------------------------
+- Cobertura final de textos traduzíveis : 100,00% (13.114 / 13.114 entradas)
+- Arquivos de texto reconstruídos       : 82 arquivos (FBIN / TBB1 / MTBL)
+- Texturas/assets de UI traduzidos      : 42 arquivos (41 texturas GFNT/CMP +
+                                          titlemenu.gtsh com créditos)
+- Ajustes de fonte/VWF no ARM9          : 3 entradas de kerning corrigidas
+                                          (Ç, Í, ç em Font11x13_00)
+- Quebras de linha reajustadas por VWF  : 386 mensagens (sem cortes de palavra
+                                          e respeitando a largura real em px)
+- Erros de tags de controle             : 0
+- Erros de codificação de caracteres    : 0
+- Verificação pós-compilação da ROM     : 100% APROVADA (ARM9, 16.726 mensagens
+                                          e 42 assets de UI validados)
+- Verificação do patch .xdelta          : 100% IDÊNTICO byte a byte (SHA-256)
+
+2. DETALHAMENTO DOS TEXTOS POR TABELA (tsv/*.tsv)
+------------------------------------------------------------------------------
+Total de entradas MTBL extraídas da ROM : 16.726
+  - Traduzidas para PT-BR (verificadas) : 13.114 (100,00% do traduzível)
+  - Mantidas no original (Regra 4)*     :  1.394
+  - Entradas RAW/JP/teclado/staffroll** :  2.218
+  - Pendentes / com erro                :      0
+
+Tabela                          | Total | Traduzidas | Regra 4 | RAW/JP | Pend.
+--------------------------------|-------|------------|---------|--------|------
+01_battle.tsv                   |   106 |        103 |       3 |      0 |     0
+02_camp_system.tsv              |   329 |        315 |      14 |      0 |     0
+02_camp_unite.tsv               |   490 |        490 |       0 |      0 |     0
+03_menus_dungeon_save.tsv       |   844 |        388 |     444 |     12 |     0
+04_items.tsv                    | 4.665 |      2.815 |       0 |  1.850 |     0
+05_skills.tsv                   |   896 |        473 |     423 |      0 |     0
+06_demon_talk.tsv               | 4.726 |      4.718 |       8 |      0 |     0
+07_demons_lore.tsv              | 1.107 |        615 |     492 |      0 |     0
+08_event_common_mission.tsv     |   600 |        597 |       3 |      0 |     0
+09_story_ship_main.tsv          | 1.573 |      1.566 |       7 |      0 |     0
+10_story_dungeons.tsv           | 1.150 |      1.016 |       0 |    134 |     0
+11_story_missions.tsv           |    24 |         18 |       0 |      6 |     0
+12_staffroll.tsv                |   216 |          0 |       0 |    216 |     0
+--------------------------------|-------|------------|---------|--------|------
+TOTAL                           |16.726 |     13.114 |   1.394 |  2.218 |     0
+
+3. O QUE FOI TRADUZIDO
+------------------------------------------------------------------------------
+A) Textos e scripts (82 arquivos internos da ROM, com ponteiros recalculados e
+   compressão original LZ10/RLE preservada):
+   - História principal, diálogos no Red Sprite (ponte, laboratório, enfermaria,
+     dormitórios, deck), eventos de todos os setores do Schwarzwelt (Antlia,
+     Bootes, Carina, Delphinus, Eridanus, Fornax, Grus, Horologium) e missões EX.
+   - Negociação e diálogos com demônios (todos os tons de personalidade e
+     eventos de conversa em batalha).
+   - Sistema de batalha, menus do acampamento, fusão de demônios, senhas de
+     demônios, loja/laboratório de forma, salvamento/carregamento, configurações,
+     registro de missões, medalhas/recordes e tutoriais.
+   - Itens, equipamentos, armas, armaduras, acessórios, aplicativos da Demonica,
+     formas, descrições de habilidades e entradas completas de lore do Compêndio.
+
+B) Fonte e largura variável (VWF):
+   - As fontes originais (Font11x13_00, Font9x9_00, Font6x7_00) já possuíam
+     glifos completos para acentuação PT-BR (á à â ã é ê í ó ô õ ú ç em
+     maiúsculas e minúsculas), com uso de capitalização natural (minúsculas).
+   - Foram corrigidos 3 pares de kerning na tabela VWF do executável ARM9 para
+     Font11x13_00, evitando espaçamento incorreto nos caracteres acentuados:
+       * ARM9+0x144AC4 (0x81 'Ç'): (3,2) -> (3,3)
+       * ARM9+0x144AD0 (0x87 'Í'): (3,2) -> (4,3)
+       * ARM9+0x144B02 (0xA0 'ç'): (3,2) -> (3,3)
+   - Todas as mensagens traduzidas foram verificadas contra as larguras reais
+     em pixels da tabela VWF do ARM9 (386 mensagens receberam reajuste automático
+     de quebra de linha sem partir palavras nem quebrar buffers de runtime).
+
+C) Texturas de interface e créditos na tela de título (42 arquivos):
+   - Tela de título e abertura:
+     * Data/Tex/title_button.gfnt (botões da tela inicial + "Traduções: TheNobre")
+     * Data/Tex/titlemenu.gtsh (layout UV ajustado para exibir "Traduções: TheNobre")
+     * Data/Tex/op_fiction01.gfnt, op_fiction02.gfnt, op_fiction03.gfnt
+   - Batalha e resultados:
+     * battle_hit01.gfnt, battle_condition.gfnt, battle_help01.gfnt,
+       battle_menu01.gfnt, battle_money.gfnt, result_01.gfnt, result_03_a5i3.gfnt
+   - Acampamento, status, fusão e botões:
+     * camp_01.gfnt, buttonhelp.gfnt, st_01.gfnt, st_select.gfnt,
+       ft_menu.gfnt, fp_part01_a5i3.gfnt, f_helpwin01.gfnt, f_window01.gfnt
+   - Exploração, visor, scanner e dungeons:
+     * cave_mark02.gfnt, cave_moneywindow.gfnt, cave_part04.gfnt,
+       cave_helpwindow.gfnt, cave_part01.gfnt, scan03.cmp, p_panel02.gfnt,
+       moon01.cmp, search01.cmp, search03.cmp, search04_a5i3.cmp
+   - Missões, recordes, salvar/carregar, configurações, teclado e dados finais:
+     * ml_complete.gfnt, ml_mark01.gfnt, ml_part01.gfnt, record_clear.gfnt,
+       record_parts01.gfnt, save_nodata.gfnt, save01.gfnt, system02.gfnt,
+       system03_a5i3.gfnt, name01.gfnt, endparts_01.cmp
+
+4. O QUE PERMANECEU NO ORIGINAL (INGLÊS / JAPONÊS) E POR QUÊ
+------------------------------------------------------------------------------
+* Mantidos intencionalmente no original conforme Regra 4 (1.394 entradas):
+  - Nomes próprios de personagens (Gore, Jimenez, Zelenin, Arthur, Jack,
+    Louisa Ferre, Mastema, Bugaboo, Mem Aleph, etc.), mantendo títulos
+    traduzidos nos diálogos (ex.: Comandante Gore, Capitão Jack).
+  - Nomes de lugares, naves e setores (Schwarzwelt, Red Sprite, Blue Jet,
+    Elve, Gigantic, Antlia, Bootes, Carina, Delphinus, Eridanus, Fornax,
+    Grus, Horologium).
+  - Nomes de habilidades/golpes (Agi, Bufu, Zio, Garu, Megidolaon, etc. —
+    423 entradas em 05_skills.tsv; todas as descrições foram traduzidas).
+  - Nomes próprios de demônios (492 entradas em 07_demons_lore.tsv; todo o
+    lore/descrição do Compêndio foi traduzido).
+  - Nomes de locais, marcadores e entradas técnicas/siglas em menus
+    (444 entradas em 03_menus_dungeon_save.tsv e pequenas ocorrências em
+    01_battle, 02_camp_system, 06_demon_talk, 08_event_common_mission e
+    09_story_ship_main).
+
+** Entradas RAW / não traduzíveis preservadas intactas (2.218 entradas):
+  - 1.850 entradas em 04_items.tsv: slots de itens não utilizados/residuais
+    em japonês (Shift-JIS / {RAW:...}) deixados pela Atlus na ROM americana.
+  - 216 entradas em 12_staffroll.tsv: créditos originais da equipe de
+    desenvolvimento da Atlus (Staff Roll), preservados em formato original.
+  - 134 entradas em 10_story_dungeons.tsv e 6 em 11_story_missions.tsv:
+    mensagens de debug/residuais em japonês não usadas no jogo em inglês.
+  - 12 entradas em 03_menus_dungeon_save.tsv: tabelas de caracteres/dados
+    binários do teclado de entrada de nome.
+
+5. VERIFICAÇÃO DE INTEGRIDADE
+------------------------------------------------------------------------------
+- ROM Original (USA) : CRC32 B7481FF7 | MD5 47CFC1EF624EA3A43F1AA0A49D551D1A
+- ROM Traduzida (v1) : CRC32 765D99E4 | MD5 7B24077BDC252E1EDBBC645BD88F2CD3
+- Patch .xdelta (v1) : CRC32 8D066825 | MD5 A996612D945439BC5C4377D22EC5E23A
+  (564.822 bytes; aplicado sobre a ROM original e comparado SHA-256 com a
+  ROM compilada com resultado 100% idêntico).
+==============================================================================

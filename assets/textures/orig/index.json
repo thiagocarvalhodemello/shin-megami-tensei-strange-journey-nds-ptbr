@@ -1,0 +1,1812 @@
+[
+  {
+    "rom_path": "Data/Tex/Battle/battle_condition.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_condition.gfnt.png",
+    "rel": "Battle__battle_condition.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_cursor01.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_cursor01.gfnt.png",
+    "rel": "Battle__battle_cursor01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_help01.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_help01.gfnt.png",
+    "rel": "Battle__battle_help01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_help02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_help02_a5i3.gfnt.png",
+    "rel": "Battle__battle_help02_a5i3.gfnt",
+    "width": 8,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_help03.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_help03.gfnt.png",
+    "rel": "Battle__battle_help03.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_hit01.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_hit01.gfnt.png",
+    "rel": "Battle__battle_hit01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 128
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_menu01.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_menu01.gfnt.png",
+    "rel": "Battle__battle_menu01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_money.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_money.gfnt.png",
+    "rel": "Battle__battle_money.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/battle_number01.gfnt",
+    "png": "assets/textures/orig\\Battle__battle_number01.gfnt.png",
+    "rel": "Battle__battle_number01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 3
+  },
+  {
+    "rom_path": "Data/Tex/Battle/coopflash_icon.gfnt",
+    "png": "assets/textures/orig\\Battle__coopflash_icon.gfnt.png",
+    "rel": "Battle__coopflash_icon.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/gameover01.gfnt",
+    "png": "assets/textures/orig\\Battle__gameover01.gfnt.png",
+    "rel": "Battle__gameover01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/gameover02.gfnt",
+    "png": "assets/textures/orig\\Battle__gameover02.gfnt.png",
+    "rel": "Battle__gameover02.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/result_01.gfnt",
+    "png": "assets/textures/orig\\Battle__result_01.gfnt.png",
+    "rel": "Battle__result_01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Battle/result_02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Battle__result_02_a5i3.gfnt.png",
+    "rel": "Battle__result_02_a5i3.gfnt",
+    "width": 128,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Battle/result_03_a5i3.gfnt",
+    "png": "assets/textures/orig\\Battle__result_03_a5i3.gfnt.png",
+    "rel": "Battle__result_03_a5i3.gfnt",
+    "width": 64,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Battle/result_04_a5i3.gfnt",
+    "png": "assets/textures/orig\\Battle__result_04_a5i3.gfnt.png",
+    "rel": "Battle__result_04_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 5
+  },
+  {
+    "rom_path": "Data/Tex/Battle/st_title_01.gfnt",
+    "png": "assets/textures/orig\\Battle__st_title_01.gfnt.png",
+    "rel": "Battle__st_title_01.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Battle/st_title_02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Battle__st_title_02_a5i3.gfnt.png",
+    "rel": "Battle__st_title_02_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Button/buttonhelp.gfnt",
+    "png": "assets/textures/orig\\Camp__Button__buttonhelp.gfnt.png",
+    "rel": "Camp__Button__buttonhelp.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/analyze01.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__analyze01.gfnt.png",
+    "rel": "Camp__Status__analyze01.gfnt",
+    "width": 32,
+    "height": 8,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/analyze02.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__analyze02.gfnt.png",
+    "rel": "Camp__Status__analyze02.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/st_01.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__st_01.gfnt.png",
+    "rel": "Camp__Status__st_01.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/st_02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__st_02_a5i3.gfnt.png",
+    "rel": "Camp__Status__st_02_a5i3.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/st_03_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__st_03_a5i3.gfnt.png",
+    "rel": "Camp__Status__st_03_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 6
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/st_04_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__st_04_a5i3.gfnt.png",
+    "rel": "Camp__Status__st_04_a5i3.gfnt",
+    "width": 64,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 6
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/st_05_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__st_05_a5i3.gfnt.png",
+    "rel": "Camp__Status__st_05_a5i3.gfnt",
+    "width": 64,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 3
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/st_bu_mt000.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__st_bu_mt000.gfnt.png",
+    "rel": "Camp__Status__st_bu_mt000.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 8
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Status/st_select.gfnt",
+    "png": "assets/textures/orig\\Camp__Status__st_select.gfnt.png",
+    "rel": "Camp__Status__st_select.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/f_helpwin01.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__f_helpwin01.gfnt.png",
+    "rel": "Camp__Unite__f_helpwin01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/f_title.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__f_title.gfnt.png",
+    "rel": "Camp__Unite__f_title.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/f_title_light_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__f_title_light_a5i3.gfnt.png",
+    "rel": "Camp__Unite__f_title_light_a5i3.gfnt",
+    "width": 16,
+    "height": 8,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/f_upbar_g01_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__f_upbar_g01_a5i3.gfnt.png",
+    "rel": "Camp__Unite__f_upbar_g01_a5i3.gfnt",
+    "width": 64,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/f_window01.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__f_window01.gfnt.png",
+    "rel": "Camp__Unite__f_window01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_back.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_back.gfnt.png",
+    "rel": "Camp__Unite__fp_back.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_part01_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_part01_a5i3.gfnt.png",
+    "rel": "Camp__Unite__fp_part01_a5i3.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_part02.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_part02.gfnt.png",
+    "rel": "Camp__Unite__fp_part02.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_part03_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_part03_a5i3.gfnt.png",
+    "rel": "Camp__Unite__fp_part03_a5i3.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_part04_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_part04_a5i3.gfnt.png",
+    "rel": "Camp__Unite__fp_part04_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_part05_a5i3.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_part05_a5i3.gfnt.png",
+    "rel": "Camp__Unite__fp_part05_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_part06.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_part06.gfnt.png",
+    "rel": "Camp__Unite__fp_part06.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/fp_text.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__fp_text.gfnt.png",
+    "rel": "Camp__Unite__fp_text.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/ft_menu.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__ft_menu.gfnt.png",
+    "rel": "Camp__Unite__ft_menu.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/ft_number01.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__ft_number01.gfnt.png",
+    "rel": "Camp__Unite__ft_number01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/Unite/icon_source000.gfnt",
+    "png": "assets/textures/orig\\Camp__Unite__icon_source000.gfnt.png",
+    "rel": "Camp__Unite__icon_source000.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Camp/camp_01.gfnt",
+    "png": "assets/textures/orig\\Camp__camp_01.gfnt.png",
+    "rel": "Camp__camp_01.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Camp/camp_BG.gfnt",
+    "png": "assets/textures/orig\\Camp__camp_BG.gfnt.png",
+    "rel": "Camp__camp_BG.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 0,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Camp/helmet01.gfnt",
+    "png": "assets/textures/orig\\Camp__helmet01.gfnt.png",
+    "rel": "Camp__helmet01.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area01.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area01.gfnt.png",
+    "rel": "Cave__Area__cave_area01.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area02.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area02.gfnt.png",
+    "rel": "Cave__Area__cave_area02.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area03.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area03.gfnt.png",
+    "rel": "Cave__Area__cave_area03.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area04.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area04.gfnt.png",
+    "rel": "Cave__Area__cave_area04.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area05.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area05.gfnt.png",
+    "rel": "Cave__Area__cave_area05.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area06.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area06.gfnt.png",
+    "rel": "Cave__Area__cave_area06.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area07.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area07.gfnt.png",
+    "rel": "Cave__Area__cave_area07.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_area08.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_area08.gfnt.png",
+    "rel": "Cave__Area__cave_area08.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/Area/cave_privatearmy.gfnt",
+    "png": "assets/textures/orig\\Cave__Area__cave_privatearmy.gfnt.png",
+    "rel": "Cave__Area__cave_privatearmy.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_areapart01_a5i3.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_areapart01_a5i3.gfnt.png",
+    "rel": "Cave__cave_areapart01_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_gradation01_a5i3.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_gradation01_a5i3.gfnt.png",
+    "rel": "Cave__cave_gradation01_a5i3.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_gradation02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_gradation02_a5i3.gfnt.png",
+    "rel": "Cave__cave_gradation02_a5i3.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_gradation03_a5i3.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_gradation03_a5i3.gfnt.png",
+    "rel": "Cave__cave_gradation03_a5i3.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_gradation04_a5i3.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_gradation04_a5i3.gfnt.png",
+    "rel": "Cave__cave_gradation04_a5i3.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_helpwindow.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_helpwindow.gfnt.png",
+    "rel": "Cave__cave_helpwindow.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_mark01.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_mark01.gfnt.png",
+    "rel": "Cave__cave_mark01.gfnt",
+    "width": 16,
+    "height": 8,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_mark02.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_mark02.gfnt.png",
+    "rel": "Cave__cave_mark02.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_moneywindow.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_moneywindow.gfnt.png",
+    "rel": "Cave__cave_moneywindow.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_mr_part01_a5i3.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_mr_part01_a5i3.gfnt.png",
+    "rel": "Cave__cave_mr_part01_a5i3.gfnt",
+    "width": 16,
+    "height": 64,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_part01.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_part01.gfnt.png",
+    "rel": "Cave__cave_part01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_part04.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_part04.gfnt.png",
+    "rel": "Cave__cave_part04.gfnt",
+    "width": 64,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_pf_icon.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_pf_icon.gfnt.png",
+    "rel": "Cave__cave_pf_icon.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_pf_part02.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_pf_part02.gfnt.png",
+    "rel": "Cave__cave_pf_part02.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_pf_part03.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_pf_part03.gfnt.png",
+    "rel": "Cave__cave_pf_part03.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_st_direction.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_st_direction.gfnt.png",
+    "rel": "Cave__cave_st_direction.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_st_windou01.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_st_windou01.gfnt.png",
+    "rel": "Cave__cave_st_windou01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_title.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_title.gfnt.png",
+    "rel": "Cave__cave_title.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_title_light_a5i3.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_title_light_a5i3.gfnt.png",
+    "rel": "Cave__cave_title_light_a5i3.gfnt",
+    "width": 16,
+    "height": 8,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_window01.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_window01.gfnt.png",
+    "rel": "Cave__cave_window01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Cave/cave_window02.gfnt",
+    "png": "assets/textures/orig\\Cave__cave_window02.gfnt.png",
+    "rel": "Cave__cave_window02.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/ClearDataSave/endparts_01.cmp",
+    "png": "assets/textures/orig\\ClearDataSave__endparts_01.cmp.png",
+    "rel": "ClearDataSave__endparts_01.cmp",
+    "width": 256,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/ClearDataSave/endparts_02_a5i3.cmp",
+    "png": "assets/textures/orig\\ClearDataSave__endparts_02_a5i3.cmp.png",
+    "rel": "ClearDataSave__endparts_02_a5i3.cmp",
+    "width": 128,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/ClearDataSave/endparts_03_a5i3.cmp",
+    "png": "assets/textures/orig\\ClearDataSave__endparts_03_a5i3.cmp.png",
+    "rel": "ClearDataSave__endparts_03_a5i3.cmp",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/ClearDataSave/endparts_04.cmp",
+    "png": "assets/textures/orig\\ClearDataSave__endparts_04.cmp.png",
+    "rel": "ClearDataSave__endparts_04.cmp",
+    "width": 256,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/c_mess_01.gfnt",
+    "png": "assets/textures/orig\\Common__c_mess_01.gfnt.png",
+    "rel": "Common__c_mess_01.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 0,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/c_mess_02.gfnt",
+    "png": "assets/textures/orig\\Common__c_mess_02.gfnt.png",
+    "rel": "Common__c_mess_02.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 0,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/c_mess_03_a5i3.gfnt",
+    "png": "assets/textures/orig\\Common__c_mess_03_a5i3.gfnt.png",
+    "rel": "Common__c_mess_03_a5i3.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 0,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Common/c_mess_04.gfnt",
+    "png": "assets/textures/orig\\Common__c_mess_04.gfnt.png",
+    "rel": "Common__c_mess_04.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 0,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/deta_window.gfnt",
+    "png": "assets/textures/orig\\Common__deta_window.gfnt.png",
+    "rel": "Common__deta_window.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 0,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/el_icon.gfnt",
+    "png": "assets/textures/orig\\Common__el_icon.gfnt.png",
+    "rel": "Common__el_icon.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Common/field_in_window.gfnt",
+    "png": "assets/textures/orig\\Common__field_in_window.gfnt.png",
+    "rel": "Common__field_in_window.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 0,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/it_icon.gfnt",
+    "png": "assets/textures/orig\\Common__it_icon.gfnt.png",
+    "rel": "Common__it_icon.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon01.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon01.gfnt.png",
+    "rel": "Common__st_icon01.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon02.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon02.gfnt.png",
+    "rel": "Common__st_icon02.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon03.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon03.gfnt.png",
+    "rel": "Common__st_icon03.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon04.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon04.gfnt.png",
+    "rel": "Common__st_icon04.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon05.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon05.gfnt.png",
+    "rel": "Common__st_icon05.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon06.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon06.gfnt.png",
+    "rel": "Common__st_icon06.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon07.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon07.gfnt.png",
+    "rel": "Common__st_icon07.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon08.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon08.gfnt.png",
+    "rel": "Common__st_icon08.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon09.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon09.gfnt.png",
+    "rel": "Common__st_icon09.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon10.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon10.gfnt.png",
+    "rel": "Common__st_icon10.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon11.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon11.gfnt.png",
+    "rel": "Common__st_icon11.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_icon12.gfnt",
+    "png": "assets/textures/orig\\Common__st_icon12.gfnt.png",
+    "rel": "Common__st_icon12.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Common/st_numbe01.gfnt",
+    "png": "assets/textures/orig\\Common__st_numbe01.gfnt.png",
+    "rel": "Common__st_numbe01.gfnt",
+    "width": 64,
+    "height": 16,
+    "tex_fmt": 2,
+    "comp": 0,
+    "pal_len": 3
+  },
+  {
+    "rom_path": "Data/Tex/Config/system01.gfnt",
+    "png": "assets/textures/orig\\Config__system01.gfnt.png",
+    "rel": "Config__system01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Config/system02.gfnt",
+    "png": "assets/textures/orig\\Config__system02.gfnt.png",
+    "rel": "Config__system02.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Config/system03_a5i3.gfnt",
+    "png": "assets/textures/orig\\Config__system03_a5i3.gfnt.png",
+    "rel": "Config__system03_a5i3.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Config/system04_a5i3.gfnt",
+    "png": "assets/textures/orig\\Config__system04_a5i3.gfnt.png",
+    "rel": "Config__system04_a5i3.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Config/system_title.gfnt",
+    "png": "assets/textures/orig\\Config__system_title.gfnt.png",
+    "rel": "Config__system_title.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Config/system_title_light_a5i3.gfnt",
+    "png": "assets/textures/orig\\Config__system_title_light_a5i3.gfnt.png",
+    "rel": "Config__system_title_light_a5i3.gfnt",
+    "width": 16,
+    "height": 8,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Event/s_windw01.gfnt",
+    "png": "assets/textures/orig\\Event__s_windw01.gfnt.png",
+    "rel": "Event__s_windw01.gfnt",
+    "width": 16,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 0,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Event/s_windw02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Event__s_windw02_a5i3.gfnt.png",
+    "rel": "Event__s_windw02_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 0,
+    "pal_len": 3
+  },
+  {
+    "rom_path": "Data/Tex/Keyboard/name01.gfnt",
+    "png": "assets/textures/orig\\Keyboard__name01.gfnt.png",
+    "rel": "Keyboard__name01.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Keyboard/name02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Keyboard__name02_a5i3.gfnt.png",
+    "rel": "Keyboard__name02_a5i3.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Keyboard/name03_a5i3.gfnt",
+    "png": "assets/textures/orig\\Keyboard__name03_a5i3.gfnt.png",
+    "rel": "Keyboard__name03_a5i3.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Keyboard/name_player1.gfnt",
+    "png": "assets/textures/orig\\Keyboard__name_player1.gfnt.png",
+    "rel": "Keyboard__name_player1.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Keyboard/name_player2.gfnt",
+    "png": "assets/textures/orig\\Keyboard__name_player2.gfnt.png",
+    "rel": "Keyboard__name_player2.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Keyboard/name_title.gfnt",
+    "png": "assets/textures/orig\\Keyboard__name_title.gfnt.png",
+    "rel": "Keyboard__name_title.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Keyboard/name_title_light_a5i3.gfnt",
+    "png": "assets/textures/orig\\Keyboard__name_title_light_a5i3.gfnt.png",
+    "rel": "Keyboard__name_title_light_a5i3.gfnt",
+    "width": 16,
+    "height": 8,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Message.gfnt",
+    "png": "assets/textures/orig\\Message.gfnt.png",
+    "rel": "Message.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/MissionLog/ml_complete.gfnt",
+    "png": "assets/textures/orig\\MissionLog__ml_complete.gfnt.png",
+    "rel": "MissionLog__ml_complete.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/MissionLog/ml_mark01.gfnt",
+    "png": "assets/textures/orig\\MissionLog__ml_mark01.gfnt.png",
+    "rel": "MissionLog__ml_mark01.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/MissionLog/ml_mark02_a5i3.gfnt",
+    "png": "assets/textures/orig\\MissionLog__ml_mark02_a5i3.gfnt.png",
+    "rel": "MissionLog__ml_mark02_a5i3.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/MissionLog/ml_part01.gfnt",
+    "png": "assets/textures/orig\\MissionLog__ml_part01.gfnt.png",
+    "rel": "MissionLog__ml_part01.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/MissionLog/ml_window01.gfnt",
+    "png": "assets/textures/orig\\MissionLog__ml_window01.gfnt.png",
+    "rel": "MissionLog__ml_window01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/MissionLog/ml_window02.gfnt",
+    "png": "assets/textures/orig\\MissionLog__ml_window02.gfnt.png",
+    "rel": "MissionLog__ml_window02.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Mobiclip_logo.gfnt",
+    "png": "assets/textures/orig\\Mobiclip_logo.gfnt.png",
+    "rel": "Mobiclip_logo.gfnt",
+    "width": 256,
+    "height": 256,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal01.gfnt",
+    "png": "assets/textures/orig\\Record__medal01.gfnt.png",
+    "rel": "Record__medal01.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal02.gfnt",
+    "png": "assets/textures/orig\\Record__medal02.gfnt.png",
+    "rel": "Record__medal02.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal03.gfnt",
+    "png": "assets/textures/orig\\Record__medal03.gfnt.png",
+    "rel": "Record__medal03.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal04.gfnt",
+    "png": "assets/textures/orig\\Record__medal04.gfnt.png",
+    "rel": "Record__medal04.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal05.gfnt",
+    "png": "assets/textures/orig\\Record__medal05.gfnt.png",
+    "rel": "Record__medal05.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal06.gfnt",
+    "png": "assets/textures/orig\\Record__medal06.gfnt.png",
+    "rel": "Record__medal06.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal07.gfnt",
+    "png": "assets/textures/orig\\Record__medal07.gfnt.png",
+    "rel": "Record__medal07.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal08.gfnt",
+    "png": "assets/textures/orig\\Record__medal08.gfnt.png",
+    "rel": "Record__medal08.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal09.gfnt",
+    "png": "assets/textures/orig\\Record__medal09.gfnt.png",
+    "rel": "Record__medal09.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal10.gfnt",
+    "png": "assets/textures/orig\\Record__medal10.gfnt.png",
+    "rel": "Record__medal10.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal11.gfnt",
+    "png": "assets/textures/orig\\Record__medal11.gfnt.png",
+    "rel": "Record__medal11.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/medal12.gfnt",
+    "png": "assets/textures/orig\\Record__medal12.gfnt.png",
+    "rel": "Record__medal12.gfnt",
+    "width": 32,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/record_clear.gfnt",
+    "png": "assets/textures/orig\\Record__record_clear.gfnt.png",
+    "rel": "Record__record_clear.gfnt",
+    "width": 64,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Record/record_crown.gfnt",
+    "png": "assets/textures/orig\\Record__record_crown.gfnt.png",
+    "rel": "Record__record_crown.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Record/record_parts01.gfnt",
+    "png": "assets/textures/orig\\Record__record_parts01.gfnt.png",
+    "rel": "Record__record_parts01.gfnt",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Record/record_parts02_a5i3.gfnt",
+    "png": "assets/textures/orig\\Record__record_parts02_a5i3.gfnt.png",
+    "rel": "Record__record_parts02_a5i3.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 4
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save01.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save01.gfnt.png",
+    "rel": "SaveLoad__save01.gfnt",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save_light_a5i3.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save_light_a5i3.gfnt.png",
+    "rel": "SaveLoad__save_light_a5i3.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save_mark01_a5i3.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save_mark01_a5i3.gfnt.png",
+    "rel": "SaveLoad__save_mark01_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 5
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save_mark02_a5i3.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save_mark02_a5i3.gfnt.png",
+    "rel": "SaveLoad__save_mark02_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 7
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save_mark03_a5i3.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save_mark03_a5i3.gfnt.png",
+    "rel": "SaveLoad__save_mark03_a5i3.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 6
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save_nodata.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save_nodata.gfnt.png",
+    "rel": "SaveLoad__save_nodata.gfnt",
+    "width": 32,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save_title.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save_title.gfnt.png",
+    "rel": "SaveLoad__save_title.gfnt",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 65
+  },
+  {
+    "rom_path": "Data/Tex/SaveLoad/save_title_light_a5i3.gfnt",
+    "png": "assets/textures/orig\\SaveLoad__save_title_light_a5i3.gfnt.png",
+    "rel": "SaveLoad__save_title_light_a5i3.gfnt",
+    "width": 16,
+    "height": 8,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 2
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan01_a5i3.cmp",
+    "png": "assets/textures/orig\\Scan__scan01_a5i3.cmp.png",
+    "rel": "Scan__scan01_a5i3.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 6,
+    "comp": 16,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan02.cmp",
+    "png": "assets/textures/orig\\Scan__scan02.cmp.png",
+    "rel": "Scan__scan02.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan03.cmp",
+    "png": "assets/textures/orig\\Scan__scan03.cmp.png",
+    "rel": "Scan__scan03.cmp",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan06.cmp",
+    "png": "assets/textures/orig\\Scan__scan06.cmp.png",
+    "rel": "Scan__scan06.cmp",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan_thermo01.cmp",
+    "png": "assets/textures/orig\\Scan__scan_thermo01.cmp.png",
+    "rel": "Scan__scan_thermo01.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan_thermo02.cmp",
+    "png": "assets/textures/orig\\Scan__scan_thermo02.cmp.png",
+    "rel": "Scan__scan_thermo02.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan_thermo03.cmp",
+    "png": "assets/textures/orig\\Scan__scan_thermo03.cmp.png",
+    "rel": "Scan__scan_thermo03.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan_thermo04.cmp",
+    "png": "assets/textures/orig\\Scan__scan_thermo04.cmp.png",
+    "rel": "Scan__scan_thermo04.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 16,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Scan/scan_thermo05.cmp",
+    "png": "assets/textures/orig\\Scan__scan_thermo05.cmp.png",
+    "rel": "Scan__scan_thermo05.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 16,
+    "pal_len": 64
+  },
+  {
+    "rom_path": "Data/Tex/Scan/unlock01.cmp",
+    "png": "assets/textures/orig\\Scan__unlock01.cmp.png",
+    "rel": "Scan__unlock01.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/unlock02.cmp",
+    "png": "assets/textures/orig\\Scan__unlock02.cmp.png",
+    "rel": "Scan__unlock02.cmp",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Scan/unlock03.cmp",
+    "png": "assets/textures/orig\\Scan__unlock03.cmp.png",
+    "rel": "Scan__unlock03.cmp",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Visor/e_appearance01.cmp",
+    "png": "assets/textures/orig\\Visor__e_appearance01.cmp.png",
+    "rel": "Visor__e_appearance01.cmp",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 4,
+    "comp": 16,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Visor/e_appearance02_a5i3.cmp",
+    "png": "assets/textures/orig\\Visor__e_appearance02_a5i3.cmp.png",
+    "rel": "Visor__e_appearance02_a5i3.cmp",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 16,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Visor/moon01.cmp",
+    "png": "assets/textures/orig\\Visor__moon01.cmp.png",
+    "rel": "Visor__moon01.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 16,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Visor/p_panel02.gfnt",
+    "png": "assets/textures/orig\\Visor__p_panel02.gfnt.png",
+    "rel": "Visor__p_panel02.gfnt",
+    "width": 128,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/Visor/p_panel03.gfnt",
+    "png": "assets/textures/orig\\Visor__p_panel03.gfnt.png",
+    "rel": "Visor__p_panel03.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Visor/s_visor03.cmp",
+    "png": "assets/textures/orig\\Visor__s_visor03.cmp.png",
+    "rel": "Visor__s_visor03.cmp",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Visor/search01.cmp",
+    "png": "assets/textures/orig\\Visor__search01.cmp.png",
+    "rel": "Visor__search01.cmp",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Visor/search02_a5i3.cmp",
+    "png": "assets/textures/orig\\Visor__search02_a5i3.cmp.png",
+    "rel": "Visor__search02_a5i3.cmp",
+    "width": 16,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 16,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Visor/search03.cmp",
+    "png": "assets/textures/orig\\Visor__search03.cmp.png",
+    "rel": "Visor__search03.cmp",
+    "width": 64,
+    "height": 64,
+    "tex_fmt": 3,
+    "comp": 16,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/Visor/search04_a5i3.cmp",
+    "png": "assets/textures/orig\\Visor__search04_a5i3.cmp.png",
+    "rel": "Visor__search04_a5i3.cmp",
+    "width": 64,
+    "height": 32,
+    "tex_fmt": 6,
+    "comp": 16,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Visor/search05_a5i3.cmp",
+    "png": "assets/textures/orig\\Visor__search05_a5i3.cmp.png",
+    "rel": "Visor__search05_a5i3.cmp",
+    "width": 8,
+    "height": 16,
+    "tex_fmt": 6,
+    "comp": 16,
+    "pal_len": 1
+  },
+  {
+    "rom_path": "Data/Tex/Window.gfnt",
+    "png": "assets/textures/orig\\Window.gfnt.png",
+    "rel": "Window.gfnt",
+    "width": 32,
+    "height": 32,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 5
+  },
+  {
+    "rom_path": "Data/Tex/atlus_logo.gfnt",
+    "png": "assets/textures/orig\\atlus_logo.gfnt.png",
+    "rel": "atlus_logo.gfnt",
+    "width": 256,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 61
+  },
+  {
+    "rom_path": "Data/Tex/criware_logo.gfnt",
+    "png": "assets/textures/orig\\criware_logo.gfnt.png",
+    "rel": "criware_logo.gfnt",
+    "width": 256,
+    "height": 256,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/op_fiction01.gfnt",
+    "png": "assets/textures/orig\\op_fiction01.gfnt.png",
+    "rel": "op_fiction01.gfnt",
+    "width": 256,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/op_fiction02.gfnt",
+    "png": "assets/textures/orig\\op_fiction02.gfnt.png",
+    "rel": "op_fiction02.gfnt",
+    "width": 256,
+    "height": 64,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/op_fiction03.gfnt",
+    "png": "assets/textures/orig\\op_fiction03.gfnt.png",
+    "rel": "op_fiction03.gfnt",
+    "width": 256,
+    "height": 128,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/title_button.gfnt",
+    "png": "assets/textures/orig\\title_button.gfnt.png",
+    "rel": "title_button.gfnt",
+    "width": 128,
+    "height": 128,
+    "tex_fmt": 3,
+    "comp": 48,
+    "pal_len": 16
+  },
+  {
+    "rom_path": "Data/Tex/title_logo.gfnt",
+    "png": "assets/textures/orig\\title_logo.gfnt.png",
+    "rel": "title_logo.gfnt",
+    "width": 256,
+    "height": 128,
+    "tex_fmt": 4,
+    "comp": 48,
+    "pal_len": 256
+  },
+  {
+    "rom_path": "Data/Tex/title_logo1_a5i3.gfnt",
+    "png": "assets/textures/orig\\title_logo1_a5i3.gfnt.png",
+    "rel": "title_logo1_a5i3.gfnt",
+    "width": 256,
+    "height": 64,
+    "tex_fmt": 6,
+    "comp": 48,
+    "pal_len": 8
+  }
+]

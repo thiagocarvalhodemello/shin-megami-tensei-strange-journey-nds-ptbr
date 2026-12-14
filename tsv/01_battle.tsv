@@ -1,0 +1,107 @@
+file	fbin_idx	mtbl_idx	msg_idx	max_px_orig	original	translation
+Data/Battle/BattleMess.mbb	-1	0	0	57	No message	Sem mensagem
+Data/Battle/BattleMess.mbb	-1	0	1	82	You struck first!	Você atacou primeiro!
+Data/Battle/BattleMess.mbb	-1	0	2	80	Surprise attack!	Ataque surpresa!
+Data/Battle/BattleMess.mbb	-1	0	3	128	But you were forewarned!	Mas você foi alertado!
+Data/Battle/BattleMess.mbb	-1	0	4	96	{W:8065}{W:0003}               {SEP} ran away!	{W:8065}{W:0003}               {SEP} fugiu!
+Data/Battle/BattleMess.mbb	-1	0	5	114	You failed to run away!	Você não conseguiu fugir!
+Data/Battle/BattleMess.mbb	-1	0	6	131	Can't run from this battle!	Impossível fugir desta batalha!
+Data/Battle/BattleMess.mbb	-1	0	7	77	{W:8065}{W:0003}               {SEP} fell...	{W:8065}{W:0003}               {SEP} caiu...
+Data/Battle/BattleMess.mbb	-1	0	8	45	Ran away	Fugiu
+Data/Battle/BattleMess.mbb	-1	0	9	53	It's sealed!	Está selado!
+Data/Battle/BattleMess.mbb	-1	0	10	75	Not enough MP!	MP insuficiente!
+Data/Battle/BattleMess.mbb	-1	0	11	144	{W:806D}{W:0001}                      {SEP} was summoned!	{W:806D}{W:0001}                      {SEP} foi invocado!
+Data/Battle/BattleMess.mbb	-1	0	12	130	{W:806D}{W:0001}                      {SEP} was revived!	{W:806D}{W:0001}                      {SEP} foi revivido!
+Data/Battle/BattleMess.mbb	-1	0	13	137	{W:806D}{W:0001}                      {SEP} was put away!	{W:806D}{W:0001}                      {SEP} foi recolhido!
+Data/Battle/BattleMess.mbb	-1	0	14	120	Demon Co-Op activated!	Co-Op Demoníaco ativado!
+Data/Battle/BattleMess.mbb	-1	0	15	120	Demon Co-Op activated!	Co-Op Demoníaco ativado!
+Data/Battle/BattleMess.mbb	-1	0	16	120	Demon Co-Op activated!	Co-Op Demoníaco ativado!
+Data/Battle/BattleMess.mbb	-1	0	17	94	But no one came...	Mas ninguém veio...
+Data/Battle/BattleMess.mbb	-1	0	18	163	{W:806D}{W:0001}                      {SEP} is already present!	{W:806D}{W:0001}                      {SEP} já está presente!
+Data/Battle/BattleMess.mbb	-1	0	19	88	Summoning failed!	A invocação falhou!
+Data/Battle/BattleMess.mbb	-1	0	20	107	There was no target! 	Não havia alvo! 
+Data/Battle/BattleMess.mbb	-1	1	0	34	Dummy	Dummy
+Data/Battle/BattleMess.mbb	-1	1	1	65	ENEMY STATUS	Status Inimigo
+Data/Battle/BattleMess.mbb	-1	1	2	67	PARTY STATUS	Status do Grupo
+Data/Battle/BattleMess.mbb	-1	1	3	85	OUT OF COMMISSION	Fora de Combate
+Data/Battle/BattleMess.mbb	-1	1	4	46	SUMMONED	Invocado
+Data/Battle/BattleMess.mbb	-1	1	5	6	-	-
+Data/Battle/BattleMess.mbb	-1	1	6	12	Nu	An
+Data/Battle/BattleMess.mbb	-1	1	7	11	Wk	Fr
+Data/Battle/BattleMess.mbb	-1	1	8	11	Rf	Rf
+Data/Battle/BattleMess.mbb	-1	1	9	11	Dr	Dr
+Data/Battle/BattleMess.mbb	-1	1	10	10	St	Ft
+Data/Battle/BattleMess.mbb	-1	2	0	104	{COLOR:0002}Gained {COLOR:0003}{W:806C}{W:0001}      {COLOR:0002} {COLOR:0003}Strength{COLOR:0002}!	{COLOR:0002}Ganhou {COLOR:0003}{W:806C}{W:0001}      {COLOR:0002} de {COLOR:0003}Força{COLOR:0002}!
+Data/Battle/BattleMess.mbb	-1	2	1	86	{COLOR:0002}Gained {COLOR:0003}{W:806C}{W:0002}      {COLOR:0002} {COLOR:0003}Magic{COLOR:0002}!	{COLOR:0002}Ganhou {COLOR:0003}{W:806C}{W:0002}      {COLOR:0002} de {COLOR:0003}Magia{COLOR:0002}!
+Data/Battle/BattleMess.mbb	-1	2	2	90	{COLOR:0002}Gained {COLOR:0003}{W:806C}{W:0003}      {COLOR:0002} {COLOR:0003}Agility{COLOR:0002}!	{COLOR:0002}Ganhou {COLOR:0003}{W:806C}{W:0003}      {COLOR:0002} de {COLOR:0003}Agilidade{COLOR:0002}!
+Data/Battle/BattleMess.mbb	-1	2	3	95	{COLOR:0002}Gained {COLOR:0003}{W:806C}{W:0004}      {COLOR:0002} {COLOR:0003}Vitality{COLOR:0002}!	{COLOR:0002}Ganhou {COLOR:0003}{W:806C}{W:0004}      {COLOR:0002} de {COLOR:0003}Vitalidade{COLOR:0002}!
+Data/Battle/BattleMess.mbb	-1	2	4	82	{COLOR:0002}Gained {COLOR:0003}{W:806C}{W:0005}      {COLOR:0002} {COLOR:0003}Luck{COLOR:0002}!	{COLOR:0002}Ganhou {COLOR:0003}{W:806C}{W:0005}      {COLOR:0002} de {COLOR:0003}Sorte{COLOR:0002}!
+Data/Battle/BattleMess.mbb	-1	2	5	153	{COLOR:0002}{W:8098} Allow {W:8068}{W:8006}              {SEP} to change{NL}a skill? (Check skill descriptions{NL}with the {COLOR:0003}Y Button{COLOR:0002}.){NL}	{COLOR:0002}{W:8098} Permitir que {W:8068}{W:8006}              {SEP} mude{NL}uma habilidade? (Veja as descrições{NL}com o {COLOR:0003}Botão Y{COLOR:0002}.){NL}
+Data/Battle/BattleMess.mbb	-1	2	6	157	{COLOR:0002}{W:8098} {W:806A}{W:8006}              {SEP} changed into{NL}{COLOR:0003}{W:806D}{W:0001}                      {COLOR:0002}! (Check skill{NL}descriptions with the {COLOR:0003}Y Button{COLOR:0002}.){NL}	{COLOR:0002}{W:8098} {W:806A}{W:8006}              {SEP} mudou para{NL}{COLOR:0003}{W:806D}{W:0001}                      {COLOR:0002}! (Veja as descrições{NL}de habilidades com o {COLOR:0003}Botão Y{COLOR:0002}.){NL}
+Data/Battle/BattleMess.mbb	-1	2	7	92	{COLOR:0002}{W:8098} Received {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}{NL}from {W:8068}{W:8006}              {SEP}.{NL}	{COLOR:0002}{W:8098} Recebeu {COLOR:0003}{W:8067}{W:8006}              {COLOR:0002}{NL}de {W:8068}{W:8006}              {SEP}.{NL}
+Data/Battle/BattleMess.mbb	-1	2	8	125	{COLOR:0002}{W:8098} {COLOR:0003}{W:8069}{W:8006}          {SEP} {W:8068}{W:8006}              {COLOR:0002} has been{NL}fully analyzed!{W:8004}{W:005A}{NL}	{COLOR:0002}{W:8098} {COLOR:0003}{W:8069}{W:8006}          {SEP} {W:8068}{W:8006}              {COLOR:0002} foi{NL}totalmente analisado!{W:8004}{W:005A}{NL}
+Data/Battle/BattleMess.mbb	-1	2	9	60	{COLOR:0002}Levelled up!	{COLOR:0002}Subiu de nível!
+Data/Battle/BattleMess.mbb	-1	2	10	150	{COLOR:0002}{W:8098} {W:8068}{W:8006}              {SEP} looks disappointed...	{COLOR:0002}{W:8098} {W:8068}{W:8006}              {SEP} parece desapontado...
+Data/Battle/BattleMess.mbb	-1	2	11	127	{COLOR:0002}{W:8098} {COLOR:0003}Unknown forma{COLOR:0002} obtained!	{COLOR:0002}{W:8098} {COLOR:0003}Forma desconhecida{COLOR:0002} obtida!
+Data/Battle/BattleMess.mbb	-1	2	12	130	{COLOR:0002}Your {COLOR:0003}Demonica{COLOR:0002} leveled up!	{COLOR:0002}Seu {COLOR:0003}Demonica{COLOR:0002} subiu de nível!
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	0	34	dummy	dummy
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	1	24	Fight	Lutar
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	2	20	Talk	Falar
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	3	39	Retreat	Recuar
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	4	28	Sword	Espada
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	5	18	Gun	Arma
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	6	21	Item	Item
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	7	39	Summon	Invocar
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	8	35	Defend	Defender
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	9	33	Attack	Atacar
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	10	18	Skill	Habil.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	11	34	Return	Recolher
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	12	35	Defend	Defender
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	0	13	15	???	???
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	0	34	dummy	dummy
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	1	84	Select an action.	Selecione uma ação.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	2	116	Converse with a demon.	Conversar com um demônio.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	3	104	Retreat from battle.	Recuar da batalha.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	4	157	Attack with the equipped sword.	Atacar com a espada equipada.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	5	147	Attack with the equipped gun.	Atacar com a arma equipada.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	6	60	Use an item.	Usar um item.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	7	154	Summon a demon or return one{NL}to the Demonica.	Invocar um demônio ou recolher um{NL}ao Demonica.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	8	183	Defend from enemy attacks (ailment{NL}resistance up, weaknesses negated).	Defender de ataques inimigos (aumenta{NL}resistência a status, anula fraquezas).
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	9	130	Perform a regular attack.	Realizar um ataque comum.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	10	51	Use a skill.	Usar uma habilidade.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	11	121	Return to the Demonica.	Recolher ao Demonica.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	12	183	Defend from enemy attacks (ailment{NL}resistance up, weaknesses negated).	Defender de ataques inimigos (aumenta{NL}resistência a status, anula fraquezas).
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	1	13	15	???	???
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	2	0	34	dummy	dummy
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	2	1	22	Atk{NL}Def{NL}Ag{NL}Prot	Atq{NL}Def{NL}Ag{NL}Prot
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	2	2	92	Current Conditions	Condições Atuais
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	3	0	34	dummy	dummy
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	3	1	18	Gun	Arma
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	3	2	147	Attack with the equipped gun.	Atacar com a arma equipada.
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	4	0	34	dummy	dummy
+Data/Battle/CommandMenu/BattleMessMenu.mbb	-1	4	1	130	Lost control of the party!	Perdeu o controle do grupo!
+Data/Battle/Event/BtlEvent00.mbb	-1	0	0	78	Test Battle{NL}Gore vs Wendigo{NL}{WAIT}	Batalha de Teste{NL}Gore vs Wendigo{NL}{WAIT}
+Data/Battle/Event/BtlEvent00.mbb	-1	0	1	76	Grenade throw!{NL}{WAIT}	Arremesso de granada!{NL}{WAIT}
+Data/Battle/Event/BtlEvent00.mbb	-1	0	2	135	Death event test{NL}{WAIT}Will occur when you die, but{NL}battle will end then.{NL}{WAIT}	Teste de evento de morte{NL}{WAIT}Ocorrerá quando você morrer,{NL}mas a batalha terminará então.{NL}{WAIT}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	0	149	{SPK:0259}Let's have it, demons! See how{NL}you do against ME!{NL}	{SPK:0259}Venham, demônios! Vamos ver{NL}como se saem contra MIM!{NL}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	1	159	{SPK:0259}How dare you do this to my men!{NL}You won't live to regret it!{NL}	{SPK:0259}Como ousam fazer isso aos meus{NL}homens! Não viverão para se{NL}arrepender!{NL}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	2	162	{SPK:0259}See what a human can do to you!{NL}	{SPK:0259}Vejam do que um humano é capaz!{NL}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	3	146	{SPK:02C9}Fwoohhhhhhhhh! Die, humans!{NL}	{SPK:02C9}Fwoohhhhhhhhh! Morram, humanos!{NL}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	4	121	{SPK:02C9}Grrr... gaaahhhh! You...{NL}	{SPK:02C9}Grrr... gaaahhhh! Seus...{NL}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	5	137	{SPK:02C9}Gah... grrrr...! Why, you...!{NL}I'll leave here... for now...{NL}	{SPK:02C9}Gah... grrrr...! Ora, seus...!{NL}Eu vou recuar... por enquanto...{NL}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	6	107	{COLOR:0002}{W:8098} The demon ran away.{NL}	{COLOR:0002}{W:8098} O demônio fugiu.{NL}
+Data/Battle/Event/BtlEvent01.mbb	-1	0	7	22	Test{NL}	Teste{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	0	162	{SPK:02C9}I won't let anyone get in the way!{NL}	{SPK:02C9}Não vou deixar ninguém atrapalhar!{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	1	156	{SPK:02C9}Ghh... you're pretty good, heh!{NL}	{SPK:02C9}Ghh... vocês são bons mesmo, heh!{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	2	132	{SPK:02C9}...This isn't fair! There's so{NL}many of you!{NL}	{SPK:02C9}...Isso não é justo! Vocês são{NL}muitos!{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	3	100	{SPK:025A}Bring it on, bastard!{NL}	{SPK:025A}Pode vir, desgraçado!{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	4	120	{SPK:025A}You think you can kill me{NL}with that!?{NL}	{SPK:025A}Acha que pode me matar{NL}com isso!?{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	5	170	{SPK:025A}Quit babbling! You gotta be better{NL}at fighting than that! Get real!{NL}	{SPK:025A}Para de tagarelar! Tem que lutar{NL}melhor que isso! Se enxerga!{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	6	126	{SPK:025A}Hah! Say goodnight, ugly!{NL}	{SPK:025A}Hah! Boa noite, feioso!{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	7	129	{W:8098} You defeated the demon.{NL}	{W:8098} Você derrotou o demônio.{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	8	22	Test{NL}	Teste{NL}
+Data/Battle/Event/BtlEvent02.mbb	-1	0	9	126	If this appears, it's a bug.{NL}	Se isto aparecer, é um bug.{NL}
+Data/Battle/Event/BtlEvent03.mbb	-1	0	0	175	{SPK:025A}Everyone... everyone's against me!{NL}All of you... you're all trying{NL}to kill me!{NL}{WAIT}{SPK:025A}I won't let you! I'll kill you first!{NL}{WAIT}{SPK:025A}Gahh...!? Waaahhhhhh...!{NL}{WAIT}{SPK:025A}Agghh... ugh...{NL}{WAIT}{SPK:025A}No... I'm... What's happening{NL}to me...!?{NL}{WAIT}	{SPK:025A}Todo mundo... todos contra mim!{NL}Todos vocês... estão tentando{NL}me matar!{NL}{WAIT}{SPK:025A}Não vou deixar! Mato vocês antes!{NL}{WAIT}{SPK:025A}Gahh...!? Waaahhhhhh...!{NL}{WAIT}{SPK:025A}Agghh... ugh...{NL}{WAIT}{SPK:025A}Não... Eu... O que está acontecendo{NL}comigo...!?{NL}{WAIT}
+Data/Battle/Event/BtlEvent04.mbb	-1	0	0	143	{SPK:0263}The Mother says to kill you...{NL}{WAIT}But...{NL}{WAIT}I don't feel that you're that{NL}bad...{NL}{WAIT}Not yet, at least...{NL}{WAIT}	{SPK:0263}A Mãe diz para matar vocês...{NL}{WAIT}Mas...{NL}{WAIT}Não sinto que sejam tão{NL}maus assim...{NL}{WAIT}Ainda não, pelo menos...{NL}{WAIT}
+Data/Battle/Event/BtlEvent05.mbb	-1	0	0	158	{SPK:0000}{COLOR:0002}{W:8098} Something nearly imperceptible{NL}happened to {W:8065}{W:0003}               {SEP}!{COLOR:0001}{NL}{WAIT}	{SPK:0000}{COLOR:0002}{W:8098} Algo quase imperceptível{NL}aconteceu com {W:8065}{W:0003}               {SEP}!{COLOR:0001}{NL}{WAIT}
+Data/Battle/Event/BtlEvent06.mbb	-1	0	0	172	{COLOR:0003}[Demon Co-Op Explanation]{NL}{WAIT}{COLOR:0003}Whenever a party member strikes{NL}an enemy's weakness...{NL}{WAIT}{COLOR:0003}That member and others of the{NL}same alignment will automatically{NL}perform follow-up attacks.{NL}{WAIT}{COLOR:0003}This system is called Demon Co-Op.{NL}{WAIT}{COLOR:0003}The more allies of the same{NL}alignment you have, the more{NL}powerful this attack will be.{NL}{WAIT}{COLOR:0003}Demon Co-Op is an efficient way{NL}to deal damage, so it's best to{NL}actively pursue it.{NL}{WAIT}{COLOR:0003}In this battle, if you use{NL}{W:8065}{W:0003}               {SEP}'s fire attack from{NL}his Gun menu...{NL}{WAIT}{COLOR:0003}Or if you use a summoned Pixie's{NL}Agi spell, you can strike the{NL}enemy's weakness.{NL}{WAIT}	{COLOR:0003}[Explicação do Co-Op Demoníaco]{NL}{WAIT}{COLOR:0003}Sempre que um membro do grupo{NL}atingir a fraqueza de um inimigo...{NL}{WAIT}{COLOR:0003}Esse membro e outros do mesmo{NL}alinhamento farão ataques seguidos{NL}automaticamente.{NL}{WAIT}{COLOR:0003}Esse sistema se chama{NL}Co-Op Demoníaco.{NL}{WAIT}{COLOR:0003}Quanto mais aliados do mesmo{NL}alinhamento você tiver, mais{NL}poderoso será esse ataque.{NL}{WAIT}{COLOR:0003}O Co-Op Demoníaco é um jeito eficaz{NL}de causar dano, então vale a pena{NL}buscá-lo ativamente.{NL}{WAIT}{COLOR:0003}Nesta batalha, se você usar{NL}o ataque de fogo de {W:8065}{W:0003}               {SEP}{NL}no menu Arma dele...{NL}{WAIT}{COLOR:0003}Ou se usar a magia Agi de uma{NL}Pixie invocada, você poderá atingir{NL}a fraqueza do inimigo.{NL}{WAIT}

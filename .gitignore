@@ -1,0 +1,21 @@
+# ROMs e binários gerados (não versionar ROMs comerciais)
+*.nds
+*.zip
+*.zip.*
+*.xdelta
+build/
+dist/*.xdelta
+dist/*.zip
+dist/*.zip.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Temporários / OS
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store

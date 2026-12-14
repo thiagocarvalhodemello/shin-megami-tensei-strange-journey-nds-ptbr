@@ -1,0 +1,330 @@
+file	fbin_idx	mtbl_idx	msg_idx	max_px_orig	original	translation
+Data/Camp/CampHelpStr.mbb	-1	0	0	255	Swd:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      	Esp:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      
+Data/Camp/CampHelpStr.mbb	-1	0	1	279	Swd:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}-{W:806C}{W:0002}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      	Esp:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}-{W:806C}{W:0002}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      
+Data/Camp/CampHelpStr.mbb	-1	0	2	256	Gun:{W:806D}{W:0004}                      {SEP}/{W:806C}{W:0003}      {SEP}/{W:806D}{W:0005}                      {SEP}/{W:806D}{W:0006}                      	Arma:{W:806D}{W:0004}                      {SEP}/{W:806C}{W:0003}      {SEP}/{W:806D}{W:0005}                      {SEP}/{W:806D}{W:0006}                      
+Data/Camp/CampHelpStr.mbb	-1	0	3	280	Gun:{W:806D}{W:0004}                      {SEP}/{W:806C}{W:0003}      {SEP}-{W:806C}{W:0004}      {SEP}/{W:806D}{W:0005}                      {SEP}/{W:806D}{W:0006}                      	Arma:{W:806D}{W:0004}                      {SEP}/{W:806C}{W:0003}      {SEP}-{W:806C}{W:0004}      {SEP}/{W:806D}{W:0005}                      {SEP}/{W:806D}{W:0006}                      
+Data/Camp/CampHelpStr.mbb	-1	0	4	254	{W:806D}{W:0004}                      {SEP}-{W:806D}{W:0005}                      {NL}Atk:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      	{W:806D}{W:0004}                      {SEP}-{W:806D}{W:0005}                      {NL}Atq:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      
+Data/Camp/CampHelpStr.mbb	-1	0	5	278	{W:806D}{W:0004}                      {SEP}-{W:806D}{W:0005}                      {NL}Atk:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}-{W:806C}{W:0002}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      	{W:806D}{W:0004}                      {SEP}-{W:806D}{W:0005}                      {NL}Atq:{W:806D}{W:0001}                      {SEP}/{W:806C}{W:0001}      {SEP}-{W:806C}{W:0002}      {SEP}/{W:806D}{W:0002}                      {SEP}/{W:806D}{W:0003}                      
+Data/Camp/CampHelpStr.mbb	-1	0	6	81	Bonus Skill: none	Hab. bônus: nenhuma
+Data/Camp/CampHelpStr.mbb	-1	0	7	99	Bonus Skill: {W:806A}{W:8006}              	Hab. bônus: {W:806A}{W:8006}              
+Data/Camp/CampHelpStr.mbb	-1	0	8	158	Fusion combination not possible.	Combinação de fusão impossível.
+Data/Camp/CampHelpStr.mbb	-1	0	9	82	Unoccupied slot.	Espaço vazio.
+Data/Camp/CampHelpStr.mbb	-1	0	10	97	No data registered.	Nenhum dado registrado.
+Data/Camp/CampHelpStr.mbb	-1	0	11	165	Bonus Skill: none{NL}(Demon Source not in possession)	Hab. bônus: nenhuma{NL}(Fonte Demoníaca não obtida)
+Data/Camp/CampHelpStr.mbb	-1	1	0	48	single foe	1 inimigo
+Data/Camp/CampHelpStr.mbb	-1	1	1	37	all foes	todos os inimigos
+Data/Camp/CampHelpStr.mbb	-1	1	2	49	single ally	1 aliado
+Data/Camp/CampHelpStr.mbb	-1	1	3	40	all allies	todos os aliados
+Data/Camp/CampHelpStr.mbb	-1	1	4	19	self	si mesmo
+Data/Camp/CampHelpStr.mbb	-1	1	5	12	all	todos
+Data/Camp/CampHelpStr.mbb	-1	1	6	62	random foes	inimigos aleatórios
+Data/Camp/CampHelpStr.mbb	-1	1	7	77	single Demonica	1 Demonica
+Data/Camp/CampHelpStr.mbb	-1	1	8	66	all Demonicas	todos os Demonicas
+Data/Camp/CampHelpStr.mbb	-1	2	0	40	Physical	Físico
+Data/Camp/CampHelpStr.mbb	-1	2	1	18	Gun	Arma
+Data/Camp/CampHelpStr.mbb	-1	2	2	18	Fire	Fogo
+Data/Camp/CampHelpStr.mbb	-1	2	3	14	Ice	Gelo
+Data/Camp/CampHelpStr.mbb	-1	2	4	38	Electric	Elétrico
+Data/Camp/CampHelpStr.mbb	-1	2	5	20	Wind	Vento
+Data/Camp/CampHelpStr.mbb	-1	2	6	26	Expel	Expulsão
+Data/Camp/CampHelpStr.mbb	-1	2	7	28	Curse	Maldição
+Data/Camp/CampHelpStr.mbb	-1	2	8	26	Sleep	Sono
+Data/Camp/CampHelpStr.mbb	-1	2	9	31	Poison	Veneno
+Data/Camp/CampHelpStr.mbb	-1	2	10	44	Paralyze	Paralisia
+Data/Camp/CampHelpStr.mbb	-1	2	11	31	Charm	Charme
+Data/Camp/CampHelpStr.mbb	-1	2	12	23	Mute	Mudez
+Data/Camp/CampHelpStr.mbb	-1	2	13	28	Stone	Pedra
+Data/Camp/CampHelpStr.mbb	-1	2	14	22	Fear	Medo
+Data/Camp/CampHelpStr.mbb	-1	2	15	29	Strain	Fadiga
+Data/Camp/CampHelpStr.mbb	-1	2	16	26	Bomb	Bomba
+Data/Camp/CampHelpStr.mbb	-1	2	17	14	Fly	Mosca
+Data/Camp/CampHelpStr.mbb	-1	2	18	42	Almighty	Onipotente
+Data/Camp/CampHelpStr.mbb	-1	3	0	24	none	nenhum
+Data/Camp/CampHelpStr.mbb	-1	3	1	12	KO	KO
+Data/Camp/CampHelpStr.mbb	-1	3	2	26	sleep	sono
+Data/Camp/CampHelpStr.mbb	-1	3	3	31	poison	veneno
+Data/Camp/CampHelpStr.mbb	-1	3	4	44	paralyze	paralisia
+Data/Camp/CampHelpStr.mbb	-1	3	5	31	charm	charme
+Data/Camp/CampHelpStr.mbb	-1	3	6	25	mute	mudez
+Data/Camp/CampHelpStr.mbb	-1	3	7	28	stone	pedra
+Data/Camp/CampHelpStr.mbb	-1	3	8	22	fear	medo
+Data/Camp/CampHelpStr.mbb	-1	3	9	29	strain	fadiga
+Data/Camp/CampHelpStr.mbb	-1	3	10	26	bomb	bomba
+Data/Camp/CampHelpStr.mbb	-1	3	11	14	fly	mosca
+Data/Camp/CampHelpStr.mbb	-1	3	12	47	all but KO	tudo menos KO
+Data/Camp/CampHelpStr.mbb	-1	3	13	55	sleep, fear	sono, medo
+Data/Camp/CampHelpStr.mbb	-1	3	14	12	all	todos
+Data/Camp/CampHelpStr.mbb	-1	3	15	116	all but bomb, strain, KO	tudo menos bomba, fadiga, KO
+Data/Camp/CampHelpStr.mbb	-1	4	0	34	dummy	dummy
+Data/Camp/CampHelpStr.mbb	-1	4	1	37	Neutral	Neutro
+Data/Camp/CampHelpStr.mbb	-1	4	2	24	Light	Luz
+Data/Camp/CampHelpStr.mbb	-1	4	3	22	Dark	Trevas
+Data/Camp/CampHelpStr.mbb	-1	4	4	17	Law	Ordem
+Data/Camp/CampHelpStr.mbb	-1	4	5	29	Chaos	Caos
+Data/Camp/CampStrData.mbb	-1	0	0	34	STATUS	Status
+Data/Camp/CampStrData.mbb	-1	0	1	41	LEVEL UP	Novo nível
+Data/Camp/CampStrData.mbb	-1	0	2	47	1ST DEMON	1º Demônio
+Data/Camp/CampStrData.mbb	-1	0	3	50	2ND DEMON	2º Demônio
+Data/Camp/CampStrData.mbb	-1	0	4	50	3RD DEMON	3º Demônio
+Data/Camp/CampStrData.mbb	-1	0	5	51	4TH DEMON	4º Demônio
+Data/Camp/CampStrData.mbb	-1	0	6	50	5TH DEMON	5º Demônio
+Data/Camp/CampStrData.mbb	-1	0	7	50	6TH DEMON	6º Demônio
+Data/Camp/CampStrData.mbb	-1	0	8	50	7TH DEMON	7º Demônio
+Data/Camp/CampStrData.mbb	-1	0	9	50	8TH DEMON	8º Demônio
+Data/Camp/CampStrData.mbb	-1	0	10	50	9TH DEMON	9º Demônio
+Data/Camp/CampStrData.mbb	-1	0	11	54	10TH DEMON	10º Demônio
+Data/Camp/CampStrData.mbb	-1	0	12	52	11TH DEMON	11º Demônio
+Data/Camp/CampStrData.mbb	-1	0	13	54	12TH DEMON	12º Demônio
+Data/Camp/CampStrData.mbb	-1	0	14	33	RESULT	Resultado
+Data/Camp/CampStrData.mbb	-1	0	15	66	DEMON SOURCE	Fonte Demoníaca
+Data/Camp/CampStrData.mbb	-1	0	16	75	BATTLE RESULTS	Resultados da batalha
+Data/Camp/CampStrData.mbb	-1	0	17	62	CUSTOM DATA	Dados personalizados
+Data/Camp/CampStrData.mbb	-1	0	18	66	ORIGINAL DATA	Dados originais
+Data/Camp/CampStrData.mbb	-1	0	19	35	PROFILE	Perfil
+Data/Camp/CampStrData.mbb	-1	0	100	11	ST	FO
+Data/Camp/CampStrData.mbb	-1	0	101	12	MA	MA
+Data/Camp/CampStrData.mbb	-1	0	102	8	VI	VI
+Data/Camp/CampStrData.mbb	-1	0	103	12	AG	AG
+Data/Camp/CampStrData.mbb	-1	0	104	11	LU	SO
+Data/Camp/CampStrData.mbb	-1	0	105	6	-	-
+Data/Camp/CampStrData.mbb	-1	0	106	12	Nu	An
+Data/Camp/CampStrData.mbb	-1	0	107	11	Wk	Fr
+Data/Camp/CampStrData.mbb	-1	0	108	11	Rf	Rf
+Data/Camp/CampStrData.mbb	-1	0	109	11	Dr	Dr
+Data/Camp/CampStrData.mbb	-1	0	110	10	St	Ft
+Data/Camp/CampStrData.mbb	-1	0	111	5	?	?
+Data/Camp/CampStrData.mbb	-1	0	200	51	Summoned	Invocado
+Data/Camp/CampStrData.mbb	-1	0	201	24	ITEMS	Itens
+Data/Camp/CampStrData.mbb	-1	1	0	43	DEMONICA	Demonica
+Data/Camp/CampStrData.mbb	-1	1	1	26	Items	Itens
+Data/Camp/CampStrData.mbb	-1	1	2	23	Skills	Habilidades
+Data/Camp/CampStrData.mbb	-1	1	3	32	Status	Status
+Data/Camp/CampStrData.mbb	-1	1	4	28	Party	Grupo
+Data/Camp/CampStrData.mbb	-1	1	5	50	Equipment	Equipamento
+Data/Camp/CampStrData.mbb	-1	1	6	65	Demon Fusion	Fusão de demônios
+Data/Camp/CampStrData.mbb	-1	1	7	58	Demon Data	Dados de demônios
+Data/Camp/CampStrData.mbb	-1	1	8	17	Log	Registro
+Data/Camp/CampStrData.mbb	-1	1	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	1	100	85	Check/use items.	Veja/use itens.
+Data/Camp/CampStrData.mbb	-1	1	101	82	Check/use skills.	Veja/use habilidades.
+Data/Camp/CampStrData.mbb	-1	1	102	206	Check the status of your party members.	Veja o status dos membros do seu grupo.
+Data/Camp/CampStrData.mbb	-1	1	103	104	Organize your party.	Organize o seu grupo.
+Data/Camp/CampStrData.mbb	-1	1	104	178	Check/change Demonica equipment.	Veja/troque o equipamento do Demonica.
+Data/Camp/CampStrData.mbb	-1	1	105	161	Fuse demons together to create{NL}a new demon.	Funda demônios para criar{NL}um novo demônio.
+Data/Camp/CampStrData.mbb	-1	1	106	204	Check various information about demons.	Veja várias informações sobre demônios.
+Data/Camp/CampStrData.mbb	-1	1	107	169	Check the mission log, documents,{NL}and records.	Veja o registro da missão, documentos{NL}e arquivos.
+Data/Camp/CampStrData.mbb	-1	2	0	24	ITEMS	Itens
+Data/Camp/CampStrData.mbb	-1	2	1	61	Expendables	Consumíveis
+Data/Camp/CampStrData.mbb	-1	2	2	30	Forma	Forma
+Data/Camp/CampStrData.mbb	-1	2	3	47	Key Items	Itens-chave
+Data/Camp/CampStrData.mbb	-1	2	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	2	100	145	Check/use expendable items.	Veja/use itens consumíveis.
+Data/Camp/CampStrData.mbb	-1	2	101	158	Check Forma in your possession.	Veja as Formas em sua posse.
+Data/Camp/CampStrData.mbb	-1	2	102	175	Check valuables in your possession.	Veja os itens valiosos em sua posse.
+Data/Camp/CampStrData.mbb	-1	3	0	61	EXPENDABLES	Consumíveis
+Data/Camp/CampStrData.mbb	-1	4	0	29	FORMA	Forma
+Data/Camp/CampStrData.mbb	-1	4	1	56	Base Forma	Forma Base
+Data/Camp/CampStrData.mbb	-1	4	2	61	Assist Forma	Forma Auxiliar
+Data/Camp/CampStrData.mbb	-1	4	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	4	100	184	Check Base Forma in your possession.	Veja as Formas Base em sua posse.
+Data/Camp/CampStrData.mbb	-1	4	101	189	Check Assist Forma in your possession.	Veja as Formas Auxiliares em sua posse.
+Data/Camp/CampStrData.mbb	-1	5	0	54	BASE FORMA	Forma Base
+Data/Camp/CampStrData.mbb	-1	6	0	61	ASSIST FORMA	Forma Auxiliar
+Data/Camp/CampStrData.mbb	-1	7	0	66	DEMON SOURCE	Fonte Demoníaca
+Data/Camp/CampStrData.mbb	-1	8	0	44	KEY ITEMS	Itens-Chave
+Data/Camp/CampStrData.mbb	-1	9	0	28	SKILLS	Habilidades
+Data/Camp/CampStrData.mbb	-1	9	100	184	Select the character whose skills you{NL}would like to see.	Selecione o personagem cujas{NL}habilidades deseja ver.
+Data/Camp/CampStrData.mbb	-1	10	0	30	PARTY	Grupo
+Data/Camp/CampStrData.mbb	-1	10	1	39	Summon	Invocar
+Data/Camp/CampStrData.mbb	-1	10	2	34	Return	Recolher
+Data/Camp/CampStrData.mbb	-1	10	3	32	Delete	Excluir
+Data/Camp/CampStrData.mbb	-1	10	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	10	100	201	Summon a demon from your stock. It can{NL}replace an already summoned demon.	Invoca um demônio do seu estoque. Ele{NL}pode substituir um demônio já invocado.
+Data/Camp/CampStrData.mbb	-1	10	101	206	Return a summoned demon to your stock.	Recolhe um demônio invocado ao seu estoque.
+Data/Camp/CampStrData.mbb	-1	10	102	80	Delete a demon.	Exclui um demônio.
+Data/Camp/CampStrData.mbb	-1	11	0	35	SUMMON	Invocar
+Data/Camp/CampStrData.mbb	-1	11	100	135	Select a demon to summon.	Selecione um demônio para invocar.
+Data/Camp/CampStrData.mbb	-1	11	101	154	Select a slot to summon it into.	Selecione um espaço para invocá-lo.
+Data/Camp/CampStrData.mbb	-1	12	0	35	RETURN	Recolher
+Data/Camp/CampStrData.mbb	-1	12	100	199	Select a demon to return to your stock.	Selecione um demônio para recolher ao estoque.
+Data/Camp/CampStrData.mbb	-1	13	0	32	DELETE	Excluir
+Data/Camp/CampStrData.mbb	-1	13	100	128	Select a demon to delete.	Selecione um demônio para excluir.
+Data/Camp/CampStrData.mbb	-1	14	0	56	DEMON DATA	Dados Demoníacos
+Data/Camp/CampStrData.mbb	-1	14	1	95	Demon Compendium	Compêndio Demoníaco
+Data/Camp/CampStrData.mbb	-1	14	2	74	Demon Analysis	Análise Demoníaca
+Data/Camp/CampStrData.mbb	-1	14	3	74	Demon Sources	Fontes Demoníacas
+Data/Camp/CampStrData.mbb	-1	14	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	14	100	136	Access Demon Compendium.	Acessa o Compêndio Demoníaco.
+Data/Camp/CampStrData.mbb	-1	14	101	163	Check enemy demon information.	Verifica informações de demônios inimigos.
+Data/Camp/CampStrData.mbb	-1	14	102	165	Check Demon Source information.	Verifica informações das Fontes Demoníacas.
+Data/Camp/CampStrData.mbb	-1	15	0	34	STATUS	Status
+Data/Camp/CampStrData.mbb	-1	15	100	186	Select a character whose information{NL}you want to check.	Selecione o personagem cujas{NL}informações deseja verificar.
+Data/Camp/CampStrData.mbb	-1	15	200	51	Summoned	Invocado
+Data/Camp/CampStrData.mbb	-1	16	0	62	DEMON FUSION	Fusão Demoníaca
+Data/Camp/CampStrData.mbb	-1	16	1	58	Basic Fusion	Fusão Básica
+Data/Camp/CampStrData.mbb	-1	16	2	67	Special Fusion	Fusão Especial
+Data/Camp/CampStrData.mbb	-1	16	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	16	100	161	Perform a fusion of two demons.	Realiza a fusão de dois demônios.
+Data/Camp/CampStrData.mbb	-1	16	101	166	Perform a fusion involving special{NL}demon combinations.	Realiza uma fusão envolvendo{NL}combinações especiais de demônios.
+Data/Camp/CampStrData.mbb	-1	17	0	115	Select the first demon.	Selecione o primeiro demônio.
+Data/Camp/CampStrData.mbb	-1	17	1	128	Select the second demon.	Selecione o segundo demônio.
+Data/Camp/CampStrData.mbb	-1	17	2	135	Expected result computed.	Resultado esperado calculado.
+Data/Camp/CampStrData.mbb	-1	17	3	116	Select a Demon Source.	Selecione uma Fonte Demoníaca.
+Data/Camp/CampStrData.mbb	-1	17	4	11	Lv	Nv
+Data/Camp/CampStrData.mbb	-1	17	5	84	No Demon Source	Sem Fonte Demoníaca
+Data/Camp/CampStrData.mbb	-1	18	0	87	DEMON COMPENDIUM	Compêndio Demoníaco
+Data/Camp/CampStrData.mbb	-1	18	1	20	View	Ver
+Data/Camp/CampStrData.mbb	-1	18	2	41	Register	Registrar
+Data/Camp/CampStrData.mbb	-1	18	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	18	100	190	Summon/check demon ally information{NL}or output password.	Invoca/verifica informações de demônios{NL}aliados ou gera senha.
+Data/Camp/CampStrData.mbb	-1	18	101	166	Manually register demons in stock{NL}or input a password.	Registra manualmente demônios no{NL}estoque ou insere uma senha.
+Data/Camp/CampStrData.mbb	-1	19	0	19	VIEW	Ver
+Data/Camp/CampStrData.mbb	-1	19	200	39	By Race	Por Raça
+Data/Camp/CampStrData.mbb	-1	19	201	41	By Level	Por Nível
+Data/Camp/CampStrData.mbb	-1	19	202	42	By Alpha	Alfabética
+Data/Camp/CampStrData.mbb	-1	19	203	37	By Cost	Por Custo
+Data/Camp/CampStrData.mbb	-1	19	204	31	Entry:	Registro:
+Data/Camp/CampStrData.mbb	-1	19	205	18	PWD	Senha
+Data/Camp/CampStrData.mbb	-1	19	206	162	Press SELECT to view this demon's{NL}{COLOR:0003}Original Data{COLOR:0001}.	Pressione SELECT para ver os{NL}{COLOR:0003}Dados Originais{COLOR:0001} deste demônio.
+Data/Camp/CampStrData.mbb	-1	19	207	162	Press SELECT to view this demon's{NL}{COLOR:0003}Custom Data{COLOR:0001}.	Pressione SELECT para ver os{NL}{COLOR:0003}Dados Personalizados{COLOR:0001} deste demônio.
+Data/Camp/CampStrData.mbb	-1	20	0	41	REGISTER	Registrar
+Data/Camp/CampStrData.mbb	-1	20	100	174	Select a demon to register or input{NL}a password in a PWD slot.	Selecione um demônio para registrar ou{NL}insira uma senha em um espaço Senha.
+Data/Camp/CampStrData.mbb	-1	20	200	18	New	Novo
+Data/Camp/CampStrData.mbb	-1	20	201	15	Old	Antigo
+Data/Camp/CampStrData.mbb	-1	20	204	31	Entry:	Registro:
+Data/Camp/CampStrData.mbb	-1	20	205	18	PWD	Senha
+Data/Camp/CampStrData.mbb	-1	21	0	73	DEMON ANALYSIS	Análise Demoníaca
+Data/Camp/CampStrData.mbb	-1	21	100	167	Select a demon whose information{NL}you want to check.	Selecione o demônio cujas{NL}informações deseja verificar.
+Data/Camp/CampStrData.mbb	-1	21	200	39	By Race	Por Raça
+Data/Camp/CampStrData.mbb	-1	21	201	41	By Level	Por Nível
+Data/Camp/CampStrData.mbb	-1	21	202	42	By Alpha	Alfabética
+Data/Camp/CampStrData.mbb	-1	21	204	31	Entry:	Registro:
+Data/Camp/CampStrData.mbb	-1	21	205	18	PWD	Senha
+Data/Camp/CampStrData.mbb	-1	22	0	41	MAIN APP	App Principal
+Data/Camp/CampStrData.mbb	-1	22	200	68	Enemy Search	Busca de Inimigos
+Data/Camp/CampStrData.mbb	-1	22	201	67	Forma Search	Busca de Forma
+Data/Camp/CampStrData.mbb	-1	22	202	60	Gate Search	Busca de Portais
+Data/Camp/CampStrData.mbb	-1	22	203	47	Visualizer	Visualizador
+Data/Camp/CampStrData.mbb	-1	22	204	66	Phase Shifter	Deslocador de Fase
+Data/Camp/CampStrData.mbb	-1	22	205	32	Unlock	Desbloqueio
+Data/Camp/CampStrData.mbb	-1	22	206	59	DP Indicator	Indicador de DP
+Data/Camp/CampStrData.mbb	-1	23	0	43	SUB APPS	Sub-Apps
+Data/Camp/CampStrData.mbb	-1	23	200	34	By Size	Por Tamanho
+Data/Camp/CampStrData.mbb	-1	23	201	39	By Type	Por Tipo
+Data/Camp/CampStrData.mbb	-1	23	202	43	Equipped	Equipados
+Data/Camp/CampStrData.mbb	-1	24	0	48	EQUIPMENT	Equipamento
+Data/Camp/CampStrData.mbb	-1	24	1	77	Weapons/Armor	Armas/Armaduras
+Data/Camp/CampStrData.mbb	-1	24	2	41	Main App	App Principal
+Data/Camp/CampStrData.mbb	-1	24	3	43	Sub Apps	Sub-Apps
+Data/Camp/CampStrData.mbb	-1	24	10	15	???	???
+Data/Camp/CampStrData.mbb	-1	24	100	169	Check/change combat equipment.	Verifica/altera equipamentos de combate.
+Data/Camp/CampStrData.mbb	-1	24	101	174	Check equipped Main App functions.	Verifica funções equipadas do App Principal.
+Data/Camp/CampStrData.mbb	-1	24	102	126	Check equipped Sub Apps.	Verifica os Sub-Apps equipados.
+Data/Camp/CampStrData.mbb	-1	25	0	76	WEAPONS/ARMOR	Armas/Armaduras
+Data/Camp/CampStrData.mbb	-1	26	0	17	LOG	Registros
+Data/Camp/CampStrData.mbb	-1	26	1	52	Mission Log	Registro de Missões
+Data/Camp/CampStrData.mbb	-1	26	2	40	Records	Recordes
+Data/Camp/CampStrData.mbb	-1	26	100	178	Check information on your missions/{NL}read documents.	Verifica informações das missões/{NL}lê documentos.
+Data/Camp/CampStrData.mbb	-1	26	101	162	Check accomplishments that you{NL}have earned.	Verifica as conquistas que você{NL}obteve.
+Data/Camp/CampStrData.mbb	-1	27	0	120	{W:8006}{W:0001}Will you delete {W:8068}{W:8006}              {SEP}?{NL}	{W:8006}{W:0001}Deseja excluir {W:8068}{W:8006}              {SEP}?{NL}
+Data/Camp/CampStrData.mbb	-1	27	1	151	{W:8006}{W:0001}Remove all equipped sub apps?{NL}	{W:8006}{W:0001}Remover todos os Sub-Apps equipados?{NL}
+Data/Camp/CampStrData.mbb	-1	27	2	122	{W:8006}{W:0001}Proceed with this fusion?{NL}	{W:8006}{W:0001}Prosseguir com esta fusão?{NL}
+Data/Camp/CampStrData.mbb	-1	27	3	157	{W:8006}{W:0001}Fusion successful.{NL}{W:8068}{W:8006}              {SEP} can now be summoned.{NL}	{W:8006}{W:0001}Fusão bem-sucedida.{NL}{W:8068}{W:8006}              {SEP} já pode ser invocado.{NL}
+Data/Camp/CampStrData.mbb	-1	27	4	158	{W:8006}{W:0001}A fusion accident has occurred.{NL}{W:8068}{W:8006}              {SEP} can now be summoned.{NL}	{W:8006}{W:0001}Ocorreu um acidente na fusão.{NL}{W:8068}{W:8006}              {SEP} já pode ser invocado.{NL}
+Data/Camp/CampStrData.mbb	-1	27	5	156	{W:8006}{W:0001}Error: Material cannot be fused{NL}in its current state.{NL}	{W:8006}{W:0001}Erro: O material não pode ser{NL}fundido no estado atual.{NL}
+Data/Camp/CampStrData.mbb	-1	27	6	130	{W:8006}{W:0001}Error: Insufficient level to{NL}proceed with this fusion.{NL}	{W:8006}{W:0001}Erro: Nível insuficiente para{NL}prosseguir com esta fusão.{NL}
+Data/Camp/CampStrData.mbb	-1	27	7	128	{W:8006}{W:0001}Will you register {W:8068}{W:8006}              {SEP}?{NL}	{W:8006}{W:0001}Deseja registrar {W:8068}{W:8006}              {SEP}?{NL}
+Data/Camp/CampStrData.mbb	-1	27	8	138	{W:8006}{W:0001}Will you register all demons?{NL}	{W:8006}{W:0001}Deseja registrar todos os demônios?{NL}
+Data/Camp/CampStrData.mbb	-1	27	9	82	{W:8006}{W:0001}What will you do?{NL}{PAGE}Summon{NL}{PAGE}Output password{NL}{PAGE}Cancel{NL}	{W:8006}{W:0001}O que deseja fazer?{NL}{PAGE}Invocar{NL}{PAGE}Gerar senha{NL}{PAGE}Cancelar{NL}
+Data/Camp/CampStrData.mbb	-1	27	10	127	{W:8006}{W:0001}Will you summon {W:8068}{W:8006}              {SEP}?{NL}{COLOR:0003}Cost: {W:8097}{W:0001}      {SEP} Macca{NL}Have: {W:806C}{W:0002}      {SEP} Macca{NL}	{W:8006}{W:0001}Deseja invocar {W:8068}{W:8006}              {SEP}?{NL}{COLOR:0003}Custo: {W:8097}{W:0001}      {SEP} Macca{NL}Possui: {W:806C}{W:0002}      {SEP} Macca{NL}
+Data/Camp/CampStrData.mbb	-1	27	11	136	{W:8006}{W:0001}Error: Insufficient Macca to{NL}summon this demon.{NL}	{W:8006}{W:0001}Erro: Macca insuficiente para{NL}invocar este demônio.{NL}
+Data/Camp/CampStrData.mbb	-1	27	12	138	{W:8006}{W:0001}Error: This demon is already{NL}in your stock.{NL}	{W:8006}{W:0001}Erro: Este demônio já está{NL}no seu estoque.{NL}
+Data/Camp/CampStrData.mbb	-1	27	13	123	{W:8006}{W:0001}Error: No available slots.{NL}	{W:8006}{W:0001}Erro: Nenhum espaço disponível.{NL}
+Data/Camp/CampStrData.mbb	-1	27	14	147	{W:8006}{W:0001}{W:8068}{W:8006}              {SEP} has been summoned.{NL}	{W:8006}{W:0001}{W:8068}{W:8006}              {SEP} foi invocado.{NL}
+Data/Camp/CampStrData.mbb	-1	27	15	158	{W:8006}{W:0001}A fusion accident has occurred.{NL}	{W:8006}{W:0001}Ocorreu um acidente na fusão.{NL}
+Data/Camp/CampStrData.mbb	-1	27	16	49	{W:8006}{W:0001}{COLOR:0001}Password:{COLOR:0003}{NL}	{W:8006}{W:0001}{COLOR:0001}Senha:{COLOR:0003}{NL}
+Data/Camp/CampStrData.mbb	-1	27	17	148	{W:8006}{W:0001}Error: Your level is lower than{NL}that of the demon.{NL}	{W:8006}{W:0001}Erro: Seu nível é inferior ao{NL}do demônio.{NL}
+Data/Camp/CampStrData.mbb	-1	27	18	140	{W:8006}{W:0001}Input password for this slot?{NL}	{W:8006}{W:0001}Inserir senha neste espaço?{NL}
+Data/Camp/CampStrData.mbb	-1	27	19	138	{W:8006}{W:0001}Proceed with the overwrite?{NL}	{W:8006}{W:0001}Prosseguir com a substituição?{NL}
+Data/Camp/CampStrData.mbb	-1	27	20	150	{W:8006}{W:0001}Proceed with the registration?{NL}	{W:8006}{W:0001}Prosseguir com o registro?{NL}
+Data/Camp/CampStrData.mbb	-1	27	21	116	{W:8006}{W:0001}Error: Invalid password.{NL}	{W:8006}{W:0001}Erro: Senha inválida.{NL}
+Data/Camp/CampStrData.mbb	-1	27	22	127	{W:8006}{W:0001}Error: Missing two or more{NL}materials.{NL}	{W:8006}{W:0001}Erro: Faltam dois ou mais{NL}materiais.{NL}
+Data/Camp/CampStrData.mbb	-1	27	23	134	{W:8006}{W:0001}Starting New Megami Tensei{NL}(tentative title). Proceed?{NL}	{W:8006}{W:0001}Iniciando New Megami Tensei{NL}(título provisório). Prosseguir?{NL}
+Data/Camp/CampStrData.mbb	-1	27	24	129	{W:8006}{W:0001}Error: Unauthorized data.{NL}	{W:8006}{W:0001}Erro: Dados não autorizados.{NL}
+Data/Camp/CampStrData.mbb	-1	27	25	135	{W:8006}{W:0001}Error: Insufficient memory.{NL}	{W:8006}{W:0001}Erro: Memória insuficiente.{NL}
+Data/Camp/CampStrData.mbb	-1	27	26	91	{W:8006}{W:0001}Error: Load failed.{NL}	{W:8006}{W:0001}Erro: Falha ao carregar.{NL}
+Data/Camp/CampStrData.mbb	-1	27	27	124	{W:8006}{W:0001}Error: Data is corrupted.{NL}	{W:8006}{W:0001}Erro: Os dados estão corrompidos.{NL}
+Data/Camp/CampStrData.mbb	-1	27	28	130	{W:8006}{W:0001}Error: Certification failed.{NL}	{W:8006}{W:0001}Erro: Falha na certificação.{NL}
+Data/Camp/CampStrData.mbb	-1	27	29	108	{W:8006}{W:0001}Error: Disc not found.{NL}	{W:8006}{W:0001}Erro: Disco não encontrado.{NL}
+Data/Camp/CampStrData.mbb	-1	27	30	171	{W:8006}{W:0001}Error: Insufficient signal strength.{NL}	{W:8006}{W:0001}Erro: Intensidade de sinal insuficiente.{NL}
+Data/Camp/CampStrData.mbb	-1	27	31	152	{W:8006}{W:0001}Error: Incompatible OS version.{NL}	{W:8006}{W:0001}Erro: Versão de SO incompatível.{NL}
+Data/Camp/CampStrData.mbb	-1	27	32	183	{W:8006}{W:0001}Thank you for purchasing this{NL}title. We hope you are enjoying{NL}Shin Megami Tensei: Strange Journey.{NL}	{W:8006}{W:0001}Obrigado por adquirir este título.{NL}Esperamos que esteja aproveitando Shin{NL}Megami Tensei: Strange Journey.{NL}
+Data/Camp/PswdData.mbb	-1	0	0	62	Madoka Ueno	Madoka Ueno
+Data/Camp/PswdData.mbb	-1	0	1	39	Tutorial	Tutorial
+Data/Camp/PswdData.mbb	-1	0	2	27	Trust	Trust
+Data/Camp/PswdData.mbb	-1	0	3	167	ELELOHIMELOHOELOHIMSEBAOTH-AMEN	ELELOHIMELOHOELOHIMSEBAOTH-AMEN
+Data/Camp/PswdData.mbb	-1	0	4	179	SUNMONTUESWEDNESTHURSFRISATURDAY	SUNMONTUESWEDNESTHURSFRISATURDAY
+Data/Camp/PswdData.mbb	-1	0	5	117	Nymph and Angel harem	Nymph and Angel harem
+Data/Camp/PswdData.mbb	-1	0	6	115	Beast and Snake tangle	Beast and Snake tangle
+Data/Camp/PswdData.mbb	-1	0	7	24	2000	2000
+Data/Camp/PswdData.mbb	-1	0	8	81	1+19×21+41×39+1	1+19×21+41×39+1
+Data/Camp/PswdData.mbb	-1	0	9	130	Special Password+Bagaboo	Special Password+Bagaboo
+Data/Camp/PswdData.mbb	-1	0	10	130	Special Password+Bogaboo	Special Password+Bogaboo
+Data/Camp/PswdData.mbb	-1	0	11	130	Special Password+Bugaboo	Special Password+Bugaboo
+Data/Camp/PswdData.mbb	-1	0	12	105	Special Password+Law	Special Password+Law
+Data/Camp/PswdData.mbb	-1	0	13	125	Special Password+Neutral	Special Password+Neutral
+Data/Camp/PswdData.mbb	-1	0	14	117	Special Password+Chaos	Special Password+Chaos
+Data/Camp/PswdData.mbb	-1	0	15	144	ISHTAR FIGHTS   TAMMUZ ANGELS	ISHTAR FIGHTS   TAMMUZ ANGELS
+Data/Camp/PswdData.mbb	-1	0	16	47	ALCARMOR	ALCARMOR
+Data/Camp/PswdData.mbb	-1	0	17	136	You can't laugh OR cry now!	You can't laugh OR cry now!
+Data/Camp/PswdData.mbb	-1	0	18	152	TRUSTIN SCALY   ------- -----	TRUSTIN SCALY   ------- -----
+Data/Camp/PswdData.mbb	-1	0	19	67	A toasty frog	A toasty frog
+Data/Camp/PswdData.mbb	-1	0	20	49	Mai Namba	Mai Namba
+Data/Camp/PswdData.mbb	-1	0	21	94	summon smt.queen	summon smt.queen
+Data/Camp/PswdData.mbb	-1	0	22	84	Prophecy of wind	Prophecy of wind
+Data/Camp/PswdData.mbb	-1	0	23	59	Soothing ice	Soothing ice
+Data/Camp/PswdData.mbb	-1	0	24	168	Left hand freezeRight hand shock	Left hand freezeRight hand shock
+Data/Camp/PswdData.mbb	-1	0	25	36	X-X!HoI	X-X!HoI
+Data/Camp/PswdData.mbb	-1	0	26	66	Thick red skin	Thick red skin
+Data/Camp/PswdData.mbb	-1	0	27	63	Nich Maragos	Nich Maragos
+Data/Camp/PswdData.mbb	-1	0	28	64	WARPASSWORD	WARPASSWORD
+Data/Camp/PswdData.mbb	-1	0	29	47	Yu Namba	Yu Namba
+Data/Camp/PswdData.mbb	-1	0	30	30	MTDQD	MTDQD
+Data/Camp/PswdData.mbb	-1	0	31	70	black wolf wall	black wolf wall
+Data/Camp/PswdData.mbb	-1	0	32	63	James Kuroki	James Kuroki
+Data/Camp/PswdData.mbb	-1	0	33	36	HELP ME	HELP ME
+Data/Camp/PswdData.mbb	-1	0	34	30	NOMILS	NOMILS
+Data/Camp/StatusStrData.mbb	-1	0	0	34	STATUS	Status
+Data/Camp/StatusStrData.mbb	-1	0	1	41	LEVEL UP	Novo nível
+Data/Camp/StatusStrData.mbb	-1	0	2	47	1ST DEMON	1º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	3	50	2ND DEMON	2º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	4	50	3RD DEMON	3º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	5	51	4TH DEMON	4º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	6	50	5TH DEMON	5º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	7	50	6TH DEMON	6º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	8	50	7TH DEMON	7º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	9	50	8TH DEMON	8º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	10	50	9TH DEMON	9º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	11	54	10TH DEMON	10º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	12	52	11TH DEMON	11º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	13	54	12TH DEMON	12º Demônio
+Data/Camp/StatusStrData.mbb	-1	0	14	33	RESULT	Resultado
+Data/Camp/StatusStrData.mbb	-1	0	15	66	DEMON SOURCE	Fonte Demoníaca
+Data/Camp/StatusStrData.mbb	-1	0	16	75	BATTLE RESULTS	Resultados da batalha
+Data/Camp/StatusStrData.mbb	-1	0	17	62	CUSTOM DATA	Dados personalizados
+Data/Camp/StatusStrData.mbb	-1	0	18	66	ORIGINAL DATA	Dados originais
+Data/Camp/StatusStrData.mbb	-1	0	19	35	PROFILE	Perfil
+Data/Camp/StatusStrData.mbb	-1	0	100	11	ST	FO
+Data/Camp/StatusStrData.mbb	-1	0	101	12	MA	MA
+Data/Camp/StatusStrData.mbb	-1	0	102	8	VI	VI
+Data/Camp/StatusStrData.mbb	-1	0	103	12	AG	AG
+Data/Camp/StatusStrData.mbb	-1	0	104	11	LU	SO
+Data/Camp/StatusStrData.mbb	-1	0	105	6	-	-
+Data/Camp/StatusStrData.mbb	-1	0	106	12	Nu	An
+Data/Camp/StatusStrData.mbb	-1	0	107	11	Wk	Fr
+Data/Camp/StatusStrData.mbb	-1	0	108	11	Rf	Rf
+Data/Camp/StatusStrData.mbb	-1	0	109	11	Dr	Dr
+Data/Camp/StatusStrData.mbb	-1	0	110	10	St	Ft
+Data/Camp/StatusStrData.mbb	-1	0	111	5	?	?
+Data/Camp/StatusStrData.mbb	-1	0	200	51	Summoned	Invocado
+Data/Camp/StatusStrData.mbb	-1	0	201	24	ITEMS	Itens

@@ -1,0 +1,897 @@
+file	fbin_idx	mtbl_idx	msg_idx	max_px_orig	original	translation
+Data/Skill/SkillStrData.mbb	-1	0	0	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	1	14	Agi	Agi
+Data/Skill/SkillStrData.mbb	-1	0	2	29	Agilao	Agilao
+Data/Skill/SkillStrData.mbb	-1	0	3	38	Agidyne	Agidyne
+Data/Skill/SkillStrData.mbb	-1	0	4	31	Maragi	Maragi
+Data/Skill/SkillStrData.mbb	-1	0	5	43	Maragion	Maragion
+Data/Skill/SkillStrData.mbb	-1	0	6	55	Maragidyne	Maragidyne
+Data/Skill/SkillStrData.mbb	-1	0	7	55	Fire Breath	Fire Breath
+Data/Skill/SkillStrData.mbb	-1	0	8	44	Trisagion	Trisagion
+Data/Skill/SkillStrData.mbb	-1	0	9	46	Ragnarok	Ragnarok
+Data/Skill/SkillStrData.mbb	-1	0	10	23	Bufu	Bufu
+Data/Skill/SkillStrData.mbb	-1	0	11	32	Bufula	Bufula
+Data/Skill/SkillStrData.mbb	-1	0	12	47	Bufudyne	Bufudyne
+Data/Skill/SkillStrData.mbb	-1	0	13	35	Mabufu	Mabufu
+Data/Skill/SkillStrData.mbb	-1	0	14	44	Mabufula	Mabufula
+Data/Skill/SkillStrData.mbb	-1	0	15	59	Mabufudyne	Mabufudyne
+Data/Skill/SkillStrData.mbb	-1	0	16	51	Ice Breath	Ice Breath
+Data/Skill/SkillStrData.mbb	-1	0	17	60	Glacial Blast	Glacial Blast
+Data/Skill/SkillStrData.mbb	-1	0	18	50	Cold World	Cold World
+Data/Skill/SkillStrData.mbb	-1	0	19	13	Zio	Zio
+Data/Skill/SkillStrData.mbb	-1	0	20	31	Zionga	Zionga
+Data/Skill/SkillStrData.mbb	-1	0	21	37	Ziodyne	Ziodyne
+Data/Skill/SkillStrData.mbb	-1	0	22	26	Mazio	Mazio
+Data/Skill/SkillStrData.mbb	-1	0	23	44	Mazionga	Mazionga
+Data/Skill/SkillStrData.mbb	-1	0	24	50	Maziodyne	Maziodyne
+Data/Skill/SkillStrData.mbb	-1	0	25	28	Shock	Shock
+Data/Skill/SkillStrData.mbb	-1	0	26	70	Thunder Reign	Thunder Reign
+Data/Skill/SkillStrData.mbb	-1	0	27	68	Charming Bolt	Charming Bolt
+Data/Skill/SkillStrData.mbb	-1	0	28	23	Garu	Garu
+Data/Skill/SkillStrData.mbb	-1	0	29	32	Garula	Garula
+Data/Skill/SkillStrData.mbb	-1	0	30	47	Garudyne	Garudyne
+Data/Skill/SkillStrData.mbb	-1	0	31	35	Magaru	Magaru
+Data/Skill/SkillStrData.mbb	-1	0	32	44	Magarula	Magarula
+Data/Skill/SkillStrData.mbb	-1	0	33	59	Magarudyne	Magarudyne
+Data/Skill/SkillStrData.mbb	-1	0	34	57	Wind Breath	Wind Breath
+Data/Skill/SkillStrData.mbb	-1	0	35	51	Killing Wind	Killing Wind
+Data/Skill/SkillStrData.mbb	-1	0	36	53	Floral Gust	Floral Gust
+Data/Skill/SkillStrData.mbb	-1	0	37	32	Megido	Megido
+Data/Skill/SkillStrData.mbb	-1	0	38	41	Megidola	Megidola
+Data/Skill/SkillStrData.mbb	-1	0	39	53	Megidolaon	Megidolaon
+Data/Skill/SkillStrData.mbb	-1	0	40	41	Big Bang	Big Bang
+Data/Skill/SkillStrData.mbb	-1	0	41	25	Jihad	Jihad
+Data/Skill/SkillStrData.mbb	-1	0	42	74	Babylon Goblet	Babylon Goblet
+Data/Skill/SkillStrData.mbb	-1	0	43	52	Holy Wrath	Holy Wrath
+Data/Skill/SkillStrData.mbb	-1	0	44	54	Judgement	Judgement
+Data/Skill/SkillStrData.mbb	-1	0	45	63	Sea of Chaos	Sea of Chaos
+Data/Skill/SkillStrData.mbb	-1	0	46	45	Kamikaze	Kamikaze
+Data/Skill/SkillStrData.mbb	-1	0	47	57	Last Resort	Last Resort
+Data/Skill/SkillStrData.mbb	-1	0	48	46	Life Drain	Life Drain
+Data/Skill/SkillStrData.mbb	-1	0	49	52	Mana Drain	Mana Drain
+Data/Skill/SkillStrData.mbb	-1	0	50	62	Energy Drain	Energy Drain
+Data/Skill/SkillStrData.mbb	-1	0	51	62	Horn of Fate	Horn of Fate
+Data/Skill/SkillStrData.mbb	-1	0	52	61	Eternal Rest	Eternal Rest
+Data/Skill/SkillStrData.mbb	-1	0	53	24	Mudo	Mudo
+Data/Skill/SkillStrData.mbb	-1	0	54	36	Mudoon	Mudoon
+Data/Skill/SkillStrData.mbb	-1	0	55	38	Mamudo	Mamudo
+Data/Skill/SkillStrData.mbb	-1	0	56	50	Mamudoon	Mamudoon
+Data/Skill/SkillStrData.mbb	-1	0	57	52	Die For Me!	Die For Me!
+Data/Skill/SkillStrData.mbb	-1	0	58	26	Hama	Hama
+Data/Skill/SkillStrData.mbb	-1	0	59	38	Hamaon	Hamaon
+Data/Skill/SkillStrData.mbb	-1	0	60	38	Mahama	Mahama
+Data/Skill/SkillStrData.mbb	-1	0	61	50	Mahamaon	Mahamaon
+Data/Skill/SkillStrData.mbb	-1	0	62	75	Judgment Light	Judgment Light
+Data/Skill/SkillStrData.mbb	-1	0	63	39	Dormina	Dormina
+Data/Skill/SkillStrData.mbb	-1	0	64	35	Lullaby	Lullaby
+Data/Skill/SkillStrData.mbb	-1	0	65	33	Poisma	Poisma
+Data/Skill/SkillStrData.mbb	-1	0	66	56	Toxic Cloud	Toxic Cloud
+Data/Skill/SkillStrData.mbb	-1	0	67	43	Shibaboo	Shibaboo
+Data/Skill/SkillStrData.mbb	-1	0	68	54	Binding Cry	Binding Cry
+Data/Skill/SkillStrData.mbb	-1	0	69	53	Marin Karin	Marin Karin
+Data/Skill/SkillStrData.mbb	-1	0	70	27	Frolic	Frolic
+Data/Skill/SkillStrData.mbb	-1	0	71	59	Stone Curse	Stone Curse
+Data/Skill/SkillStrData.mbb	-1	0	72	65	Stone Breath	Stone Breath
+Data/Skill/SkillStrData.mbb	-1	0	73	43	Bobasma	Bobasma
+Data/Skill/SkillStrData.mbb	-1	0	74	51	Staredown	Staredown
+Data/Skill/SkillStrData.mbb	-1	0	75	47	Makajama	Makajama
+Data/Skill/SkillStrData.mbb	-1	0	76	63	Tricky Dance	Tricky Dance
+Data/Skill/SkillStrData.mbb	-1	0	77	49	Strainoma	Strainoma
+Data/Skill/SkillStrData.mbb	-1	0	78	37	Dry Sea	Dry Sea
+Data/Skill/SkillStrData.mbb	-1	0	79	69	Bites the Dust	Bites the Dust
+Data/Skill/SkillStrData.mbb	-1	0	80	41	Shuffler	Shuffler
+Data/Skill/SkillStrData.mbb	-1	0	81	68	Ancient Curse	Ancient Curse
+Data/Skill/SkillStrData.mbb	-1	0	82	69	Hostile Terror	Hostile Terror
+Data/Skill/SkillStrData.mbb	-1	0	83	60	Strange Ray	Strange Ray
+Data/Skill/SkillStrData.mbb	-1	0	84	67	Enigmatic Ray	Enigmatic Ray
+Data/Skill/SkillStrData.mbb	-1	0	85	59	Macca Beam	Macca Beam
+Data/Skill/SkillStrData.mbb	-1	0	86	65	Wastrel Beam	Wastrel Beam
+Data/Skill/SkillStrData.mbb	-1	0	87	69	Crushing Wave	Crushing Wave
+Data/Skill/SkillStrData.mbb	-1	0	88	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	89	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	90	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	91	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	92	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	93	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	94	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	95	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	96	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	97	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	98	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	99	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	100	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	101	14	Dia	Dia
+Data/Skill/SkillStrData.mbb	-1	0	102	39	Diarama	Diarama
+Data/Skill/SkillStrData.mbb	-1	0	103	43	Diarahan	Diarahan
+Data/Skill/SkillStrData.mbb	-1	0	104	26	Media	Media
+Data/Skill/SkillStrData.mbb	-1	0	105	51	Mediarama	Mediarama
+Data/Skill/SkillStrData.mbb	-1	0	106	55	Mediarahan	Mediarahan
+Data/Skill/SkillStrData.mbb	-1	0	107	45	Salvation	Salvation
+Data/Skill/SkillStrData.mbb	-1	0	108	28	Patra	Patra
+Data/Skill/SkillStrData.mbb	-1	0	109	43	Me Patra	Me Patra
+Data/Skill/SkillStrData.mbb	-1	0	110	45	Posumudi	Posumudi
+Data/Skill/SkillStrData.mbb	-1	0	111	40	Paraladi	Paraladi
+Data/Skill/SkillStrData.mbb	-1	0	112	39	Charmdi	Charmdi
+Data/Skill/SkillStrData.mbb	-1	0	113	36	Petradi	Petradi
+Data/Skill/SkillStrData.mbb	-1	0	114	31	Mutudi	Mutudi
+Data/Skill/SkillStrData.mbb	-1	0	115	35	Strandi	Strandi
+Data/Skill/SkillStrData.mbb	-1	0	116	28	Bomdi	Bomdi
+Data/Skill/SkillStrData.mbb	-1	0	117	32	Amrita	Amrita
+Data/Skill/SkillStrData.mbb	-1	0	118	37	Recarm	Recarm
+Data/Skill/SkillStrData.mbb	-1	0	119	61	Samarecarm	Samarecarm
+Data/Skill/SkillStrData.mbb	-1	0	120	54	Recarmdra	Recarmdra
+Data/Skill/SkillStrData.mbb	-1	0	121	44	Tarukaja	Tarukaja
+Data/Skill/SkillStrData.mbb	-1	0	122	43	Sukukaja	Sukukaja
+Data/Skill/SkillStrData.mbb	-1	0	123	44	Rakukaja	Rakukaja
+Data/Skill/SkillStrData.mbb	-1	0	124	65	Luster Candy	Luster Candy
+Data/Skill/SkillStrData.mbb	-1	0	125	33	Dekaja	Dekaja
+Data/Skill/SkillStrData.mbb	-1	0	126	41	Tarunda	Tarunda
+Data/Skill/SkillStrData.mbb	-1	0	127	40	Sukunda	Sukunda
+Data/Skill/SkillStrData.mbb	-1	0	128	41	Rakunda	Rakunda
+Data/Skill/SkillStrData.mbb	-1	0	129	47	Debilitate	Debilitate
+Data/Skill/SkillStrData.mbb	-1	0	130	41	Dekunda	Dekunda
+Data/Skill/SkillStrData.mbb	-1	0	131	64	Silent Prayer	Silent Prayer
+Data/Skill/SkillStrData.mbb	-1	0	132	35	Unused	Unused
+Data/Skill/SkillStrData.mbb	-1	0	133	37	War Cry	War Cry
+Data/Skill/SkillStrData.mbb	-1	0	134	54	Fog Breath	Fog Breath
+Data/Skill/SkillStrData.mbb	-1	0	135	57	Acid Breath	Acid Breath
+Data/Skill/SkillStrData.mbb	-1	0	136	29	Taunt	Taunt
+Data/Skill/SkillStrData.mbb	-1	0	137	70	Tables Turned	Tables Turned
+Data/Skill/SkillStrData.mbb	-1	0	138	62	Offered Soul	Offered Soul
+Data/Skill/SkillStrData.mbb	-1	0	139	50	Tetrakarn	Tetrakarn
+Data/Skill/SkillStrData.mbb	-1	0	140	56	Makarakarn	Makarakarn
+Data/Skill/SkillStrData.mbb	-1	0	141	38	Tetraja	Tetraja
+Data/Skill/SkillStrData.mbb	-1	0	142	35	Charge	Charge
+Data/Skill/SkillStrData.mbb	-1	0	143	63	Concentrate	Concentrate
+Data/Skill/SkillStrData.mbb	-1	0	144	58	Blood Ritual	Blood Ritual
+Data/Skill/SkillStrData.mbb	-1	0	145	47	Lost Word	Lost Word
+Data/Skill/SkillStrData.mbb	-1	0	146	48	Sabbatma	Sabbatma
+Data/Skill/SkillStrData.mbb	-1	0	147	46	Invitation	Invitation
+Data/Skill/SkillStrData.mbb	-1	0	148	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	149	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	150	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	151	29	Lunge	Lunge
+Data/Skill/SkillStrData.mbb	-1	0	152	65	Explosive Fist	Explosive Fist
+Data/Skill/SkillStrData.mbb	-1	0	153	59	Mortal Jihad	Mortal Jihad
+Data/Skill/SkillStrData.mbb	-1	0	154	44	Rampage	Rampage
+Data/Skill/SkillStrData.mbb	-1	0	155	71	Megaton Press	Megaton Press
+Data/Skill/SkillStrData.mbb	-1	0	156	71	Madness Crush	Madness Crush
+Data/Skill/SkillStrData.mbb	-1	0	157	70	Crescent Slice	Crescent Slice
+Data/Skill/SkillStrData.mbb	-1	0	158	74	True Lobotomy	True Lobotomy
+Data/Skill/SkillStrData.mbb	-1	0	159	70	Berserker God	Berserker God
+Data/Skill/SkillStrData.mbb	-1	0	160	50	Heat Wave	Heat Wave
+Data/Skill/SkillStrData.mbb	-1	0	161	59	Deathbound	Deathbound
+Data/Skill/SkillStrData.mbb	-1	0	162	57	Hades Blast	Hades Blast
+Data/Skill/SkillStrData.mbb	-1	0	163	49	Feral Claw	Feral Claw
+Data/Skill/SkillStrData.mbb	-1	0	164	48	Mega Claw	Mega Claw
+Data/Skill/SkillStrData.mbb	-1	0	165	43	Nihil Claw	Nihil Claw
+Data/Skill/SkillStrData.mbb	-1	0	166	50	Giant Slice	Giant Slice
+Data/Skill/SkillStrData.mbb	-1	0	167	45	Axel Claw	Axel Claw
+Data/Skill/SkillStrData.mbb	-1	0	168	65	Madness Nails	Madness Nails
+Data/Skill/SkillStrData.mbb	-1	0	169	65	Fang Breaker	Fang Breaker
+Data/Skill/SkillStrData.mbb	-1	0	170	51	Dream Fist	Dream Fist
+Data/Skill/SkillStrData.mbb	-1	0	171	41	Tyranny	Tyranny
+Data/Skill/SkillStrData.mbb	-1	0	172	67	Bomb Knuckle	Bomb Knuckle
+Data/Skill/SkillStrData.mbb	-1	0	173	37	Ambush	Ambush
+Data/Skill/SkillStrData.mbb	-1	0	174	42	Getsu-ei	Getsu-ei
+Data/Skill/SkillStrData.mbb	-1	0	175	30	Zan-Ei	Zan-Ei
+Data/Skill/SkillStrData.mbb	-1	0	176	28	Blight	Blight
+Data/Skill/SkillStrData.mbb	-1	0	177	60	Occult Flash	Occult Flash
+Data/Skill/SkillStrData.mbb	-1	0	178	46	Stun Claw	Stun Claw
+Data/Skill/SkillStrData.mbb	-1	0	179	55	Poison Claw	Poison Claw
+Data/Skill/SkillStrData.mbb	-1	0	180	59	Needle Rush	Needle Rush
+Data/Skill/SkillStrData.mbb	-1	0	181	54	Hell Thrust	Hell Thrust
+Data/Skill/SkillStrData.mbb	-1	0	182	55	Grand Tack	Grand Tack
+Data/Skill/SkillStrData.mbb	-1	0	183	40	Riot Gun	Riot Gun
+Data/Skill/SkillStrData.mbb	-1	0	184	72	Needle Assault	Needle Assault
+Data/Skill/SkillStrData.mbb	-1	0	185	51	Arrow Rain	Arrow Rain
+Data/Skill/SkillStrData.mbb	-1	0	186	64	Heaven's Bow	Heaven's Bow
+Data/Skill/SkillStrData.mbb	-1	0	187	67	Dream Needle	Dream Needle
+Data/Skill/SkillStrData.mbb	-1	0	188	53	Toxic Sting	Toxic Sting
+Data/Skill/SkillStrData.mbb	-1	0	189	56	Peter Piper	Peter Piper
+Data/Skill/SkillStrData.mbb	-1	0	190	62	Charm Strike	Charm Strike
+Data/Skill/SkillStrData.mbb	-1	0	191	73	Shooting Spree	Shooting Spree
+Data/Skill/SkillStrData.mbb	-1	0	192	62	Fleeting Rain	Fleeting Rain
+Data/Skill/SkillStrData.mbb	-1	0	193	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	194	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	195	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	196	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	197	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	198	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	199	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	200	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	201	43	Fire Shot	Fire Shot
+Data/Skill/SkillStrData.mbb	-1	0	202	53	Flame Shot	Flame Shot
+Data/Skill/SkillStrData.mbb	-1	0	203	61	Inferno Shot	Inferno Shot
+Data/Skill/SkillStrData.mbb	-1	0	204	49	Fire Spray	Fire Spray
+Data/Skill/SkillStrData.mbb	-1	0	205	59	Flame Spray	Flame Spray
+Data/Skill/SkillStrData.mbb	-1	0	206	67	Inferno Spray	Inferno Spray
+Data/Skill/SkillStrData.mbb	-1	0	207	39	Ice Shot	Ice Shot
+Data/Skill/SkillStrData.mbb	-1	0	208	51	Frost Shot	Frost Shot
+Data/Skill/SkillStrData.mbb	-1	0	209	51	Frigid Shot	Frigid Shot
+Data/Skill/SkillStrData.mbb	-1	0	210	45	Ice Spray	Ice Spray
+Data/Skill/SkillStrData.mbb	-1	0	211	57	Frost Spray	Frost Spray
+Data/Skill/SkillStrData.mbb	-1	0	212	57	Frigid Spray	Frigid Spray
+Data/Skill/SkillStrData.mbb	-1	0	213	45	Elec Shot	Elec Shot
+Data/Skill/SkillStrData.mbb	-1	0	214	45	Bolt Shot	Bolt Shot
+Data/Skill/SkillStrData.mbb	-1	0	215	53	Shock Shot	Shock Shot
+Data/Skill/SkillStrData.mbb	-1	0	216	51	Elec Spray	Elec Spray
+Data/Skill/SkillStrData.mbb	-1	0	217	51	Bolt Spray	Bolt Spray
+Data/Skill/SkillStrData.mbb	-1	0	218	59	Shock Spray	Shock Spray
+Data/Skill/SkillStrData.mbb	-1	0	219	45	Wind Shot	Wind Shot
+Data/Skill/SkillStrData.mbb	-1	0	220	47	Gust Shot	Gust Shot
+Data/Skill/SkillStrData.mbb	-1	0	221	54	Storm Shot	Storm Shot
+Data/Skill/SkillStrData.mbb	-1	0	222	51	Wind Spray	Wind Spray
+Data/Skill/SkillStrData.mbb	-1	0	223	53	Gust Spray	Gust Spray
+Data/Skill/SkillStrData.mbb	-1	0	224	60	Storm Spray	Storm Spray
+Data/Skill/SkillStrData.mbb	-1	0	225	67	Riot Gun Copy	Riot Gun Copy
+Data/Skill/SkillStrData.mbb	-1	0	226	52	Freischutz	Freischutz
+Data/Skill/SkillStrData.mbb	-1	0	227	56	Moan Bullet	Moan Bullet
+Data/Skill/SkillStrData.mbb	-1	0	228	25	Snipe	Snipe
+Data/Skill/SkillStrData.mbb	-1	0	229	45	Weakshot	Weakshot
+Data/Skill/SkillStrData.mbb	-1	0	230	63	Grateful One	Grateful One
+Data/Skill/SkillStrData.mbb	-1	0	231	41	Airstrike	Airstrike
+Data/Skill/SkillStrData.mbb	-1	0	232	45	Crossfire	Crossfire
+Data/Skill/SkillStrData.mbb	-1	0	233	52	Desperado	Desperado
+Data/Skill/SkillStrData.mbb	-1	0	234	37	BC Shot	BC Shot
+Data/Skill/SkillStrData.mbb	-1	0	235	55	Randy Shot	Randy Shot
+Data/Skill/SkillStrData.mbb	-1	0	236	58	Shadow Bind	Shadow Bind
+Data/Skill/SkillStrData.mbb	-1	0	237	55	Rock Bullet	Rock Bullet
+Data/Skill/SkillStrData.mbb	-1	0	238	69	Say Goodnight	Say Goodnight
+Data/Skill/SkillStrData.mbb	-1	0	239	48	Heat Shot	Heat Shot
+Data/Skill/SkillStrData.mbb	-1	0	240	46	Headshot	Headshot
+Data/Skill/SkillStrData.mbb	-1	0	241	39	Legshot	Legshot
+Data/Skill/SkillStrData.mbb	-1	0	242	34	Cripple	Cripple
+Data/Skill/SkillStrData.mbb	-1	0	243	41	Armshot	Armshot
+Data/Skill/SkillStrData.mbb	-1	0	244	70	Earthlight Ray	Earthlight Ray
+Data/Skill/SkillStrData.mbb	-1	0	245	67	Moonlight Ray	Moonlight Ray
+Data/Skill/SkillStrData.mbb	-1	0	246	50	Cat Punch	Cat Punch
+Data/Skill/SkillStrData.mbb	-1	0	247	63	Soul Scanner	Soul Scanner
+Data/Skill/SkillStrData.mbb	-1	0	248	39	Ally Call	Ally Call
+Data/Skill/SkillStrData.mbb	-1	0	249	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	250	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	251	42	Gehenna	Gehenna
+Data/Skill/SkillStrData.mbb	-1	0	252	82	Horned Rampage	Horned Rampage
+Data/Skill/SkillStrData.mbb	-1	0	253	65	Waking Dream	Waking Dream
+Data/Skill/SkillStrData.mbb	-1	0	254	69	Light of Order	Light of Order
+Data/Skill/SkillStrData.mbb	-1	0	255	59	Binge Eating	Binge Eating
+Data/Skill/SkillStrData.mbb	-1	0	256	61	Grocery Run	Grocery Run
+Data/Skill/SkillStrData.mbb	-1	0	257	36	Air Dive	Air Dive
+Data/Skill/SkillStrData.mbb	-1	0	258	62	Taking a Bite	Taking a Bite
+Data/Skill/SkillStrData.mbb	-1	0	259	55	Asura Roga	Asura Roga
+Data/Skill/SkillStrData.mbb	-1	0	260	34	Ashura	Ashura
+Data/Skill/SkillStrData.mbb	-1	0	261	57	Black Flame	Black Flame
+Data/Skill/SkillStrData.mbb	-1	0	262	70	Disaster Cycle	Disaster Cycle
+Data/Skill/SkillStrData.mbb	-1	0	263	64	Wild Lightning	Wild Lightning
+Data/Skill/SkillStrData.mbb	-1	0	264	63	Disease Wave	Disease Wave
+Data/Skill/SkillStrData.mbb	-1	0	265	53	Single Shot	Single Shot
+Data/Skill/SkillStrData.mbb	-1	0	266	46	Headshot	Headshot
+Data/Skill/SkillStrData.mbb	-1	0	267	41	Airstrike	Airstrike
+Data/Skill/SkillStrData.mbb	-1	0	268	64	Mother Earth	Mother Earth
+Data/Skill/SkillStrData.mbb	-1	0	269	47	Pure Blue	Pure Blue
+Data/Skill/SkillStrData.mbb	-1	0	270	69	Sunset Melody	Sunset Melody
+Data/Skill/SkillStrData.mbb	-1	0	271	67	Illusory Ritual	Illusory Ritual
+Data/Skill/SkillStrData.mbb	-1	0	272	53	Evil Vortex	Evil Vortex
+Data/Skill/SkillStrData.mbb	-1	0	273	66	Ultraviolence	Ultraviolence
+Data/Skill/SkillStrData.mbb	-1	0	274	47	Labyrinth	Labyrinth
+Data/Skill/SkillStrData.mbb	-1	0	275	62	Axe Chopper	Axe Chopper
+Data/Skill/SkillStrData.mbb	-1	0	276	78	Cleophys Dream	Cleophys Dream
+Data/Skill/SkillStrData.mbb	-1	0	277	63	Parting Light	Parting Light
+Data/Skill/SkillStrData.mbb	-1	0	278	77	Terror Banquet	Terror Banquet
+Data/Skill/SkillStrData.mbb	-1	0	279	53	Fridge Raid	Fridge Raid
+Data/Skill/SkillStrData.mbb	-1	0	280	36	Air Dive	Air Dive
+Data/Skill/SkillStrData.mbb	-1	0	281	62	Taking a Bite	Taking a Bite
+Data/Skill/SkillStrData.mbb	-1	0	282	55	Asura Roga	Asura Roga
+Data/Skill/SkillStrData.mbb	-1	0	283	34	Ashura	Ashura
+Data/Skill/SkillStrData.mbb	-1	0	284	57	Black Flame	Black Flame
+Data/Skill/SkillStrData.mbb	-1	0	285	67	Heaven Strike	Heaven Strike
+Data/Skill/SkillStrData.mbb	-1	0	286	51	Rain Strike	Rain Strike
+Data/Skill/SkillStrData.mbb	-1	0	287	54	Self-Denial	Self-Denial
+Data/Skill/SkillStrData.mbb	-1	0	288	71	Untainted Wind	Untainted Wind
+Data/Skill/SkillStrData.mbb	-1	0	289	67	Great Lament	Great Lament
+Data/Skill/SkillStrData.mbb	-1	0	290	54	Judgement	Judgement
+Data/Skill/SkillStrData.mbb	-1	0	291	43	Mel Faize	Mel Faize
+Data/Skill/SkillStrData.mbb	-1	0	292	63	Sinner's Song	Sinner's Song
+Data/Skill/SkillStrData.mbb	-1	0	293	64	Megido Storm	Megido Storm
+Data/Skill/SkillStrData.mbb	-1	0	294	52	Right Hand	Right Hand
+Data/Skill/SkillStrData.mbb	-1	0	295	74	Heaven's Arrow	Heaven's Arrow
+Data/Skill/SkillStrData.mbb	-1	0	296	40	Requiem	Requiem
+Data/Skill/SkillStrData.mbb	-1	0	297	36	Hellfire	Hellfire
+Data/Skill/SkillStrData.mbb	-1	0	298	48	Left Hand	Left Hand
+Data/Skill/SkillStrData.mbb	-1	0	299	55	Chaos Tack	Chaos Tack
+Data/Skill/SkillStrData.mbb	-1	0	300	74	Madness Dream	Madness Dream
+Data/Skill/SkillStrData.mbb	-1	0	301	12	MA	MA
+Data/Skill/SkillStrData.mbb	-1	0	302	71	Reason's Start	Reason's Start
+Data/Skill/SkillStrData.mbb	-1	0	303	57	Great Flood	Great Flood
+Data/Skill/SkillStrData.mbb	-1	0	304	62	Mother's Kiss	Mother's Kiss
+Data/Skill/SkillStrData.mbb	-1	0	305	50	Mem Aleph	Mem Aleph
+Data/Skill/SkillStrData.mbb	-1	0	306	50	Mem Aleph	Mem Aleph
+Data/Skill/SkillStrData.mbb	-1	0	307	50	Mem Aleph	Mem Aleph
+Data/Skill/SkillStrData.mbb	-1	0	308	70	Wave of Death	Wave of Death
+Data/Skill/SkillStrData.mbb	-1	0	309	55	Asura Roga	Asura Roga
+Data/Skill/SkillStrData.mbb	-1	0	310	32	E.N.D. 	E.N.D. 
+Data/Skill/SkillStrData.mbb	-1	0	311	71	Shadow Attack	Shadow Attack
+Data/Skill/SkillStrData.mbb	-1	0	312	54	Adaptation	Adaptation
+Data/Skill/SkillStrData.mbb	-1	0	313	40	Agi Gate	Agi Gate
+Data/Skill/SkillStrData.mbb	-1	0	314	49	Bufu Gate	Bufu Gate
+Data/Skill/SkillStrData.mbb	-1	0	315	39	Zio Gate	Zio Gate
+Data/Skill/SkillStrData.mbb	-1	0	316	49	Garu Gate	Garu Gate
+Data/Skill/SkillStrData.mbb	-1	0	317	58	Dark Matter	Dark Matter
+Data/Skill/SkillStrData.mbb	-1	0	318	41	Shuffler	Shuffler
+Data/Skill/SkillStrData.mbb	-1	0	319	18	Fire	Fire
+Data/Skill/SkillStrData.mbb	-1	0	320	14	Ice	Ice
+Data/Skill/SkillStrData.mbb	-1	0	321	44	Lightning	Lightning
+Data/Skill/SkillStrData.mbb	-1	0	322	20	Wind	Wind
+Data/Skill/SkillStrData.mbb	-1	0	323	24	Light	Light
+Data/Skill/SkillStrData.mbb	-1	0	324	44	Darkness	Darkness
+Data/Skill/SkillStrData.mbb	-1	0	325	64	Megido Storm	Megido Storm
+Data/Skill/SkillStrData.mbb	-1	0	326	63	Sinner's Song	Sinner's Song
+Data/Skill/SkillStrData.mbb	-1	0	327	40	Agi Gate	Agi Gate
+Data/Skill/SkillStrData.mbb	-1	0	328	49	Bufu Gate	Bufu Gate
+Data/Skill/SkillStrData.mbb	-1	0	329	39	Zio Gate	Zio Gate
+Data/Skill/SkillStrData.mbb	-1	0	330	49	Garu Gate	Garu Gate
+Data/Skill/SkillStrData.mbb	-1	0	331	62	Mother's Kiss	Mother's Kiss
+Data/Skill/SkillStrData.mbb	-1	0	332	25	Jihad	Jihad
+Data/Skill/SkillStrData.mbb	-1	0	333	39	Diarama	Diarama
+Data/Skill/SkillStrData.mbb	-1	0	334	67	Heaven Strike	Heaven Strike
+Data/Skill/SkillStrData.mbb	-1	0	335	50	Mamudoon	Mamudoon
+Data/Skill/SkillStrData.mbb	-1	0	336	50	Mahamaon	Mahamaon
+Data/Skill/SkillStrData.mbb	-1	0	337	70	Disaster Cycle	Disaster Cycle
+Data/Skill/SkillStrData.mbb	-1	0	338	41	Big Bang	Big Bang
+Data/Skill/SkillStrData.mbb	-1	0	339	65	Luster Candy	Luster Candy
+Data/Skill/SkillStrData.mbb	-1	0	340	70	Iron Judgment	Iron Judgment
+Data/Skill/SkillStrData.mbb	-1	0	341	67	Desperate Hit	Desperate Hit
+Data/Skill/SkillStrData.mbb	-1	0	342	34	Breath	Breath
+Data/Skill/SkillStrData.mbb	-1	0	343	74	Boss Dummy 93	Boss Dummy 93
+Data/Skill/SkillStrData.mbb	-1	0	344	75	Boss Dummy 94	Boss Dummy 94
+Data/Skill/SkillStrData.mbb	-1	0	345	74	Boss Dummy 95	Boss Dummy 95
+Data/Skill/SkillStrData.mbb	-1	0	346	74	Boss Dummy 96	Boss Dummy 96
+Data/Skill/SkillStrData.mbb	-1	0	347	74	Boss Dummy 97	Boss Dummy 97
+Data/Skill/SkillStrData.mbb	-1	0	348	74	Boss Dummy 98	Boss Dummy 98
+Data/Skill/SkillStrData.mbb	-1	0	349	74	Boss Dummy 99	Boss Dummy 99
+Data/Skill/SkillStrData.mbb	-1	0	350	78	Boss Dummy 100	Boss Dummy 100
+Data/Skill/SkillStrData.mbb	-1	0	351	55	Resist Phys	Resist Phys
+Data/Skill/SkillStrData.mbb	-1	0	352	46	Void Phys	Void Phys
+Data/Skill/SkillStrData.mbb	-1	0	353	53	Repel Phys	Repel Phys
+Data/Skill/SkillStrData.mbb	-1	0	354	51	Drain Phys	Drain Phys
+Data/Skill/SkillStrData.mbb	-1	0	355	50	Resist Gun	Resist Gun
+Data/Skill/SkillStrData.mbb	-1	0	356	41	Void Gun	Void Gun
+Data/Skill/SkillStrData.mbb	-1	0	357	48	Repel Gun	Repel Gun
+Data/Skill/SkillStrData.mbb	-1	0	358	46	Drain Gun	Drain Gun
+Data/Skill/SkillStrData.mbb	-1	0	359	50	Resist Fire	Resist Fire
+Data/Skill/SkillStrData.mbb	-1	0	360	41	Void Fire	Void Fire
+Data/Skill/SkillStrData.mbb	-1	0	361	48	Repel Fire	Repel Fire
+Data/Skill/SkillStrData.mbb	-1	0	362	46	Drain Fire	Drain Fire
+Data/Skill/SkillStrData.mbb	-1	0	363	46	Resist Ice	Resist Ice
+Data/Skill/SkillStrData.mbb	-1	0	364	37	Void Ice	Void Ice
+Data/Skill/SkillStrData.mbb	-1	0	365	44	Repel Ice	Repel Ice
+Data/Skill/SkillStrData.mbb	-1	0	366	42	Drain Ice	Drain Ice
+Data/Skill/SkillStrData.mbb	-1	0	367	52	Resist Elec	Resist Elec
+Data/Skill/SkillStrData.mbb	-1	0	368	43	Void Elec	Void Elec
+Data/Skill/SkillStrData.mbb	-1	0	369	50	Repel Elec	Repel Elec
+Data/Skill/SkillStrData.mbb	-1	0	370	48	Drain Elec	Drain Elec
+Data/Skill/SkillStrData.mbb	-1	0	371	52	Resist Wind	Resist Wind
+Data/Skill/SkillStrData.mbb	-1	0	372	43	Void Wind	Void Wind
+Data/Skill/SkillStrData.mbb	-1	0	373	50	Repel Wind	Repel Wind
+Data/Skill/SkillStrData.mbb	-1	0	374	48	Drain Wind	Drain Wind
+Data/Skill/SkillStrData.mbb	-1	0	375	60	Resist Curse	Resist Curse
+Data/Skill/SkillStrData.mbb	-1	0	376	51	Void Curse	Void Curse
+Data/Skill/SkillStrData.mbb	-1	0	377	58	Resist Expel	Resist Expel
+Data/Skill/SkillStrData.mbb	-1	0	378	49	Void Expel	Void Expel
+Data/Skill/SkillStrData.mbb	-1	0	379	43	Void Mind	Void Mind
+Data/Skill/SkillStrData.mbb	-1	0	380	52	Void Nerve	Void Nerve
+Data/Skill/SkillStrData.mbb	-1	0	381	49	Fire Boost	Fire Boost
+Data/Skill/SkillStrData.mbb	-1	0	382	41	Fire Amp	Fire Amp
+Data/Skill/SkillStrData.mbb	-1	0	383	45	Ice Boost	Ice Boost
+Data/Skill/SkillStrData.mbb	-1	0	384	37	Ice Amp	Ice Amp
+Data/Skill/SkillStrData.mbb	-1	0	385	51	Elec Boost	Elec Boost
+Data/Skill/SkillStrData.mbb	-1	0	386	43	Elec Amp	Elec Amp
+Data/Skill/SkillStrData.mbb	-1	0	387	51	Wind Boost	Wind Boost
+Data/Skill/SkillStrData.mbb	-1	0	388	43	Wind Amp	Wind Amp
+Data/Skill/SkillStrData.mbb	-1	0	389	34	Endure	Endure
+Data/Skill/SkillStrData.mbb	-1	0	390	65	Enduring Soul	Enduring Soul
+Data/Skill/SkillStrData.mbb	-1	0	391	40	Counter	Counter
+Data/Skill/SkillStrData.mbb	-1	0	392	45	Retaliate	Retaliate
+Data/Skill/SkillStrData.mbb	-1	0	393	35	Life Aid	Life Aid
+Data/Skill/SkillStrData.mbb	-1	0	394	41	Mana Aid	Mana Aid
+Data/Skill/SkillStrData.mbb	-1	0	395	56	Victory Cry	Victory Cry
+Data/Skill/SkillStrData.mbb	-1	0	396	65	Spring of Life	Spring of Life
+Data/Skill/SkillStrData.mbb	-1	0	397	57	Chakra Walk	Chakra Walk
+Data/Skill/SkillStrData.mbb	-1	0	398	43	Watchful	Watchful
+Data/Skill/SkillStrData.mbb	-1	0	399	36	Vigilant	Vigilant
+Data/Skill/SkillStrData.mbb	-1	0	400	57	Sleepwalker	Sleepwalker
+Data/Skill/SkillStrData.mbb	-1	0	401	69	Laplace Curse	Laplace Curse
+Data/Skill/SkillStrData.mbb	-1	0	402	68	Preparedness	Preparedness
+Data/Skill/SkillStrData.mbb	-1	0	403	41	Gun Amp	Gun Amp
+Data/Skill/SkillStrData.mbb	-1	0	404	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	0	405	70	Auto-Recover	Auto-Recover
+Data/Skill/SkillStrData.mbb	-1	0	406	61	Auto-Suffer	Auto-Suffer
+Data/Skill/SkillStrData.mbb	-1	0	407	52	Eternal Sin	Eternal Sin
+Data/Skill/SkillStrData.mbb	-1	0	408	58	Undefeated	Undefeated
+Data/Skill/SkillStrData.mbb	-1	0	409	54	Phys Boost	Phys Boost
+Data/Skill/SkillStrData.mbb	-1	0	410	46	Phys Amp	Phys Amp
+Data/Skill/SkillStrData.mbb	-1	0	411	49	Gun Boost	Gun Boost
+Data/Skill/SkillStrData.mbb	-1	0	412	78	Recovery Boost	Recovery Boost
+Data/Skill/SkillStrData.mbb	-1	0	413	70	Recovery Amp	Recovery Amp
+Data/Skill/SkillStrData.mbb	-1	0	414	50	Life Bonus	Life Bonus
+Data/Skill/SkillStrData.mbb	-1	0	415	41	Life Gain	Life Gain
+Data/Skill/SkillStrData.mbb	-1	0	416	49	Life Surge	Life Surge
+Data/Skill/SkillStrData.mbb	-1	0	417	56	Mana Bonus	Mana Bonus
+Data/Skill/SkillStrData.mbb	-1	0	418	47	Mana Gain	Mana Gain
+Data/Skill/SkillStrData.mbb	-1	0	419	55	Mana Surge	Mana Surge
+Data/Skill/SkillStrData.mbb	-1	0	420	34	Dummy	Dummy
+Data/Skill/SkillStrData.mbb	-1	1	0	97	Nothing to see here	Nada para ver aqui
+Data/Skill/SkillStrData.mbb	-1	1	1	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	2	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	3	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	4	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	5	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	6	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	7	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	8	190	MP: {W:807E}       {SEP}. Severe {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano severo ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	9	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	10	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	11	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	12	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	13	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	14	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	15	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	16	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	17	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	18	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May instantly kill.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode matar instantaneamente.
+Data/Skill/SkillStrData.mbb	-1	1	19	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	20	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	21	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	22	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	23	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	24	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	25	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	26	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	27	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Charm.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Charme.
+Data/Skill/SkillStrData.mbb	-1	1	28	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	29	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	30	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	31	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	32	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	33	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	34	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	35	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	36	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Mute.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Mudez.
+Data/Skill/SkillStrData.mbb	-1	1	37	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	38	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	39	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	40	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	41	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Lowers enemy stats.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Reduz atributos do inimigo.
+Data/Skill/SkillStrData.mbb	-1	1	42	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Charm.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Charme.
+Data/Skill/SkillStrData.mbb	-1	1	43	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Strong against Chaos.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Forte contra Caos.
+Data/Skill/SkillStrData.mbb	-1	1	44	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Strong against Neutral.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Forte contra Neutro.
+Data/Skill/SkillStrData.mbb	-1	1	45	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Strong against Law.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Forte contra Ordem.
+Data/Skill/SkillStrData.mbb	-1	1	46	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Kills the caster.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Mata o conjurador.
+Data/Skill/SkillStrData.mbb	-1	1	47	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Kills the caster.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Mata o conjurador.
+Data/Skill/SkillStrData.mbb	-1	1	48	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Drains HP.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Drena HP.
+Data/Skill/SkillStrData.mbb	-1	1	49	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Drains MP.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Drena MP.
+Data/Skill/SkillStrData.mbb	-1	1	50	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Drains HP and MP.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Drena HP e MP.
+Data/Skill/SkillStrData.mbb	-1	1	51	193	MP: {W:807E}       {SEP}. May cause expel- or curse-{NL}element instant death to random foes.	MP: {W:807E}       {SEP}. Pode causar morte instantânea{NL}de expulsão ou maldição a alvos{NL}aleatórios.
+Data/Skill/SkillStrData.mbb	-1	1	52	194	MP: {W:807E}       {SEP}. Kills sleeping targets, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Mata alvos dormindo, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	53	195	MP: {W:807E}       {SEP}. Chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	54	218	MP: {W:807E}       {SEP}. High chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Alta chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	55	195	MP: {W:807E}       {SEP}. Chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	56	218	MP: {W:807E}       {SEP}. High chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Alta chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	57	218	MP: {W:807E}       {SEP}. High chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Alta chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	58	195	MP: {W:807E}       {SEP}. Chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	59	218	MP: {W:807E}       {SEP}. High chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Alta chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	60	195	MP: {W:807E}       {SEP}. Chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	61	218	MP: {W:807E}       {SEP}. High chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Alta chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	62	218	MP: {W:807E}       {SEP}. High chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Alta chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	63	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	64	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	65	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	66	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	67	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	68	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	69	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	70	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	71	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	72	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	73	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	74	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	75	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	76	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	77	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	78	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	79	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	80	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	81	199	MP: {W:807E}       {SEP}. Inflicts random status ailment,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa efeito de estado aleatório,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	82	212	MP: {W:807E}       {SEP}. Inflicts status ailment other than{NL}Bomb/Strain, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa efeito de estado exceto{NL}Bomba/Tensão, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	83	138	MP: {W:807E}       {SEP}. Halves MP, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz MP à metade, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	84	138	MP: {W:807E}       {SEP}. Halves MP, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz MP à metade, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	85	167	MP: {W:807E}       {SEP}. Reduces money, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz dinheiro, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	86	206	MP: {W:807E}       {SEP}. Greatly reduces money, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz muito dinheiro, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	87	203	MP: {W:807E}       {SEP}. Reduces enemy HP to 1, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz HP do inimigo a 1, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	88	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	89	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	90	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	91	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	92	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	93	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	94	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	95	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	96	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	97	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	98	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	99	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	100	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	101	179	MP: {W:807E}       {SEP}. Light HP recovery, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recuperação leve de HP, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	102	189	MP: {W:807E}       {SEP}. Medium HP recovery, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recuperação média de HP, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	103	172	MP: {W:807E}       {SEP}. Full HP recovery, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recuperação total de HP, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	104	179	MP: {W:807E}       {SEP}. Light HP recovery, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recuperação leve de HP, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	105	189	MP: {W:807E}       {SEP}. Medium HP recovery, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recuperação média de HP, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	106	172	MP: {W:807E}       {SEP}. Full HP recovery, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recuperação total de HP, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	107	198	MP: {W:807E}       {SEP}. Full recovery of HP and status{NL}ailments other than KO, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recuperação total de HP e{NL}estados exceto KO, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	108	176	MP: {W:807E}       {SEP}. Cures Sleep/Fear, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Sono/Medo, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	109	176	MP: {W:807E}       {SEP}. Cures Sleep/Fear, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Sono/Medo, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	110	153	MP: {W:807E}       {SEP}. Cures Poison, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Veneno, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	111	166	MP: {W:807E}       {SEP}. Cures Paralysis, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Paralisia, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	112	153	MP: {W:807E}       {SEP}. Cures Charm, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Charme, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	113	150	MP: {W:807E}       {SEP}. Cures Stone, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Pedra, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	114	145	MP: {W:807E}       {SEP}. Cures Mute, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Mudez, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	115	151	MP: {W:807E}       {SEP}. Cures Strain, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura Tensão, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	116	183	MP: {W:807E}       {SEP}. Cures Bomb status, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura estado Bomba, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	117	191	MP: {W:807E}       {SEP}. Cures all ailments except KO,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura todos os estados exceto KO,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	118	170	MP: {W:807E}       {SEP}. Revives from KO, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Revive de KO, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	119	187	MP: {W:807E}       {SEP}. Revives from KO with full HP,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Revive de KO com HP máximo,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	120	177	MP: {W:807E}       {SEP}. Sacrifices the caster's life{NL}to fully recover all allies.	MP: {W:807E}       {SEP}. Sacrifica a vida do conjurador{NL}para curar totalmente os aliados.
+Data/Skill/SkillStrData.mbb	-1	1	121	174	MP: {W:807E}       {SEP}. Increases Attack, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Aumenta Ataque, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	122	171	MP: {W:807E}       {SEP}. Increases Agility, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Aumenta Agilidade, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	123	181	MP: {W:807E}       {SEP}. Increases Defense, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Aumenta Defesa, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	124	218	MP: {W:807E}       {SEP}. Increases Attack, Agility, Defense,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Aumenta Ataque, Agilidade, Defesa,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	125	193	MP: {W:807E}       {SEP}. Nulls stats increases, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Anula aumentos de atributos, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	126	168	MP: {W:807E}       {SEP}. Reduces Attack, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz Ataque, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	127	165	MP: {W:807E}       {SEP}. Reduces Agility, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz Agilidade, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	128	175	MP: {W:807E}       {SEP}. Reduces Defense, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz Defesa, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	129	212	MP: {W:807E}       {SEP}. Reduces Attack, Agility, Defense,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Reduz Ataque, Agilidade, Defesa,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	130	192	MP: {W:807E}       {SEP}. Nulls stat decreases, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Anula reduções de atributos, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	131	182	MP: {W:807E}       {SEP}. Nulls stat changes, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Anula mudanças de atributos, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	132	165	This skill ID is currently a dummy. {NL}If this displays, tell someone! 	Este ID de habilidade é um teste. {NL}Se isto aparecer, avise alguém! 
+Data/Skill/SkillStrData.mbb	-1	1	133	199	MP: {W:807E}       {SEP}. Greatly reduces attack power.{NL}Target: {W:807F}           	MP: {W:807E}       {SEP}. Reduz muito o poder de ataque.{NL}Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	134	211	MP: {W:807E}       {SEP}. Greatly reduces aim and evasion.{NL}Target: {W:807F}           	MP: {W:807E}       {SEP}. Reduz muito a mira e evasão.{NL}Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	135	174	MP: {W:807E}       {SEP}. Greatly reduces defense.{NL}Target: {W:807F}           	MP: {W:807E}       {SEP}. Reduz muito a defesa.{NL}Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	136	188	MP: {W:807E}       {SEP}. Increases attack power while{NL}lowering defense. Target: {W:807F}           	MP: {W:807E}       {SEP}. Aumenta o poder de ataque e{NL}reduz a defesa. Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	137	203	MP: {W:807E}       {SEP}. May reverse beneficial effects.{NL}Target: {W:807F}           	MP: {W:807E}       {SEP}. Pode reverter efeitos benéficos.{NL}Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	138	196	MP: {W:807E}       {SEP}. Mutes caster, increases magic{NL}power for several turns.	MP: {W:807E}       {SEP}. Silencia o conjurador e aumenta{NL}poder mágico por vários turnos.
+Data/Skill/SkillStrData.mbb	-1	1	139	188	MP: {W:807E}       {SEP}. Reflect one physical attack.{NL}Target: {W:807F}           	MP: {W:807E}       {SEP}. Reflete um ataque físico.{NL}Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	140	239	MP: {W:807E}       {SEP}. Reflect one non-ailment magic attack.{NL}Target: {W:807F}           	MP: {W:807E}       {SEP}. Reflete um ataque mágico sem estado.{NL}Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	141	196	MP: {W:807E}       {SEP}. Null one instant death attack.{NL}Target: {W:807F}           	MP: {W:807E}       {SEP}. Anula um ataque de morte súbita.{NL}Alvo: {W:807F}           
+Data/Skill/SkillStrData.mbb	-1	1	142	211	MP: {W:807E}       {SEP}. Damage of caster's next physical{NL}attack more than doubled.	MP: {W:807E}       {SEP}. Mais que dobra o dano do próximo{NL}ataque físico do conjurador.
+Data/Skill/SkillStrData.mbb	-1	1	143	199	MP: {W:807E}       {SEP}. Damage of caster's next magic{NL}attack more than doubled.	MP: {W:807E}       {SEP}. Mais que dobra o dano do próximo{NL}ataque mágico do conjurador.
+Data/Skill/SkillStrData.mbb	-1	1	144	204	MP: {W:807E}       {SEP}. Caster's HP reduced to 1;{NL}Attack, defense, aim, evasion maximized.	MP: {W:807E}       {SEP}. Reduz o HP do conjurador a 1;{NL}maximiza ataque, defesa, mira e evasão.
+Data/Skill/SkillStrData.mbb	-1	1	145	197	MP: {W:807E}       {SEP}. No one knows what will happen.	MP: {W:807E}       {SEP}. Ninguém sabe o que vai acontecer.
+Data/Skill/SkillStrData.mbb	-1	1	146	183	MP: {W:807E}       {SEP}. Summon a demon from your{NL}Demonica.	MP: {W:807E}       {SEP}. Invoca um demônio de sua{NL}Demonica.
+Data/Skill/SkillStrData.mbb	-1	1	147	163	MP: {W:807E}       {SEP}. Revive and summon one{NL}KOed demon.	MP: {W:807E}       {SEP}. Revive e invoca um demônio{NL}em estado KO.
+Data/Skill/SkillStrData.mbb	-1	1	148	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	149	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	150	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	151	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	152	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	153	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	154	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	155	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	156	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	157	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	158	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	159	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	160	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	161	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	162	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	163	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	164	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	165	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	166	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	167	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	168	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	169	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Reduces attack power.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Reduz o poder de ataque.
+Data/Skill/SkillStrData.mbb	-1	1	170	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Sleep.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Sono.
+Data/Skill/SkillStrData.mbb	-1	1	171	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Fear.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Medo.
+Data/Skill/SkillStrData.mbb	-1	1	172	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Bomb.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Bomba.
+Data/Skill/SkillStrData.mbb	-1	1	173	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Stronger on a first strike.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Mais forte no primeiro ataque.
+Data/Skill/SkillStrData.mbb	-1	1	174	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Stronger on a Full moon.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Mais forte na Lua Cheia.
+Data/Skill/SkillStrData.mbb	-1	1	175	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Stronger on a New moon.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Mais forte na Lua Nova.
+Data/Skill/SkillStrData.mbb	-1	1	176	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Poison.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Veneno.
+Data/Skill/SkillStrData.mbb	-1	1	177	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May instantly kill.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode matar instantaneamente.
+Data/Skill/SkillStrData.mbb	-1	1	178	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Paralysis.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Paralisia.
+Data/Skill/SkillStrData.mbb	-1	1	179	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Poison.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Veneno.
+Data/Skill/SkillStrData.mbb	-1	1	180	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	181	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	182	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	183	190	MP: {W:807E}       {SEP}. Severe {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano severo ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	184	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	185	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	186	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	187	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Sleep.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Sono.
+Data/Skill/SkillStrData.mbb	-1	1	188	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Poison.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Veneno.
+Data/Skill/SkillStrData.mbb	-1	1	189	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Mute.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Mudez.
+Data/Skill/SkillStrData.mbb	-1	1	190	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Charm.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Charme.
+Data/Skill/SkillStrData.mbb	-1	1	191	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Strain.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Tensão.
+Data/Skill/SkillStrData.mbb	-1	1	192	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	193	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	194	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	195	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	196	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	197	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	198	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	199	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	200	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	201	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	202	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	203	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	204	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	205	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	206	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	207	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	208	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	209	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	210	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	211	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	212	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	213	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	214	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	215	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	216	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	217	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	218	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	219	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	220	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	221	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	222	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	223	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	224	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	225	190	MP: {W:807E}       {SEP}. Severe {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano severo ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	226	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	227	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	228	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	229	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	230	190	MP: {W:807E}       {SEP}. Severe {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano severo ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	231	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	232	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	233	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	234	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Poison.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Veneno.
+Data/Skill/SkillStrData.mbb	-1	1	235	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Charm.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Charme.
+Data/Skill/SkillStrData.mbb	-1	1	236	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Paralysis.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Paralisia.
+Data/Skill/SkillStrData.mbb	-1	1	237	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Stone.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Pedra.
+Data/Skill/SkillStrData.mbb	-1	1	238	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Sleep.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Sono.
+Data/Skill/SkillStrData.mbb	-1	1	239	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Fear.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Medo.
+Data/Skill/SkillStrData.mbb	-1	1	240	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May instantly kill.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode matar instantaneamente.
+Data/Skill/SkillStrData.mbb	-1	1	241	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Reduces Agility.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Reduz Agilidade.
+Data/Skill/SkillStrData.mbb	-1	1	242	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Reduces Defense.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Reduz Defesa.
+Data/Skill/SkillStrData.mbb	-1	1	243	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Reduces Attack.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Reduz Ataque.
+Data/Skill/SkillStrData.mbb	-1	1	244	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Stronger on a New moon.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Mais forte na Lua Nova.
+Data/Skill/SkillStrData.mbb	-1	1	245	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Stronger on a Full moon.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Mais forte na Lua Cheia.
+Data/Skill/SkillStrData.mbb	-1	1	246	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	247	225	MP: {W:807E}       {SEP}. Defeat the target on the same turn{NL}this is used for extra analysis percentage.	MP: {W:807E}       {SEP}. Derrote o alvo no mesmo turno{NL}para ganhar porcentagem extra de{NL}análise.
+Data/Skill/SkillStrData.mbb	-1	1	248	97	MP: {W:807E}       {SEP}. Call allies.	MP: {W:807E}       {SEP}. Chama aliados.
+Data/Skill/SkillStrData.mbb	-1	1	249	58	Skill 249{NL}Dummy help	Skill 249{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	250	58	Skill 250{NL}Dummy help	Skill 250{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	251	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	252	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	253	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Strain.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Tensão.
+Data/Skill/SkillStrData.mbb	-1	1	254	156	MP: {W:807E}       {SEP}. Instantly kill if certain{NL}conditions are met, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Mata na hora se certas{NL}condições forem cumpridas, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	255	197	MP: {W:807E}       {SEP}. Instant kill, {W:807F}           {SEP},{NL}in exchange for recovering caster's HP.	MP: {W:807E}       {SEP}. Morte súbita, {W:807F}           {SEP},{NL}em troca de recuperar HP do conjurador.
+Data/Skill/SkillStrData.mbb	-1	1	256	163	MP: {W:807E}       {SEP}. Obtain delicious-looking{NL}food ingredients.	MP: {W:807E}       {SEP}. Obtém ingredientes de comida{NL}de aparência deliciosa.
+Data/Skill/SkillStrData.mbb	-1	1	257	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	258	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Drains HP.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Drena HP.
+Data/Skill/SkillStrData.mbb	-1	1	259	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	260	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	261	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	262	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Inflicts status ailments.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Causa efeitos de estado.
+Data/Skill/SkillStrData.mbb	-1	1	263	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	264	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Reduces Defense.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Reduz Defesa.
+Data/Skill/SkillStrData.mbb	-1	1	265	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	266	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May instantly kill.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode matar instantaneamente.
+Data/Skill/SkillStrData.mbb	-1	1	267	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	268	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Drains HP.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Drena HP.
+Data/Skill/SkillStrData.mbb	-1	1	269	186	MP: {W:807E}       {SEP}. Heals HP and nulls beneficial{NL}effects, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Cura HP e anula efeitos{NL}benéficos, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	270	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Reduces Attack.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Reduz Ataque.
+Data/Skill/SkillStrData.mbb	-1	1	271	169	MP: {W:807E}       {SEP}. Doubles evasion, {W:807F}           {SEP}.{NL}	MP: {W:807E}       {SEP}. Dobra a evasão, {W:807F}           {SEP}.{NL}
+Data/Skill/SkillStrData.mbb	-1	1	272	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Stone.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Pedra.
+Data/Skill/SkillStrData.mbb	-1	1	273	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	274	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	275	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	276	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Strain.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Tensão.
+Data/Skill/SkillStrData.mbb	-1	1	277	156	MP: {W:807E}       {SEP}. Instantly kill if certain{NL}conditions are met, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Mata na hora se certas{NL}condições forem cumpridas, {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	278	197	MP: {W:807E}       {SEP}. Instant kill, {W:807F}           {SEP},{NL}in exchange for recovering caster's HP.	MP: {W:807E}       {SEP}. Morte súbita, {W:807F}           {SEP},{NL}em troca de recuperar HP do conjurador.
+Data/Skill/SkillStrData.mbb	-1	1	279	163	MP: {W:807E}       {SEP}. Obtain delicious-looking{NL}food ingredients.	MP: {W:807E}       {SEP}. Obtém ingredientes de comida{NL}de aparência deliciosa.
+Data/Skill/SkillStrData.mbb	-1	1	280	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	281	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}Drains HP.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Drena HP.
+Data/Skill/SkillStrData.mbb	-1	1	282	144	MP: {W:807E}       {SEP}. Inflicts {W:8080}       {SEP} status,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Causa estado {W:8080}       {SEP},{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	283	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	284	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	285	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	286	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	287	219	MP: {W:807E}       {SEP}. Recovers HP and increases Attack,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recupera HP e aumenta Ataque,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	288	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	289	198	MP: {W:807E}       {SEP}. Charms all non-Chaos demons.	MP: {W:807E}       {SEP}. Encanta todos os demônios não-Caos.
+Data/Skill/SkillStrData.mbb	-1	1	290	195	MP: {W:807E}       {SEP}. Chance of instant {W:8080}       {SEP} death,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Chance de morte instantânea ({W:8080}       {SEP}),{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	291	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	292	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.{NL}May inflict Charm.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.{NL}Pode causar Charme.
+Data/Skill/SkillStrData.mbb	-1	1	293	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	294	227	MP: {W:807E}       {SEP}. Recovers HP and increases all stats,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Recupera HP e eleva todos os atributos,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	295	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	296	211	MP: {W:807E}       {SEP}. Chance of instant death, {W:807F}           {SEP}.{NL}Odds vary depending on element.	MP: {W:807E}       {SEP}. Chance de morte súbita, {W:807F}           {SEP}.{NL}A chance varia conforme o elemento.
+Data/Skill/SkillStrData.mbb	-1	1	297	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	298	218	MP: {W:807E}       {SEP}. Increases Attack, Agility, Defense,{NL}{W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Aumenta Ataque, Agilidade, Defesa,{NL}{W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	299	180	MP: {W:807E}       {SEP}. Light {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano leve ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	300	211	MP: {W:807E}       {SEP}. Chance of instant death, {W:807F}           {SEP}.{NL}Odds vary depending on element.	MP: {W:807E}       {SEP}. Chance de morte súbita, {W:807F}           {SEP}.{NL}A chance varia conforme o elemento.
+Data/Skill/SkillStrData.mbb	-1	1	301	58	Skill 301{NL}Dummy help	Skill 301{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	302	58	Skill 302{NL}Dummy help	Skill 302{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	303	58	Skill 303{NL}Dummy help	Skill 303{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	304	58	Skill 304{NL}Dummy help	Skill 304{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	305	58	Skill 305{NL}Dummy help	Skill 305{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	306	58	Skill 306{NL}Dummy help	Skill 306{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	307	58	Skill 307{NL}Dummy help	Skill 307{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	308	58	Skill 308{NL}Dummy help	Skill 308{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	309	58	Skill 309{NL}Dummy help	Skill 309{NL}Ajuda teste
+Data/Skill/SkillStrData.mbb	-1	1	310	58	Skill 310{NL}Dummy help	Habilidade 310{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	311	58	Skill 311{NL}Dummy help	Habilidade 311{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	312	58	Skill 312{NL}Dummy help	Habilidade 312{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	313	58	Skill 313{NL}Dummy help	Habilidade 313{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	314	58	Skill 314{NL}Dummy help	Habilidade 314{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	315	58	Skill 315{NL}Dummy help	Habilidade 315{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	316	58	Skill 316{NL}Dummy help	Habilidade 316{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	317	58	Skill 317{NL}Dummy help	Habilidade 317{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	318	58	Skill 318{NL}Dummy help	Habilidade 318{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	319	58	Skill 319{NL}Dummy help	Habilidade 319{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	320	58	Skill 320{NL}Dummy help	Habilidade 320{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	321	58	Skill 321{NL}Dummy help	Habilidade 321{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	322	58	Skill 322{NL}Dummy help	Habilidade 322{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	323	58	Skill 323{NL}Dummy help	Habilidade 323{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	324	58	Skill 324{NL}Dummy help	Habilidade 324{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	325	58	Skill 325{NL}Dummy help	Habilidade 325{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	326	58	Skill 326{NL}Dummy help	Habilidade 326{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	327	58	Skill 327{NL}Dummy help	Habilidade 327{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	328	58	Skill 328{NL}Dummy help	Habilidade 328{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	329	58	Skill 329{NL}Dummy help	Habilidade 329{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	330	58	Skill 330{NL}Dummy help	Habilidade 330{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	331	58	Skill 331{NL}Dummy help	Habilidade 331{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	332	58	Skill 332{NL}Dummy help	Habilidade 332{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	333	58	Skill 333{NL}Dummy help	Habilidade 333{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	334	58	Skill 334{NL}Dummy help	Habilidade 334{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	335	58	Skill 335{NL}Dummy help	Habilidade 335{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	336	58	Skill 336{NL}Dummy help	Habilidade 336{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	337	58	Skill 337{NL}Dummy help	Habilidade 337{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	338	58	Skill 338{NL}Dummy help	Habilidade 338{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	339	58	Skill 339{NL}Dummy help	Habilidade 339{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	340	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	341	190	MP: {W:807E}       {SEP}. Medium {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano médio ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	342	186	MP: {W:807E}       {SEP}. Heavy {W:8080}       {SEP} damage, {W:807F}           {SEP}.	MP: {W:807E}       {SEP}. Dano pesado ({W:8080}       {SEP}), {W:807F}           {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	343	58	Skill 343{NL}Dummy help	Habilidade 343{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	344	58	Skill 344{NL}Dummy help	Habilidade 344{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	345	58	Skill 345{NL}Dummy help	Habilidade 345{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	346	58	Skill 346{NL}Dummy help	Habilidade 346{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	347	58	Skill 347{NL}Dummy help	Habilidade 347{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	348	58	Skill 348{NL}Dummy help	Habilidade 348{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	349	58	Skill 349{NL}Dummy help	Habilidade 349{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	350	58	Skill 350{NL}Dummy help	Habilidade 350{NL}Ajuda fictícia
+Data/Skill/SkillStrData.mbb	-1	1	351	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	352	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	353	111	Reflects {W:8080}       {SEP} attacks.	Reflete ataques do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	354	152	Recover HP from {W:8080}       {SEP} attacks.	Recupera HP com ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	355	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	356	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	357	111	Reflects {W:8080}       {SEP} attacks.	Reflete ataques do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	358	152	Recover HP from {W:8080}       {SEP} attacks.	Recupera HP com ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	359	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	360	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	361	111	Reflects {W:8080}       {SEP} attacks.	Reflete ataques do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	362	152	Recover HP from {W:8080}       {SEP} attacks.	Recupera HP com ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	363	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	364	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	365	111	Reflects {W:8080}       {SEP} attacks.	Reflete ataques do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	366	152	Recover HP from {W:8080}       {SEP} attacks.	Recupera HP com ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	367	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	368	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	369	111	Reflects {W:8080}       {SEP} attacks.	Reflete ataques do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	370	152	Recover HP from {W:8080}       {SEP} attacks.	Recupera HP com ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	371	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	372	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	373	111	Reflects {W:8080}       {SEP} attacks.	Reflete ataques do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	374	152	Recover HP from {W:8080}       {SEP} attacks.	Recupera HP com ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	375	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	376	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	377	178	Reduces damage from {W:8080}       {SEP} attacks.	Reduz o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	378	175	Nullifies damage from {W:8080}       {SEP} attacks.	Anula o dano de ataques{NL}do tipo {W:8080}       {SEP}.
+Data/Skill/SkillStrData.mbb	-1	1	379	196	Prevents Sleep, Charm, Mute, Fear, and{NL}Strain status ailments.	Previne os efeitos de status Sono,{NL}Charme, Mudez, Medo e Tensão.
+Data/Skill/SkillStrData.mbb	-1	1	380	219	Prevents Poison, Paralysis, Stone, and Bomb{NL}status ailments.	Previne os efeitos de status Veneno,{NL}Paralisia, Pedra e Bomba.
+Data/Skill/SkillStrData.mbb	-1	1	381	154	Increases {W:8080}       {SEP} damage by 25%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 25%.
+Data/Skill/SkillStrData.mbb	-1	1	382	154	Increases {W:8080}       {SEP} damage by 50%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 50%.
+Data/Skill/SkillStrData.mbb	-1	1	383	154	Increases {W:8080}       {SEP} damage by 25%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 25%.
+Data/Skill/SkillStrData.mbb	-1	1	384	154	Increases {W:8080}       {SEP} damage by 50%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 50%.
+Data/Skill/SkillStrData.mbb	-1	1	385	154	Increases {W:8080}       {SEP} damage by 25%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 25%.
+Data/Skill/SkillStrData.mbb	-1	1	386	154	Increases {W:8080}       {SEP} damage by 50%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 50%.
+Data/Skill/SkillStrData.mbb	-1	1	387	154	Increases {W:8080}       {SEP} damage by 25%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 25%.
+Data/Skill/SkillStrData.mbb	-1	1	388	154	Increases {W:8080}       {SEP} damage by 50%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 50%.
+Data/Skill/SkillStrData.mbb	-1	1	389	218	When KOed, revive once per battle with 1 HP.	Ao ser nocauteado, revive uma vez por{NL}batalha com 1 HP.
+Data/Skill/SkillStrData.mbb	-1	1	390	192	When KOed, revive once per battle with{NL}full HP.	Ao ser nocauteado, revive uma vez por{NL}batalha com todo o HP.
+Data/Skill/SkillStrData.mbb	-1	1	391	212	May counterattack upon receiving physical{NL}or gun damage.	Pode contra-atacar ao receber dano{NL}físico ou de arma.
+Data/Skill/SkillStrData.mbb	-1	1	392	209	May counterattack at 150% strength upon{NL}receiving physical or gun damage.	Pode contra-atacar com 150% de força{NL}ao receber dano físico ou de arma.
+Data/Skill/SkillStrData.mbb	-1	1	393	168	Recover 10% of HP after a battle.	Recupera 10% do HP após a batalha.
+Data/Skill/SkillStrData.mbb	-1	1	394	162	Recover 1% of MP after a battle.	Recupera 1% do MP após a batalha.
+Data/Skill/SkillStrData.mbb	-1	1	395	180	Recover full HP and MP after battle.	Recupera todo o HP e MP após a batalha.
+Data/Skill/SkillStrData.mbb	-1	1	396	174	Recovers 3% of HP every few steps{NL}while summoned.	Recupera 3% de HP a cada poucos passos{NL}enquanto invocado.
+Data/Skill/SkillStrData.mbb	-1	1	397	152	Recovers 5 MP every few steps{NL}while summoned.	Recupera 5 de MP a cada poucos passos{NL}enquanto invocado.
+Data/Skill/SkillStrData.mbb	-1	1	398	218	Gain experience even when not participating{NL}in battle.	Ganha experiência mesmo sem participar{NL}da batalha.
+Data/Skill/SkillStrData.mbb	-1	1	399	218	Gain experience even when not participating{NL}in battle. Very effective.	Ganha experiência mesmo sem participar{NL}da batalha. Muito eficaz.
+Data/Skill/SkillStrData.mbb	-1	1	400	199	100% evasion of all attacks while asleep.	100% de esquiva contra todos os ataques{NL}enquanto dorme.
+Data/Skill/SkillStrData.mbb	-1	1	401	213	Enemies which have been 100% analyzed will{NL}have reduced Attack, Defense, and Agility.	Inimigos 100% analisados terão Ataque,{NL}Defesa e Agilidade reduzidos.
+Data/Skill/SkillStrData.mbb	-1	1	402	214	Deal more damage in Demon Co-Op attacks.	Causa mais dano em ataques Demon Co-Op.
+Data/Skill/SkillStrData.mbb	-1	1	403	154	Increases {W:8080}       {SEP} damage by 50%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 50%.
+Data/Skill/SkillStrData.mbb	-1	1	404	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	1	405	115	Recover HP each turn. 	Recupera HP a cada turno.
+Data/Skill/SkillStrData.mbb	-1	1	406	93	Lose HP each turn.	Perde HP a cada turno.
+Data/Skill/SkillStrData.mbb	-1	1	407	171	On sustaining an elemental attack,{NL}the attacker dies instantly.	Ao sofrer um ataque elemental,{NL}o atacante morre instantaneamente.
+Data/Skill/SkillStrData.mbb	-1	1	408	218	When KOed, revive once per battle with 1 HP.	Ao ser nocauteado, revive uma vez por{NL}batalha com 1 HP.
+Data/Skill/SkillStrData.mbb	-1	1	409	154	Increases {W:8080}       {SEP} damage by 25%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 25%.
+Data/Skill/SkillStrData.mbb	-1	1	410	154	Increases {W:8080}       {SEP} damage by 50%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 50%.
+Data/Skill/SkillStrData.mbb	-1	1	411	154	Increases {W:8080}       {SEP} damage by 25%.	Aumenta o dano do tipo{NL}{W:8080}       {SEP} em 25%.
+Data/Skill/SkillStrData.mbb	-1	1	412	153	Increases HP recovery by 25%.	Aumenta a recuperação de HP em 25%.
+Data/Skill/SkillStrData.mbb	-1	1	413	153	Increases HP recovery by 50%.	Aumenta a recuperação de HP em 50%.
+Data/Skill/SkillStrData.mbb	-1	1	414	132	Raises maximum HP by 10%.{NL}	Aumenta o HP máximo em 10%.{NL}
+Data/Skill/SkillStrData.mbb	-1	1	415	134	Raises maximum HP by 20%.{NL}	Aumenta o HP máximo em 20%.{NL}
+Data/Skill/SkillStrData.mbb	-1	1	416	134	Raises maximum HP by 30%.{NL}	Aumenta o HP máximo em 30%.{NL}
+Data/Skill/SkillStrData.mbb	-1	1	417	132	Raises maximum MP by 10%.{NL}	Aumenta o MP máximo em 10%.{NL}
+Data/Skill/SkillStrData.mbb	-1	1	418	134	Raises maximum MP by 20%.{NL}	Aumenta o MP máximo em 20%.{NL}
+Data/Skill/SkillStrData.mbb	-1	1	419	134	Raises maximum MP by 30%.{NL}	Aumenta o MP máximo em 30%.{NL}
+Data/Skill/SkillStrData.mbb	-1	1	420	196	Description for a dummy skill. If you see{NL}this for real, find an adult!	Descrição de habilidade de teste. Se vir{NL}isto de verdade, chame um adulto!
+Data/Skill/SkillStrData.mbb	-1	2	0	9	   	   
+Data/Skill/SkillStrData.mbb	-1	2	41	89	All stats reduced!	Todos os atributos reduzidos!
+Data/Skill/SkillStrData.mbb	-1	2	85	126	Lost some of your Macca!	Perdeu um pouco de Macca!
+Data/Skill/SkillStrData.mbb	-1	2	86	107	Lost half your Macca!	Perdeu metade do seu Macca!
+Data/Skill/SkillStrData.mbb	-1	2	121	88	Attack increased!	Ataque aumentado!
+Data/Skill/SkillStrData.mbb	-1	2	122	85	Agility increased!	Agilidade aumentada!
+Data/Skill/SkillStrData.mbb	-1	2	123	95	Defense increased!	Defesa aumentada!
+Data/Skill/SkillStrData.mbb	-1	2	124	92	All stats increased	Todos os atributos aumentados
+Data/Skill/SkillStrData.mbb	-1	2	125	107	Stat boosts removed!	Aumentos de atributos removidos!
+Data/Skill/SkillStrData.mbb	-1	2	126	81	Attack reduced!	Ataque reduzido!
+Data/Skill/SkillStrData.mbb	-1	2	127	78	Agility reduced!	Agilidade reduzida!
+Data/Skill/SkillStrData.mbb	-1	2	128	88	Defense reduced!	Defesa reduzida!
+Data/Skill/SkillStrData.mbb	-1	2	129	89	All stats reduced!	Todos os atributos reduzidos!
+Data/Skill/SkillStrData.mbb	-1	2	130	125	Stat decreases removed!	Reduções de atributos removidas!
+Data/Skill/SkillStrData.mbb	-1	2	131	111	Stat changes nullified!	Alterações de atributos anuladas!
+Data/Skill/SkillStrData.mbb	-1	2	133	121	Attack greatly reduced!	Ataque muito reduzido!
+Data/Skill/SkillStrData.mbb	-1	2	134	118	Agility greatly reduced!	Agilidade muito reduzida!
+Data/Skill/SkillStrData.mbb	-1	2	135	128	Defense greatly reduced!	Defesa muito reduzida!
+Data/Skill/SkillStrData.mbb	-1	2	136	131	Defense down / Attack up!	Defesa caiu / Ataque subiu!
+Data/Skill/SkillStrData.mbb	-1	2	137	138	Beneficial effects changed!	Efeitos benéficos alterados!
+Data/Skill/SkillStrData.mbb	-1	2	138	142	Magic temporarily enhanced!	Magia fortalecida temporariamente!
+Data/Skill/SkillStrData.mbb	-1	2	142	149	Next physical attack boosted!	Próximo ataque físico fortalecido!
+Data/Skill/SkillStrData.mbb	-1	2	143	137	Next magic attack boosted!	Próximo ataque mágico fortalecido!
+Data/Skill/SkillStrData.mbb	-1	2	144	96	All stats increased!	Todos os atributos aumentados!
+Data/Skill/SkillStrData.mbb	-1	2	145	155	Some sort of change occurred!	Ocorreu algum tipo de mudança!
+Data/Skill/SkillStrData.mbb	-1	2	169	81	Attack reduced!	Ataque reduzido!
+Data/Skill/SkillStrData.mbb	-1	2	241	78	Agility reduced!	Agilidade reduzida!
+Data/Skill/SkillStrData.mbb	-1	2	242	88	Defense reduced!	Defesa reduzida!
+Data/Skill/SkillStrData.mbb	-1	2	243	81	Attack reduced!	Ataque reduzido!
+Data/Skill/SkillStrData.mbb	-1	2	247	24	        	        
+Data/Skill/SkillStrData.mbb	-1	2	255	57	Ate an ally!	Devorou um aliado!
+Data/Skill/SkillStrData.mbb	-1	2	256	115	Called forth a servant!	Invocou um servo!
+Data/Skill/SkillStrData.mbb	-1	2	269	125	Stat decreases removed!	Reduções de atributos removidas!
+Data/Skill/SkillStrData.mbb	-1	2	270	81	Attack reduced!	Ataque reduzido!
+Data/Skill/SkillStrData.mbb	-1	2	271	76	Agility doubled!	Agilidade dobrada!
+Data/Skill/SkillStrData.mbb	-1	2	287	88	Attack increased!	Ataque aumentado!
+Data/Skill/SkillStrData.mbb	-1	2	294	96	All stats increased!	Todos os atributos aumentados!
+Data/Skill/SkillStrData.mbb	-1	2	298	96	All stats increased!	Todos os atributos aumentados!
+Data/Skill/SkillStrData.mbb	-1	2	302	111	Stat changes nullified!	Alterações de atributos anuladas!
+Data/Skill/SkillStrData.mbb	-1	2	303	78	Agility reduced!	Agilidade reduzida!
+Data/Skill/SkillStrData.mbb	-1	2	305	133	Your law demons returned!	Seus demônios da lei retornaram!
+Data/Skill/SkillStrData.mbb	-1	2	306	155	Your neutral demons returned!	Seus demônios neutros retornaram!
+Data/Skill/SkillStrData.mbb	-1	2	307	147	Your chaos demons returned!	Seus demônios do caos retornaram!
+Data/Skill/SkillStrData.mbb	-1	2	339	96	All stats increased!	Todos os atributos aumentados!
+Data/Skill/SkillStrData.mbb	-1	2	389	75	Refused to die!	Recusou-se a morrer!
+Data/Skill/SkillStrData.mbb	-1	2	390	121	Fighting spirit overflows!	O espírito de luta transborda!
+Data/Skill/SkillStrData.mbb	-1	2	391	44	Counter!	Contra-ataque!
+Data/Skill/SkillStrData.mbb	-1	2	392	57	Retaliation!	Retaliação!
+Data/Skill/SkillStrData.mbb	-1	2	400	119	Sleeper was untroubled!	Quem dormia não foi incomodado!
+Data/Skill/SkillStrData.mbb	-1	2	401	120	Laplace Curse in effect!	Maldição de Laplace em efeito!
+Data/Skill/SkillStrData.mbb	-1	2	405	117	Energy is accumulating!	A energia está se acumulando!
+Data/Skill/SkillStrData.mbb	-1	2	406	105	Energy is decreasing!	A energia está diminuindo!
+Data/Skill/SkillStrData.mbb	-1	2	407	122	Skill user instantly killed!	Usuário da habilidade morto na hora!
+Data/Skill/SkillStrData.mbb	-1	2	408	135	Gore is bursting with power!	Gore está transbordando poder!
