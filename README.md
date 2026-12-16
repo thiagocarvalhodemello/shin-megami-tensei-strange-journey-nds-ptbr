@@ -3,8 +3,8 @@
 Projeto completo de tradução para Português do Brasil (PT-BR) de **Shin Megami Tensei: Strange Journey (USA)** para Nintendo DS.
 
 - **Créditos**: `Traduções: TheNobre` (exibido na tela de título)
-- **Versão atual**: `v3`
-- **Cobertura**: `100,00%` dos textos traduzíveis (13.114 / 13.114 entradas em 82 arquivos de texto) + 42 texturas/assets de UI traduzidos + vídeo FMV de abertura (`Snd/001.mods`) traduzido com fonte serifada nítida + ajustes de kerning VWF no ARM9 (`Ç`, `Í`, `ç`).
+- **Versão atual**: `v4`
+- **Cobertura**: `100,00%` dos textos traduzíveis extraídos (13.114 / 13.114 entradas em 82 arquivos de texto) + 42 texturas/assets de UI traduzidos + vídeo FMV de abertura (`Snd/001.mods`) traduzido com fonte serifada nítida e áudio original bit a bit + ajustes de kerning VWF no ARM9 (`Ç`, `Í`, `ç`) + correção do contêiner `FBIN` (resolve travamento ao entrar em Antlia/1F e preserva intactos os subarquivos de eventos multi-bloco).
 
 > **Nota legal**: Este repositório **não** contém nenhuma ROM comercial. Apenas scripts, tabelas de tradução (TSV), documentação e assets criados para reconstrução do patch.
 
@@ -35,7 +35,7 @@ Projeto completo de tradução para Português do Brasil (PT-BR) de **Shin Megam
 
 4. Gere o patch `.xdelta`:
    ```powershell
-   xdelta3 -e -9 -f -s "Shin Megami Tensei - Strange Journey (USA).nds" "build/SMT_Strange_Journey_PTBR.nds" "dist/SMT_Strange_Journey_USA_PTBR_v3.xdelta"
+   xdelta3 -e -9 -f -s "Shin Megami Tensei - Strange Journey (USA).nds" "build/SMT_Strange_Journey_PTBR.nds" "dist/SMT_Strange_Journey_USA_PTBR_v4.xdelta"
    ```
 
 ## Detalhes da Tradução

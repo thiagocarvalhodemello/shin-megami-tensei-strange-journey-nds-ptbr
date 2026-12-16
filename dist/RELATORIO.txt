@@ -1,6 +1,6 @@
 ==============================================================================
   RELATÓRIO DE TRADUÇÃO — SHIN MEGAMI TENSEI: STRANGE JOURNEY (USA) -> PT-BR
-  Versão: v3 | Créditos: Traduções: TheNobre
+  Versão: v4 | Créditos: Traduções: TheNobre
 ==============================================================================
 
 1. RESUMO GERAL
@@ -20,7 +20,17 @@
                                           e respeitando a largura real em px)
 - Erros de tags de controle             : 0
 - Erros de codificação de caracteres    : 0
+- Correção de estabilidade (v4)         : Corrigido o formato do cabeçalho e
+                                          empacotamento FBIN em tools/ds_codec.py
+                                          e tools/build_rom.py (608/608 FBINs
+                                          verificados bit a bit), eliminando o
+                                          travamento ao entrar em Antlia/1F
+                                          (EventMessageDungeonGimmic01.bin) e
+                                          preservando intactos os subarquivos
+                                          sub[1..N] de todos os 11 arquivos FBIN
+                                          de eventos multi-bloco.
 - Verificação pós-compilação da ROM     : 100% APROVADA (ARM9, 16.726 mensagens,
+                                          subarquivos FBIN intactos bit a bit,
                                           42 assets de UI e Snd/001.mods OK)
 - Verificação do patch .xdelta          : 100% IDÊNTICO byte a byte (SHA-256)
 
@@ -154,8 +164,8 @@ D) Vídeo de abertura MobiClip (novidade da v2 — Snd/001.mods):
 5. VERIFICAÇÃO DE INTEGRIDADE
 ------------------------------------------------------------------------------
 - ROM Original (USA) : CRC32 B7481FF7 | MD5 47CFC1EF624EA3A43F1AA0A49D551D1A
-- ROM Traduzida (v3) : CRC32 E014E048 | MD5 53CC351A6205BB305CC336A0BB792836
-- Patch .xdelta (v3) : CRC32 7FA4D7FA | MD5 14B195CC2051BAA32EE6943D597CC6F1
-  (3.800.955 bytes; aplicado sobre a ROM original e comparado SHA-256 com a
+- ROM Traduzida (v4) : CRC32 F89F1BB8 | MD5 9E2AD42E529EF57C5A4977A7DF6CBFAD
+- Patch .xdelta (v4) : CRC32 9DFF0199 | MD5 9EEF16A891555895143EFF26CE7E0791
+  (3.801.103 bytes; aplicado sobre a ROM original e comparado SHA-256 com a
   ROM compilada com resultado 100% idêntico).
 ==============================================================================

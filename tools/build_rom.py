@@ -114,6 +114,8 @@ def main():
     print(f"  Loaded {len(trans_map)} message entries")
 
     files_touched = sorted(set(k[0] for k in trans_map.keys()))
+    touched_fbin_subs = set((k[0], k[1]) for k in trans_map.keys() if k[1] >= 0)
+    orig_untouched_subs = {}
     total_rebuilt_msgs = 0
     for rom_file in files_touched:
         fid = rom.filenames.idOf(rom_file)
@@ -124,12 +126,14 @@ def main():
             sfs = ds_codec.parse_fbin(dec)
             new_sfs = []
             for i, sf in enumerate(sfs):
-                sdec, _ = ds_codec.decompress_ds(sf)
-                if b"MTBL" in sdec:
+                if (rom_file, i) in touched_fbin_subs:
+                    sdec, _ = ds_codec.decompress_ds(sf)
+                    assert b"MTBL" in sdec, f"Expected MTBL in {rom_file}[{i}]"
                     nsf, cnt = rebuild_tbb_or_mtbl(rom_file, i, sf, trans_map)
                     total_rebuilt_msgs += cnt
                     new_sfs.append(nsf)
                 else:
+                    orig_untouched_subs[(rom_file, i)] = sf
                     new_sfs.append(sf)
             rebuilt_fbin = ds_codec.build_fbin(new_sfs)
             rom.files[fid] = ds_codec.compress_ds(rebuilt_fbin, comp)
@@ -185,18 +189,25 @@ def main():
         assert (varm9[off], varm9[off + 1]) == (new_lt, new_rt), f"ARM9 VWF verify failed for 0x{code:02X}"
     # 4b. Verify all modified text files decompress & parse cleanly with exact message counts
     verified_msgs = 0
+    verified_untouched_subs = 0
     for rom_file in files_touched:
         raw = bytes(vrom.files[vrom.filenames.idOf(rom_file)])
         dec, _ = ds_codec.decompress_ds(raw)
         if dec[:4] == b"FBIN":
-            for sf in ds_codec.parse_fbin(dec):
+            for i, sf in enumerate(ds_codec.parse_fbin(dec)):
                 sdec, _ = ds_codec.decompress_ds(sf)
+                sub_msgs = 0
                 if sdec[:4] == b"TBB1":
                     for bm, bd in ds_codec.parse_tbb1(sdec):
                         if bm == b"MTBL":
-                            verified_msgs += sum(1 for e in ds_codec.parse_mtbl(bd)["entries"] if e is not None)
+                            sub_msgs += sum(1 for e in ds_codec.parse_mtbl(bd)["entries"] if e is not None)
                 elif sdec[:4] == b"MTBL":
-                    verified_msgs += sum(1 for e in ds_codec.parse_mtbl(sdec)["entries"] if e is not None)
+                    sub_msgs += sum(1 for e in ds_codec.parse_mtbl(sdec)["entries"] if e is not None)
+                if (rom_file, i) in touched_fbin_subs:
+                    verified_msgs += sub_msgs
+                else:
+                    assert sf == orig_untouched_subs[(rom_file, i)], f"Untouched FBIN subfile modified: {rom_file}[{i}]"
+                    verified_untouched_subs += 1
         elif dec[:4] == b"TBB1":
             for bm, bd in ds_codec.parse_tbb1(dec):
                 if bm == b"MTBL":
@@ -204,6 +215,7 @@ def main():
         elif dec[:4] == b"MTBL":
             verified_msgs += sum(1 for e in ds_codec.parse_mtbl(dec)["entries"] if e is not None)
     assert verified_msgs == total_rebuilt_msgs, f"Verified {verified_msgs} != rebuilt {total_rebuilt_msgs}"
+    assert verified_untouched_subs == len(orig_untouched_subs), f"Untouched FBIN subfiles mismatch: {verified_untouched_subs} != {len(orig_untouched_subs)}"
 
     # 4c. Verify all modified GFNT textures decode cleanly
     verified_tex = 0

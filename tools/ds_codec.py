@@ -192,34 +192,29 @@ def build_tbb1(blocks: list[bytes]) -> bytes:
 
 def parse_fbin(data: bytes) -> list[bytes]:
     """Parse an FBIN archive into a list of raw subfile bytes."""
-    magic, cnt = struct.unpack_from("<4sI", data, 0)
+    magic, cnt, hdr_sz = struct.unpack_from("<4sII", data, 0)
     assert magic == b"FBIN", f"Bad FBIN header: {magic!r}"
+    expected_hdr = align16(12 + cnt * 4)
+    assert hdr_sz == expected_hdr, f"Unexpected FBIN hdr_sz={hdr_sz} (expected {expected_hdr}) for cnt={cnt}"
+    sizes = list(struct.unpack_from(f"<{cnt}I", data, 12))
+    assert hdr_sz + sum(sizes) == len(data), f"FBIN size mismatch: {hdr_sz + sum(sizes)} != {len(data)}"
     subfiles = []
-    for i in range(cnt):
-        off, sz = struct.unpack_from("<II", data, 8 + i * 8)
-        subfiles.append(bytes(data[off : off + sz]))
+    cur = hdr_sz
+    for sz in sizes:
+        subfiles.append(bytes(data[cur : cur + sz]))
+        cur += sz
     return subfiles
 
 
 def build_fbin(subfiles: list[bytes]) -> bytes:
-    """Rebuild an FBIN archive with 16-byte-aligned subfiles."""
+    """Rebuild an FBIN archive (header 16-byte aligned, subfiles contiguous)."""
     cnt = len(subfiles)
-    hdr_total = align16(8 + cnt * 8)
-    entries = []
-    body = bytearray()
-    cur = hdr_total
+    hdr_sz = align16(12 + cnt * 4)
+    header = bytearray(struct.pack("<4sII", b"FBIN", cnt, hdr_sz))
     for sf in subfiles:
-        entries.append((cur, len(sf)))
-        body.extend(sf)
-        pad = align16(len(sf)) - len(sf)
-        if pad:
-            body.extend(b"\x00" * pad)
-        cur += len(sf) + pad
-    header = bytearray(struct.pack("<4sI", b"FBIN", cnt))
-    for off, sz in entries:
-        header.extend(struct.pack("<II", off, sz))
-    header.extend(b"\x00" * (hdr_total - len(header)))
-    return bytes(header) + bytes(body)
+        header.extend(struct.pack("<I", len(sf)))
+    header.extend(b"\x00" * (hdr_sz - len(header)))
+    return bytes(header) + b"".join(subfiles)
 
 
 # ---------------------------------------------------------------------------
